@@ -91,10 +91,10 @@ $recentInquiries = array_slice($inquiries, 0, 5);
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="openModal('quickInquiryModal')">
-            <i class="fas fa-plus"></i> Record Inquiry
+            <i class="ri-add-line"></i> Record Inquiry
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('quickTourModal')">
-            <i class="fas fa-calendar-plus"></i> Schedule Tour
+            <i class="ri-calendar-event-line"></i> Schedule Tour
         </button>
     </div>
 </div>
@@ -106,11 +106,11 @@ $recentInquiries = array_slice($inquiries, 0, 5);
             <span class="stat-label">Campus Tours</span>
             <span class="stat-value"><?php echo $totalTours; ?></span>
             <span class="stat-trend positive">
-                <i class="fas fa-arrow-up"></i> +18% this month
+                <i class="ri-arrow-up-line"></i> +18% this month
             </span>
         </div>
         <div class="stat-icon gold">
-            <i class="fas fa-calendar-check"></i>
+            <i class="ri-calendar-check-line"></i>
         </div>
     </div>
 
@@ -119,11 +119,11 @@ $recentInquiries = array_slice($inquiries, 0, 5);
             <span class="stat-label">Student Applications</span>
             <span class="stat-value"><?php echo $totalApps; ?></span>
             <span class="stat-trend positive">
-                <i class="fas fa-arrow-up"></i> +12% admissions
+                <i class="ri-arrow-up-line"></i> +12% admissions
             </span>
         </div>
         <div class="stat-icon primary">
-            <i class="fas fa-user-graduate"></i>
+            <i class="ri-graduation-cap-line"></i>
         </div>
     </div>
 
@@ -132,11 +132,11 @@ $recentInquiries = array_slice($inquiries, 0, 5);
             <span class="stat-label">Contact Leads</span>
             <span class="stat-value"><?php echo $totalLeads; ?></span>
             <span class="stat-trend <?php echo (($newLeadsCount ?? 0) > 0) ? 'positive' : 'neutral'; ?>">
-                <i class="fas fa-bell"></i> <?php echo $newLeadsCount ?? 0; ?> new leads
+                <i class="ri-notification-3-line"></i> <?php echo $newLeadsCount ?? 0; ?> new leads
             </span>
         </div>
         <div class="stat-icon info">
-            <i class="fas fa-user-tag"></i>
+            <i class="ri-user-follow-line"></i>
         </div>
     </a>
 
@@ -145,11 +145,11 @@ $recentInquiries = array_slice($inquiries, 0, 5);
             <span class="stat-label">Transcript Orders</span>
             <span class="stat-value"><?php echo $totalTranscripts; ?></span>
             <span class="stat-trend positive">
-                <i class="fas fa-check"></i> 100% processed
+                <i class="ri-check-line"></i> 100% processed
             </span>
         </div>
         <div class="stat-icon success">
-            <i class="fas fa-file-invoice"></i>
+            <i class="ri-file-list-3-line"></i>
         </div>
     </div>
 </div>
@@ -160,7 +160,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
     <div class="admin-card" style="margin-bottom: 0;">
         <div class="admin-card-header">
             <div>
-                <h2 class="card-title"><i class="fas fa-chart-line" style="color: var(--adm-primary);"></i> Admissions &amp; Tour Velocity</h2>
+                <h2 class="card-title"><i class="ri-line-chart-line" style="color: var(--adm-primary);"></i> Admissions &amp; Tour Velocity</h2>
                 <div class="card-subtitle">Monthly inquiries, campus tours, and enrollment applications</div>
             </div>
             <div class="card-actions">
@@ -178,7 +178,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
     <div class="admin-card" style="margin-bottom: 0;">
         <div class="admin-card-header">
             <div>
-                <h2 class="card-title"><i class="fas fa-chart-pie" style="color: var(--adm-gold);"></i> By Division</h2>
+                <h2 class="card-title"><i class="ri-pie-chart-line" style="color: var(--adm-gold);"></i> By Division</h2>
                 <div class="card-subtitle">Student applicant distribution</div>
             </div>
         </div>
@@ -201,7 +201,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
     <div class="admin-card" style="margin-bottom: 0;">
         <div class="admin-card-header">
             <div>
-                <h2 class="card-title"><i class="fas fa-calendar-alt" style="color: var(--adm-gold);"></i> Upcoming Tours</h2>
+                <h2 class="card-title"><i class="ri-calendar-line" style="color: var(--adm-gold);"></i> Upcoming Tours</h2>
                 <div class="card-subtitle">Scheduled prospective family visits</div>
             </div>
             <div class="card-actions">
@@ -235,7 +235,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
                                 </td>
                                 <td>
                                     <?php 
-                                    $st = strtolower($t['status']);
+                                     $st = strtolower($t['status']);
                                     $badgeClass = ($st === 'confirmed' || $st === 'completed') ? 'badge-status-confirmed' : 'badge-status-pending';
                                     ?>
                                     <span class="badge-pill <?php echo $badgeClass; ?> badge-pill-dot">
@@ -254,7 +254,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
     <div class="admin-card" style="margin-bottom: 0;">
         <div class="admin-card-header">
             <div>
-                <h2 class="card-title"><i class="fas fa-inbox" style="color: var(--adm-primary);"></i> Recent Inquiries</h2>
+                <h2 class="card-title"><i class="ri-inbox-line" style="color: var(--adm-primary);"></i> Recent Inquiries</h2>
                 <div class="card-subtitle">Messages from admissions &amp; contact forms</div>
             </div>
             <div class="card-actions">
@@ -316,7 +316,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
 <div class="adm-modal-backdrop" id="quickTourModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-calendar-plus" style="color: var(--adm-primary);"></i> Schedule Campus Tour</h3>
+            <h3 class="adm-modal-title"><i class="ri-calendar-event-line" style="color: var(--adm-primary);"></i> Schedule Campus Tour</h3>
             <button type="button" class="adm-modal-close" data-close-modal="quickTourModal">&times;</button>
         </div>
         <form method="POST" action="index.php">
@@ -396,7 +396,7 @@ $recentInquiries = array_slice($inquiries, 0, 5);
 <div class="adm-modal-backdrop" id="quickInquiryModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-envelope-open-text" style="color: var(--adm-primary);"></i> Record Parent Inquiry</h3>
+            <h3 class="adm-modal-title"><i class="ri-mail-open-line" style="color: var(--adm-primary);"></i> Record Parent Inquiry</h3>
             <button type="button" class="adm-modal-close" data-close-modal="quickInquiryModal">&times;</button>
         </div>
         <form method="POST" action="index.php">

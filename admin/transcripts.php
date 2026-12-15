@@ -74,10 +74,10 @@ $transcripts = JsonDb::all('transcripts');
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="exportTableToCSV('transcriptsTable', 'transcript-requests-midflorida')">
-            <i class="fas fa-file-export"></i> Export CSV
+            <i class="ri-download-2-line"></i> Export CSV
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addTranscriptModal')">
-            <i class="fas fa-plus"></i> New Request
+            <i class="ri-add-line"></i> New Request
         </button>
     </div>
 </div>
@@ -85,7 +85,7 @@ $transcripts = JsonDb::all('transcripts');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search alumnus, grad year, recipient..." data-table-search="transcriptsTable">
         </div>
         <div class="filter-selects">
@@ -142,7 +142,7 @@ $transcripts = JsonDb::all('transcripts');
                             </td>
                             <td>
                                 <span style="font-size: 0.82rem; color: var(--adm-text);">
-                                    <i class="fas fa-paper-plane" style="color: var(--adm-gold);"></i> <?php echo htmlspecialchars($tr['delivery_type']); ?>
+                                    <i class="ri-send-plane-line" style="color: var(--adm-gold);"></i> <?php echo htmlspecialchars($tr['delivery_type']); ?>
                                 </span>
                             </td>
                             <td>
@@ -171,7 +171,7 @@ $transcripts = JsonDb::all('transcripts');
                                     <input type="hidden" name="action" value="delete_transcript">
                                     <input type="hidden" name="transcript_id" value="<?php echo htmlspecialchars($tr['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Order">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -187,7 +187,7 @@ $transcripts = JsonDb::all('transcripts');
 <div class="adm-modal-backdrop" id="addTranscriptModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-plus-circle" style="color: var(--adm-primary);"></i> New Transcript Request</h3>
+            <h3 class="adm-modal-title"><i class="ri-add-circle-line" style="color: var(--adm-primary);"></i> New Transcript Request</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addTranscriptModal">&times;</button>
         </div>
         <form method="POST" action="transcripts.php">

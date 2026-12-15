@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-certificate"></i> Elite Faculty Selection
+            <i class="ri-award-line"></i> Elite Faculty Selection
         </div>
         <h1>Meet the Top 1% Certified Educators</h1>
         <p>
@@ -17,29 +17,29 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Our Tutors</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Our Tutors</strong>
         </div>
     </div>
 </section>
 
-<!-- 4-Step Selection Funnel (Cuemath Signature) -->
+<!-- 4-Step Selection Funnel (Faculty Credentialing Framework) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag blue"><i class="fas fa-filter"></i> Rigorous Vetting Process</span>
-        <h2 class="section-title">How We Select Only the <span class="highlight">Top 1%</span></h2>
+        <span class="section-tag blue"><i class="ri-filter-3-line"></i> Rigorous Faculty Selection</span>
+        <h2 class="section-title">How We Vetting Our <span class="highlight">Master Faculty Mentors</span></h2>
         <p class="section-subtitle">
-            Out of every 10,000+ applicants who apply to teach, fewer than 100 make it to our classrooms. Here is our uncompromising 4-step certification funnel.
+            Every educator at Mid Florida Scholars Academy is a vetted career educator with verified credentials, advanced subject mastery, and specialized training in individualized Socratic mentorship.
         </p>
 
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; text-align: left;">
             <div style="background: #FFFFFF; border-radius: var(--radius-lg); padding: 28px 24px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); position: relative;">
-                <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--cuemath-yellow-light); color: #B38100; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.2rem; margin-bottom: 16px;">
+                <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--mfs-gold-light); color: #B38100; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.2rem; margin-bottom: 16px;">
                     01
                 </div>
-                <h4 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 8px;">Math Aptitude Test</h4>
+                <h4 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 8px;">Content Mastery Audit</h4>
                 <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5;">
-                    Rigorous testing on concept depth, non-routine problem solving, and error-spotting across K-12 and competitive curriculums.
+                    Rigorous testing on conceptual depth, non-routine problem solving, and error-spotting across Florida B.E.S.T., AP, and honors curricula.
                 </p>
                 <div style="margin-top: 14px; font-size: 0.78rem; font-weight: 700; color: #DC2626;">Top 10% Advance</div>
             </div>
@@ -50,7 +50,7 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
                 <h4 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 8px;">Live Pedagogy Audit</h4>
                 <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5;">
-                    Live mock teaching judged by senior master educators. Evaluated on empathy, Socratic questioning, and patience with struggling kids.
+                    Live mock teaching evaluated by our academic leadership. Assessed on empathy, Socratic questioning, and patience with diverse learning styles.
                 </p>
                 <div style="margin-top: 14px; font-size: 0.78rem; font-weight: 700; color: #DC2626;">Top 3% Advance</div>
             </div>
@@ -61,20 +61,20 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
                 <h4 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 8px;">Background Verification</h4>
                 <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5;">
-                    Comprehensive criminal background verification, university degree audits, and child safety compliance standards.
+                    Comprehensive FBI Level 2 background clearance, official university transcript verification, and Florida Department of Education credential audits.
                 </p>
-                <div style="margin-top: 14px; font-size: 0.78rem; font-weight: 700; color: #008760;">100% Verified</div>
+                <div style="margin-top: 14px; font-size: 0.78rem; font-weight: 700; color: #008760;">100% Cleared</div>
             </div>
 
-            <div style="background: #FFFFFF; border-radius: var(--radius-lg); padding: 28px 24px; border: 2px solid var(--cuemath-yellow); box-shadow: var(--shadow-md); position: relative;">
-                <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--cuemath-yellow); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.2rem; margin-bottom: 16px;">
+            <div style="background: #FFFFFF; border-radius: var(--radius-lg); padding: 28px 24px; border: 2px solid var(--mfs-gold); box-shadow: var(--shadow-md); position: relative;">
+                <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--mfs-gold); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.2rem; margin-bottom: 16px;">
                     04
                 </div>
-                <h4 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 8px;">Platform Training</h4>
+                <h4 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 8px;">Mentorship Fellowship</h4>
                 <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5;">
-                    60 hours of intensive training on our visual tools, lesson analytics, and personalized pacing strategies.
+                    60 hours of intensive training on our visual tools, lesson analytics, and personalized diagnostic pacing strategies.
                 </p>
-                <div style="margin-top: 14px; font-size: 0.78rem; font-weight: 800; color: #B38100;">Final 1% Certified!</div>
+                <div style="margin-top: 14px; font-size: 0.78rem; font-weight: 800; color: #B38100;">Certified Faculty Fellow</div>
             </div>
         </div>
     </div>
@@ -83,7 +83,7 @@ include_once __DIR__ . '/includes/header.php';
 <!-- Tutor Roster Directory -->
 <section class="tutors-section">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-users"></i> Faculty Directory</span>
+        <span class="section-tag"><i class="ri-team-line"></i> Faculty Directory</span>
         <h2 class="section-title">Spotlight on Our <span class="highlight">Featured Tutors</span></h2>
         <p class="section-subtitle">
             Every tutor brings extensive teaching experience, advanced academic degrees, and a passion for making learning joyful.
@@ -95,7 +95,7 @@ include_once __DIR__ . '/includes/header.php';
                 <div class="tutor-image-box">
                     <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Dr. Elena Vance">
                     <span class="tutor-tag-top">AP Calculus &amp; Algebra</span>
-                    <span class="tutor-rating-top"><i class="fas fa-star"></i> 4.98</span>
+                    <span class="tutor-rating-top"><i class="ri-star-fill"></i> 4.98</span>
                 </div>
                 <div class="tutor-info-body">
                     <h3 class="tutor-name">Dr. Elena Vance</h3>
@@ -116,7 +116,7 @@ include_once __DIR__ . '/includes/header.php';
                 <div class="tutor-image-box">
                     <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Marcus Sterling">
                     <span class="tutor-tag-top">Middle School &amp; Logic</span>
-                    <span class="tutor-rating-top"><i class="fas fa-star"></i> 4.95</span>
+                    <span class="tutor-rating-top"><i class="ri-star-fill"></i> 4.95</span>
                 </div>
                 <div class="tutor-info-body">
                     <h3 class="tutor-name">Marcus Sterling</h3>
@@ -137,11 +137,11 @@ include_once __DIR__ . '/includes/header.php';
                 <div class="tutor-image-box">
                     <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80" alt="Priya Raman">
                     <span class="tutor-tag-top">Elementary (Grades K–5)</span>
-                    <span class="tutor-rating-top"><i class="fas fa-star"></i> 4.99</span>
+                    <span class="tutor-rating-top"><i class="ri-star-fill"></i> 4.99</span>
                 </div>
                 <div class="tutor-info-body">
                     <h3 class="tutor-name">Priya Raman</h3>
-                    <div class="tutor-degree">B.Tech IIT Delhi, M.Ed. Harvard</div>
+                    <div class="tutor-degree">B.S. UC Berkeley, M.Ed. Harvard</div>
                     <p class="tutor-bio-short">Passionate about building intuitive number sense in grades K-5 through storyboards, games, and manipulative blocks.</p>
                     <div class="tutor-stats-strip">
                         <span><strong>4,200+</strong> Hours Taught</span>
@@ -158,7 +158,7 @@ include_once __DIR__ . '/includes/header.php';
                 <div class="tutor-image-box">
                     <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="David Chen">
                     <span class="tutor-tag-top">Olympiad &amp; STEM</span>
-                    <span class="tutor-rating-top"><i class="fas fa-star"></i> 4.97</span>
+                    <span class="tutor-rating-top"><i class="ri-star-fill"></i> 4.97</span>
                 </div>
                 <div class="tutor-info-body">
                     <h3 class="tutor-name">David Chen</h3>

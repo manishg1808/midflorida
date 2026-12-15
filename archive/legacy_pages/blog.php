@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-newspaper"></i> Knowledge Hub
+            <i class="ri-newspaper-line"></i> Knowledge Hub
         </div>
         <h1>Learning Resources, Math Insights &amp; Tips</h1>
         <p>
@@ -17,13 +17,13 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Blog &amp; Resources</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Blog &amp; Resources</strong>
         </div>
     </div>
 </section>
 
-<!-- Blog Section (Cuemath Style) -->
+<!-- Blog Section (Academic Insights & Articles) -->
 <section style="padding: 70px 0 90px; background: var(--bg-gray);">
     <div class="container">
         <!-- Featured Article Card -->
@@ -32,7 +32,7 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 14px;">
                         <span class="badge-pill badge-yellow">Featured Research</span>
-                        <span style="font-size: 0.85rem; color: var(--ink-muted);"><i class="fas fa-clock"></i> 6 min read</span>
+                        <span style="font-size: 0.85rem; color: var(--ink-muted);"><i class="ri-time-line"></i> 6 min read</span>
                     </div>
                     <h2 style="font-size: 2.2rem; font-weight: 900; line-height: 1.2; margin-bottom: 16px; color: var(--ink);">
                         <a href="blog-single.php">Why 1:1 Visual Learning Outperforms Rote Memorization in Math</a>
@@ -43,7 +43,7 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
                 <div>
                     <a href="blog-single.php" class="btn btn-primary">
-                        Read Full Article <i class="fas fa-arrow-right"></i>
+                        Read Full Article <i class="ri-arrow-right-line"></i>
                     </a>
                 </div>
             </div>

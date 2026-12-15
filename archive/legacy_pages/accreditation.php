@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-shield-alt"></i> Quality Verification
+            <i class="ri-shield-check-line"></i> Quality Verification
         </div>
         <h1>Accreditation &amp; Educational Benchmarks</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="about.php">About</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Accreditation</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Accreditation</strong>
         </div>
     </div>
 </section>
@@ -41,7 +41,7 @@ include_once __DIR__ . '/includes/header.php';
                     Our diplomas are accepted by the NCAA, military academies, and top tier universities including MIT, Harvard, Stanford, University of Florida, and international institutions.
                 </p>
                 <button type="button" class="btn btn-primary open-trial-modal">
-                    Schedule Free Academic Consultation <i class="fas fa-arrow-right"></i>
+                    Schedule Free Academic Consultation <i class="ri-arrow-right-line"></i>
                 </button>
             </div>
             <div>
@@ -53,10 +53,10 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- 5 Accreditation Seals Cards (Cuemath Style) -->
+<!-- 5 Accreditation Seals Cards (Accreditation Credentials Grid) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-check-double"></i> 5 Prestigious Accreditations</span>
+        <span class="section-tag"><i class="ri-checkbox-multiple-line"></i> 5 Prestigious Accreditations</span>
         <h2 class="section-title">Our Accrediting <span class="highlight">Partners</span></h2>
         <p class="section-subtitle">
             Demonstrating continuous institutional excellence, rigorous faculty vetting, and unmatched student learning gains.
@@ -64,32 +64,32 @@ include_once __DIR__ . '/includes/header.php';
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-certificate"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-award-line"></i></div>
                 <h3 class="curriculum-card-title">Cognia / SACS CASI</h3>
                 <p class="curriculum-card-desc">The Southern Association of Colleges and Schools (SACS CASI), an accreditation division of Cognia, is the global benchmark for college-preparatory K-12 institutions.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Globally accepted diploma validation</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Rigorous 5-year cyclical audit</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Globally accepted diploma validation</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Rigorous 5-year cyclical audit</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-university"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-government-line"></i></div>
                 <h3 class="curriculum-card-title">Middle States Association (MSA)</h3>
                 <p class="curriculum-card-desc">Recognized by the U.S. Department of Education, validating our rigorous honors, AP, and dual enrollment collegiate curriculum.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Transferable credits across US colleges</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Academic integrity standard compliance</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Transferable credits across US colleges</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Academic integrity standard compliance</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-award"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-award-line"></i></div>
                 <h3 class="curriculum-card-title">AISF &amp; NCPSA</h3>
                 <p class="curriculum-card-desc">Association of Independent Schools of Florida and National Council for Private School Accreditation, affirming safety, ethics, and scholarship governance.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Florida Step Up for Students compliance</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Low student-teacher ratios guarantee</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Florida Step Up for Students compliance</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Low student-teacher ratios guarantee</div>
                 </div>
             </div>
         </div>

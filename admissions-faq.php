@@ -1,94 +1,145 @@
 <?php
-$page_title = "Admissions FAQs | Mid Florida Scholars";
-$page_description = "Find answers to frequently asked questions about admissions deadlines, uniforms, Florida scholarships, and mid-year transfers at Mid Florida Scholars.";
+$page_title = "Admissions FAQ | Mid Florida Scholars Academy (Grades 9–12)";
+$page_description = "Frequently asked questions about admissions, Early College, documents, transfer students, tuition, scholarships, and contact details at Mid Florida Scholars Academy.";
 $current_page = "admissions-faq";
 include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-question-circle"></i> Admissions &amp; Enrollment
+            <i class="ri-question-line"></i> Admissions • Grades 9–12
         </div>
-        <h1>Admissions Frequently Asked Questions</h1>
+        <h1>Admissions FAQ</h1>
         <p>
-            Common questions regarding applications, rolling admissions, Florida state scholarships, uniforms, and mid-year student transfers.
+            Answers to common questions about Mid Florida Scholars Academy admissions, Early College, requirements, and contact information.
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="how-to-apply.php">Admissions</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Admissions FAQ</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">FAQs</strong>
         </div>
     </div>
 </section>
 
-<!-- FAQ Accordion Section (Cuemath Style) -->
+<!-- FAQ Accordion Section -->
 <section class="faq-section">
     <div class="container">
-        <div class="faq-container text-left">
-            <div class="faq-item active">
+        <div class="faq-container text-left gsap-stagger-group">
+            <div class="faq-item active gsap-stagger-item">
                 <button type="button" class="faq-question">
-                    <span>When is the deadline to submit an admissions application?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span>What grades does MFSA serve?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
-                    Mid Florida Scholars operates on a <strong>rolling admissions basis</strong> year-round. Because class sizes are strictly capped to preserve low teacher-student ratios, we encourage families to apply early to secure placement.
+                    MFSA is designed to serve students in Grades 9–12.
                 </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item gsap-stagger-item">
                 <button type="button" class="faq-question">
-                    <span>Do you accept mid-year transfer students?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span>Is MFSA a nonprofit school?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
-                    Yes! We frequently welcome transfer students relocating to Central Florida or seeking a more individualized learning environment mid-semester. Our academic mentors perform an immediate diagnostic to transition credits seamlessly.
+                    Yes. MFSA is organized as a nonprofit educational institution. Additional organizational details may be provided upon request.
                 </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item gsap-stagger-item">
                 <button type="button" class="faq-question">
-                    <span>How do I use my Step Up For Students scholarship here?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span>What is an Early College High School?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
-                    Simply provide your Step Up Award ID letter to our admissions office. We verify your award in the state portal and deduct the scholarship voucher directly from your family's annual tuition balance.
+                    An Early College approach emphasizes college preparation and may include opportunities for eligible high school students to take college courses. Any dual enrollment opportunity depends on formal college partnerships and eligibility requirements.
                 </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item gsap-stagger-item">
                 <button type="button" class="faq-question">
-                    <span>Can I schedule a free trial class before applying?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span>Does enrollment guarantee dual enrollment or college credit?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
-                    Absolutely! We believe experiencing our teaching firsthand is the best way to evaluate our academy. Click "Book Free Trial" anywhere on the site to schedule your 1:1 session with a certified tutor.
+                    No. Dual enrollment participation depends on college partner availability, admission criteria, prerequisites, and the college's policies. College credit is determined by the college.
                 </div>
             </div>
 
-            <div class="faq-item">
+            <div class="faq-item gsap-stagger-item">
                 <button type="button" class="faq-question">
-                    <span>Do students wear school uniforms?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span>What documents are needed to apply?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
-                    For on-campus day students, uniforms are ordered directly through our official partner, Lands' End School. Uniforms build school pride, eliminate morning stress, and keep focus centered on learning.
+                    Families may be asked to provide an application, prior academic records, proof of age, and other required enrollment documents. MFSA will provide the current checklist.
+                </div>
+            </div>
+
+            <div class="faq-item gsap-stagger-item">
+                <button type="button" class="faq-question">
+                    <span>Can transfer students apply?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
+                </button>
+                <div class="faq-answer">
+                    Transfer students may apply, subject to application review, grade placement, available space, and the school's credit evaluation process.
+                </div>
+            </div>
+
+            <div class="faq-item gsap-stagger-item">
+                <button type="button" class="faq-question">
+                    <span>How much is tuition?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
+                </button>
+                <div class="faq-answer">
+                    Please refer to the official tuition schedule or contact admissions for current approved tuition and fees.
+                </div>
+            </div>
+
+            <div class="faq-item gsap-stagger-item">
+                <button type="button" class="faq-question">
+                    <span>Are scholarships available?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
+                </button>
+                <div class="faq-answer">
+                    Any scholarship or financial assistance opportunity will be announced when funding and eligibility have been confirmed.
+                </div>
+            </div>
+
+            <div class="faq-item gsap-stagger-item">
+                <button type="button" class="faq-question">
+                    <span>Where is the school located?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
+                </button>
+                <div class="faq-answer">
+                    4307 Vineland Road, Suite H-12. Orlando, FL 32811
+                </div>
+            </div>
+
+            <div class="faq-item gsap-stagger-item">
+                <button type="button" class="faq-question">
+                    <span>How can I contact admissions?</span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
+                </button>
+                <div class="faq-answer">
+                    407-533-9672<br>
+                    <a href="mailto:info@midfloridascholarsacademy.org" style="color: #9A6917; font-weight: 700;">info@midfloridascholarsacademy.org</a>
                 </div>
             </div>
         </div>
 
         <div style="text-align: center; margin-top: 40px;">
-            <a href="how-to-apply.php" class="btn btn-primary btn-lg">
-                Start Your Application Today <i class="fas fa-arrow-right"></i>
+            <a href="how-to-apply.php#packet-form" class="btn btn-primary btn-lg">
+                REQUEST AN ADMISSIONS PACKET <i class="ri-arrow-right-line"></i>
             </a>
         </div>
     </div>
 </section>
 
-<!-- Bottom CTA Banner -->
+<!-- Bottom Admissions CTA -->
 <?php include_once __DIR__ . '/includes/cta-tour.php'; ?>
 
 <?php include_once __DIR__ . '/includes/footer.php'; ?>

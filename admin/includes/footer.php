@@ -18,5 +18,10 @@
 
 <!-- Master Admin JavaScript -->
 <script src="assets/js/admin.js"></script>
+<script>
+    if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+    }
+</script>
 </body>
 </html>

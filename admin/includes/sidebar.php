@@ -21,7 +21,7 @@
         <ul class="sidebar-nav">
             <li class="sidebar-nav-item <?php echo ($activeNav === 'dashboard') ? 'active' : ''; ?>">
                 <a href="index.php" class="sidebar-nav-link">
-                    <i class="fas fa-chart-pie"></i>
+                    <i class="ri-dashboard-line"></i>
                     <span>Dashboard</span>
                 </a>
             </li>
@@ -31,7 +31,7 @@
         <ul class="sidebar-nav">
             <li class="sidebar-nav-item <?php echo ($activeNav === 'leads') ? 'active' : ''; ?>">
                 <a href="leads.php" class="sidebar-nav-link">
-                    <i class="fas fa-user-tag"></i>
+                    <i class="ri-user-follow-line"></i>
                     <span>Leads (Contacts)</span>
                     <?php if (($newLeadsCount ?? 0) > 0): ?>
                         <span class="nav-badge badge-primary"><?php echo $newLeadsCount; ?></span>
@@ -40,7 +40,7 @@
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'tours') ? 'active' : ''; ?>">
                 <a href="tours.php" class="sidebar-nav-link">
-                    <i class="fas fa-calendar-check"></i>
+                    <i class="ri-calendar-check-line"></i>
                     <span>Campus Tours</span>
                     <?php if ($pendingToursCount > 0): ?>
                         <span class="nav-badge badge-gold"><?php echo $pendingToursCount; ?></span>
@@ -49,7 +49,7 @@
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'inquiries') ? 'active' : ''; ?>">
                 <a href="inquiries.php" class="sidebar-nav-link">
-                    <i class="fas fa-envelope-open-text"></i>
+                    <i class="ri-mail-open-line"></i>
                     <span>Inquiries</span>
                     <?php if ($newInquiriesCount > 0): ?>
                         <span class="nav-badge badge-primary"><?php echo $newInquiriesCount; ?></span>
@@ -58,7 +58,7 @@
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'applications') ? 'active' : ''; ?>">
                 <a href="applications.php" class="sidebar-nav-link">
-                    <i class="fas fa-user-graduate"></i>
+                    <i class="ri-graduation-cap-line"></i>
                     <span>Applications</span>
                     <?php if ($reviewAppsCount > 0): ?>
                         <span class="nav-badge badge-gold"><?php echo $reviewAppsCount; ?></span>
@@ -67,7 +67,7 @@
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'transcripts') ? 'active' : ''; ?>">
                 <a href="transcripts.php" class="sidebar-nav-link">
-                    <i class="fas fa-file-invoice"></i>
+                    <i class="ri-file-list-3-line"></i>
                     <span>Transcripts</span>
                     <?php if ($processingTranscriptsCount > 0): ?>
                         <span class="nav-badge"><?php echo $processingTranscriptsCount; ?></span>
@@ -80,25 +80,25 @@
         <ul class="sidebar-nav">
             <li class="sidebar-nav-item <?php echo ($activeNav === 'events') ? 'active' : ''; ?>">
                 <a href="events.php" class="sidebar-nav-link">
-                    <i class="fas fa-calendar-alt"></i>
+                    <i class="ri-calendar-event-line"></i>
                     <span>Calendar Events</span>
                 </a>
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'blog') ? 'active' : ''; ?>">
                 <a href="blog-posts.php" class="sidebar-nav-link">
-                    <i class="fas fa-feather-alt"></i>
+                    <i class="ri-article-line"></i>
                     <span>Blog &amp; Articles</span>
                 </a>
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'testimonials') ? 'active' : ''; ?>">
                 <a href="testimonials-manage.php" class="sidebar-nav-link">
-                    <i class="fas fa-quote-right"></i>
+                    <i class="ri-chat-quote-line"></i>
                     <span>Testimonials</span>
                 </a>
             </li>
             <li class="sidebar-nav-item <?php echo ($activeNav === 'faculty') ? 'active' : ''; ?>">
                 <a href="faculty.php" class="sidebar-nav-link">
-                    <i class="fas fa-chalkboard-teacher"></i>
+                    <i class="ri-presentation-line"></i>
                     <span>Faculty &amp; Staff</span>
                 </a>
             </li>
@@ -108,13 +108,13 @@
         <ul class="sidebar-nav">
             <li class="sidebar-nav-item <?php echo ($activeNav === 'settings') ? 'active' : ''; ?>">
                 <a href="settings.php" class="sidebar-nav-link">
-                    <i class="fas fa-sliders-h"></i>
+                    <i class="ri-settings-4-line"></i>
                     <span>Settings</span>
                 </a>
             </li>
             <li class="sidebar-nav-item">
                 <a href="logout.php" class="sidebar-nav-link" style="color: #fca5a5;">
-                    <i class="fas fa-sign-out-alt" style="color: #f87171;"></i>
+                    <i class="ri-logout-box-r-line" style="color: #f87171;"></i>
                     <span>Sign Out</span>
                 </a>
             </li>
@@ -133,7 +133,7 @@
             </div>
         </div>
         <a href="logout.php" class="logout-icon" title="Sign Out">
-            <i class="fas fa-power-off"></i>
+            <i class="ri-shut-down-line"></i>
         </a>
     </div>
 </aside>

@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-graduation-cap"></i> Proven Outcomes
+            <i class="ri-graduation-cap-line"></i> Proven Outcomes
         </div>
         <h1>100% College Acceptance &amp; Alumni Success</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="about.php">About</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Alumni Success</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Alumni Success</strong>
         </div>
     </div>
 </section>
@@ -49,10 +49,10 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- University Placements (Cuemath Style Cards) -->
+<!-- University Placements (University Placements Matrix) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag blue"><i class="fas fa-university"></i> Higher Education Destination</span>
+        <span class="section-tag blue"><i class="ri-government-line"></i> Higher Education Destination</span>
         <h2 class="section-title">Where Our <span class="highlight">Graduates Go</span></h2>
         <p class="section-subtitle">
             A small sample of the distinguished institutions where Mid Florida Scholars alumni have matriculated.
@@ -60,47 +60,47 @@ include_once __DIR__ . '/includes/header.php';
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-landmark"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-building-line"></i></div>
                 <h3 class="curriculum-card-title">National Research Universities</h3>
                 <p class="curriculum-card-desc">Graduates enrolled in competitive engineering, pre-med, computer science, and business faculties nationwide.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Columbia University</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Stanford University</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Massachusetts Institute of Technology (MIT)</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Duke University</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Columbia University</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Stanford University</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Massachusetts Institute of Technology (MIT)</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Duke University</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-sun"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-sun-line"></i></div>
                 <h3 class="curriculum-card-title">Florida State Universities</h3>
                 <p class="curriculum-card-desc">Full Bright Futures Scholarship recipients attending top tier Florida public institutions with advanced standing.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> University of Florida (UF) - Honors</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Florida State University (FSU)</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> University of Central Florida (UCF)</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> University of South Florida (USF)</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> University of Florida (UF) - Honors</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Florida State University (FSU)</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> University of Central Florida (UCF)</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> University of South Florida (USF)</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-music"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-music-2-line"></i></div>
                 <h3 class="curriculum-card-title">Specialized Conservatories</h3>
                 <p class="curriculum-card-desc">Competitive student-athletes and performing artists matriculating into elite music, theatre, and athletic faculties.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Juilliard School of Music</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Berklee College of Music</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> NCAA Division I athletic signees</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Juilliard School of Music</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Berklee College of Music</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> NCAA Division I athletic signees</div>
                 </div>
             </div>
         </div>
 
         <div style="margin-top: 40px; display: flex; justify-content: center; gap: 16px;">
             <a href="alumni-transcript-request.php" class="btn btn-outline">
-                <i class="fas fa-file-alt"></i> Request Official Transcripts
+                <i class="ri-file-text-line"></i> Request Official Transcripts
             </a>
             <button type="button" class="btn btn-primary open-trial-modal">
-                Start Your College Prep Journey <i class="fas fa-arrow-right"></i>
+                Start Your College Prep Journey <i class="ri-arrow-right-line"></i>
             </button>
         </div>
     </div>

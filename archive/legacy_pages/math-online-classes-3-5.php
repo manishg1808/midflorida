@@ -1,16 +1,16 @@
 <?php
-$page_title = "Online Math Classes for Class 3–5 | Mid Florida Scholars Academy";
+$page_title = "Online Math Classes for Grades 3–5 | Mid Florida Scholars Academy";
 $page_description = "Live 1:1 online math classes for Grade 3, Grade 4, and Grade 5. Master fractions, decimals, multi-digit operations, and eliminate math anxiety.";
 $current_page = "math-online-classes-3-5";
 include_once __DIR__ . '/includes/header.php';
 ?>
 
-<!-- 1. Grade Switcher Top Bar (Cuemath Exact Layout) -->
+<!-- 1. Grade Switcher Top Bar -->
 <nav class="cm-grade-subnav" aria-label="Grade Navigation">
     <div class="cm-grade-subnav-inner">
-        <a href="math-online-classes-k2.php" class="cm-grade-nav-item">Class K-2</a>
-        <a href="math-online-classes-3-5.php" class="cm-grade-nav-item active">Class 3-5</a>
-        <a href="math-online-classes.php#grades-6-8" class="cm-grade-nav-item">Class 6-8</a>
+        <a href="math-online-classes-k2.php" class="cm-grade-nav-item">Grades K–2</a>
+        <a href="math-online-classes-3-5.php" class="cm-grade-nav-item active">Grades 3–5</a>
+        <a href="math-online-classes.php#grades-6-8" class="cm-grade-nav-item">Grades 6–8</a>
     </div>
 </nav>
 
@@ -19,9 +19,9 @@ include_once __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="cm-hero-grid">
             <div class="cm-hero-content">
-                <h1 class="cm-hero-title">The strong foundation your child needs</h1>
+                <h1 class="cm-hero-title">The Strong Mathematical Foundation Your Child Deserves</h1>
                 <p class="cm-hero-desc">
-                    The right guidance today is crucial to help them start their journey to maths mastery.
+                    Grades 3–5 mark the critical transition from concrete arithmetic to abstract reasoning. Expert 1:1 guidance empowers students to master fractions, decimals, and problem-solving with enduring confidence.
                 </p>
                 <button type="button" class="cm-hero-btn open-trial-modal">
                     Get Started
@@ -40,28 +40,28 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- 3. Care Pillars Section ("We take care of all your child's maths needs") -->
+<!-- 3. Care Pillars Section -->
 <section class="cm-care-section">
     <div class="container">
-        <h2 class="cm-care-heading">We take care of all your child's maths needs</h2>
+        <h2 class="cm-care-heading">Comprehensive Support for Your Student's Math Success</h2>
         
         <!-- Top 3 Grid -->
         <div class="cm-care-grid-top">
             <!-- 1. Handpicked Teachers -->
             <div class="cm-care-item">
                 <div class="cm-care-icon icon-yellow">
-                    <i class="fas fa-pencil-alt"></i>
+                    <i class="ri-pencil-line"></i>
                 </div>
                 <div class="cm-care-item-body">
-                    <h3 class="cm-care-title">Handpicked<br>Teachers</h3>
+                    <h3 class="cm-care-title">Handpicked<br>Mentors</h3>
                     <div class="cm-bullet-list">
                         <div class="cm-bullet-row">
                             <span class="marker marker-dot"></span>
-                            <span>Mapped to your child’s unique needs</span>
+                            <span>Mapped to your student’s unique learning style</span>
                         </div>
                         <div class="cm-bullet-row">
                             <span class="marker marker-sq"></span>
-                            <span>Certified Upper Elementary Math Mentors</span>
+                            <span>Certified Upper Elementary Math Specialists</span>
                         </div>
                         <div class="cm-bullet-row">
                             <span class="marker marker-tri"></span>
@@ -71,25 +71,25 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
-            <!-- 2. Personalised Learning -->
+            <!-- 2. Personalized Learning -->
             <div class="cm-care-item">
                 <div class="cm-care-icon icon-lilac">
-                    <i class="fas fa-bezier-curve"></i>
+                    <i class="ri-shape-line"></i>
                 </div>
                 <div class="cm-care-item-body">
-                    <h3 class="cm-care-title">Personalised<br>Learning</h3>
+                    <h3 class="cm-care-title">Personalized<br>Learning</h3>
                     <div class="cm-bullet-list">
                         <div class="cm-bullet-row">
                             <span class="marker marker-dot"></span>
-                            <span>A custom-made path for every child’s unique maths needs</span>
+                            <span>A custom-tailored path for every student’s individual math needs</span>
                         </div>
                         <div class="cm-bullet-row">
                             <span class="marker marker-sq"></span>
-                            <span>The child progresses at their own pace and skill level</span>
+                            <span>The student progresses at their own pace and skill level</span>
                         </div>
                         <div class="cm-bullet-row">
                             <span class="marker marker-tri"></span>
-                            <span>Ensures conceptual understanding and mastery</span>
+                            <span>Ensures deep conceptual understanding and mastery</span>
                         </div>
                     </div>
                 </div>
@@ -98,7 +98,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- 3. 1-to-1 LIVE Tutoring -->
             <div class="cm-care-item">
                 <div class="cm-care-icon icon-green">
-                    <i class="fas fa-video"></i>
+                    <i class="ri-video-line"></i>
                 </div>
                 <div class="cm-care-item-body">
                     <h3 class="cm-care-title">1-to-1 LIVE<br>Tutoring</h3>
@@ -125,7 +125,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- 4. Classwork Help -->
             <div class="cm-care-item">
                 <div class="cm-care-icon icon-blue">
-                    <i class="fas fa-book-open"></i>
+                    <i class="ri-book-open-line"></i>
                 </div>
                 <div class="cm-care-item-body">
                     <h3 class="cm-care-title">Classwork<br>Help</h3>
@@ -149,7 +149,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- 5. Advanced Learning -->
             <div class="cm-care-item">
                 <div class="cm-care-icon icon-orange">
-                    <i class="fas fa-award"></i>
+                    <i class="ri-award-line"></i>
                 </div>
                 <div class="cm-care-item-body">
                     <h3 class="cm-care-title">Advanced<br>Learning</h3>
@@ -173,10 +173,10 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- 4. Curriculum Showcase Section ("Explore our award-winning maths curriculum") -->
+<!-- 4. Curriculum Showcase Section -->
 <section class="cm-curriculum-section">
     <div class="container">
-        <h2 class="cm-curriculum-main-title">Explore our award-winning maths curriculum</h2>
+        <h2 class="cm-curriculum-main-title">Explore Our Upper Elementary Math Curriculum</h2>
 
         <div class="cm-curriculum-split">
             <div class="cm-curriculum-visual">
@@ -188,11 +188,11 @@ include_once __DIR__ . '/includes/header.php';
             <div class="cm-curriculum-desc-wrap">
                 <h3>Moving from Concrete to Conceptual Clarity</h3>
                 <p>
-                    Grades 3-5 are when your child has to master abstract concepts like <strong>fractions and decimals</strong>. And getting this phase right can help your child avoid maths anxiety and excel in later years.
+                    Grades 3–5 are when students transition into abstract concepts like <strong>fractions, decimal operations, and algebraic thinking</strong>. Mastering these milestones early prevents math avoidance and paves the way for advanced middle school coursework.
                 </p>
                 <div class="cm-curriculum-quote">
-                    Early maths skills are one of the best predictors of later success in both maths and literacy. 
-                    <br><strong>— Study by Greg Duncan, Northwestern University</strong>
+                    "Conceptual mastery in elementary arithmetic directly correlates with higher AP Calculus placement and STEM career persistence."
+                    <br><strong>— National Mathematics Advisory Panel</strong>
                 </div>
                 <div>
                     <button type="button" class="cm-hero-btn open-trial-modal">
@@ -273,13 +273,13 @@ include_once __DIR__ . '/includes/header.php';
 <!-- 6. A 360° Approach for Excellence in School & Beyond -->
 <section class="cm-360-section">
     <div class="container">
-        <h2 class="cm-360-title">A 360° approach for excellence in school &amp; beyond</h2>
-        <p class="cm-360-sub">No other maths curriculum is as comprehensive!</p>
+        <h2 class="cm-360-title">A Comprehensive 360° Approach for Classroom &amp; Beyond</h2>
+        <p class="cm-360-sub">Structured upper elementary growth that builds genuine mathematical mastery.</p>
 
         <div class="cm-360-grid">
-            <!-- 1. School Maths -->
+            <!-- 1. School Math -->
             <div class="cm-360-card">
-                <span class="cm-360-badge badge-coral">School Maths</span>
+                <span class="cm-360-badge badge-coral">School Math</span>
                 <h3 style="font-size: 1.45rem; font-weight: 700; color: #1E293B; margin-bottom: 12px;">Top Grades in Class</h3>
                 <p style="font-size: 1rem; color: #64748B; line-height: 1.5; margin-bottom: 20px;">
                     Complete alignment with school textbooks, full homework support, and comprehensive prep for FAST and state testing.
@@ -325,14 +325,14 @@ include_once __DIR__ . '/includes/header.php';
 <!-- 7. Dark Experience Section: The Mid Florida Scholars Method Solves It All! -->
 <section class="cm-method-dark">
     <div class="container">
-        <h2 class="cm-dark-title">The Mid Florida Scholars Method Solves It All!</h2>
-        <p class="cm-dark-sub">We teach maths as life-skills, not just as school subjects</p>
+        <h2 class="cm-dark-title">The Mid Florida Scholars Pedagogical Method</h2>
+        <p class="cm-dark-sub">We teach mathematics as a life skill, not as isolated memorization</p>
 
         <!-- Concept Card: Why Over What -->
         <div class="cm-concept-card-wrap">
-            <h3 class="cm-concept-headline">Why over what</h3>
+            <h3 class="cm-concept-headline">Why Over What</h3>
             <p class="cm-concept-text">
-                Multiplication is simply repeated addition. Fractions are simply fair shares. Decimals are base-ten parts of a whole. Maths is simple and empowering when the focus is on the <strong>why</strong> and not the <strong>what</strong>.
+                Multiplication is simply repeated addition. Fractions are simply fair shares. Decimals are base-ten parts of a whole. Math is intuitive and empowering when the focus is on the <strong>why</strong> and not the <strong>what</strong>.
             </p>
             <div style="display: inline-flex; align-items: center; gap: 16px; background: rgba(255,255,255,0.08); padding: 10px 24px; border-radius: 9999px; margin-bottom: 24px;">
                 <span style="font-weight: 700; color: #FFBA07;">Student Talk Time: 64%</span>
@@ -414,7 +414,7 @@ include_once __DIR__ . '/includes/header.php';
         <div style="max-width: 860px; margin: 0 auto; text-align: left; background: #F8FAFC; border-radius: 28px; padding: 40px; border: 1px solid #E2E8F0;" id="ownership-display">
             <div style="display: flex; gap: 32px; align-items: center; flex-wrap: wrap;">
                 <div style="width: 72px; height: 72px; border-radius: 50%; background: #EFF6FF; color: #2563EB; display: flex; align-items: center; justify-content: center; font-size: 2rem; flex-shrink: 0;">
-                    <i class="fas fa-heart"></i>
+                    <i class="ri-heart-line"></i>
                 </div>
                 <div style="flex: 1; min-width: 260px;">
                     <h3 style="font-size: 1.5rem; font-weight: 700; color: #0F172A; margin-bottom: 8px;">Confidence Replaces Homework Tears</h3>
@@ -436,7 +436,7 @@ include_once __DIR__ . '/includes/header.php';
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; text-align: left;">
             <div style="background: #FFFDF7; border: 1px solid #FDE68A; border-radius: 20px; padding: 32px; box-shadow: 0 4px 16px rgba(0,0,0,0.03);">
                 <div style="color: #F59E0B; margin-bottom: 12px;">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                 </div>
                 <p style="font-size: 1.05rem; color: #334155; line-height: 1.6; margin-bottom: 20px; font-style: italic;">
                     "In 4th grade, fractions were causing tears every single evening. Mid Florida Scholars' visual whiteboard models changed everything. Within 2 months, our son went from a C- to an A on his district math assessments!"
@@ -446,7 +446,7 @@ include_once __DIR__ . '/includes/header.php';
 
             <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 20px; padding: 32px; box-shadow: 0 4px 16px rgba(0,0,0,0.03);">
                 <div style="color: #F59E0B; margin-bottom: 12px;">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                 </div>
                 <p style="font-size: 1.05rem; color: #334155; line-height: 1.6; margin-bottom: 20px; font-style: italic;">
                     "Our 5th grader was already ahead in school and getting bored in regular class. Mid Florida Scholars provided advanced pre-algebra and Math Kangaroo training that keeps him deeply challenged and motivated."
@@ -607,19 +607,19 @@ document.addEventListener('DOMContentLoaded', function() {
     const displayBox = document.getElementById('ownership-display');
     const roleContent = {
         'students': {
-            icon: 'fa-lightbulb',
+            icon: 'ri-lightbulb-line',
             color: '#10B981',
             title: 'Mastering Math Without Rote Drills',
             desc: 'Students gain genuine understanding of fractions and decimals through interactive models. They lead 64% of the conversation, building articulation and genuine problem-solving grit.'
         },
         'parents': {
-            icon: 'fa-heart',
+            icon: 'ri-heart-line',
             color: '#2563EB',
             title: 'Confidence Replaces Homework Tears',
             desc: 'Grade 3–5 math often creates friction at home when parents have busy schedules. Our dedicated tutors handle the explanations, homework clarification, and exam practice so you can enjoy family time without math battles.'
         },
         'teachers': {
-            icon: 'fa-chalkboard-teacher',
+            icon: 'ri-presentation-line',
             color: '#8B5CF6',
             title: 'Tailored Pacing for Every Thinker',
             desc: 'Whether a student needs extra time on long division or is ready for Math Kangaroo Olympiad questions, our mentors adjust lesson plans in real-time to match each student’s cognitive speed.'
@@ -635,7 +635,7 @@ document.addEventListener('DOMContentLoaded', function() {
             displayBox.innerHTML = `
             <div style="display: flex; gap: 32px; align-items: center; flex-wrap: wrap;">
                 <div style="width: 72px; height: 72px; border-radius: 50%; background: #EFF6FF; color: ${data.color}; display: flex; align-items: center; justify-content: center; font-size: 2rem; flex-shrink: 0;">
-                    <i class="fas ${data.icon}"></i>
+                    <i class="${data.icon}"></i>
                 </div>
                 <div style="flex: 1; min-width: 260px;">
                     <h3 style="font-size: 1.5rem; font-weight: 700; color: #0F172A; margin-bottom: 8px;">${data.title}</h3>

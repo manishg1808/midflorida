@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-cubes"></i> Grades 6 through 8
+            <i class="ri-stack-line"></i> Grades 6 through 8
         </div>
         <h1>Middle School: Independence &amp; Rigor</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="academics-overview.php">Academics</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Middle School</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Middle School</strong>
         </div>
     </div>
 </section>
@@ -41,7 +41,7 @@ include_once __DIR__ . '/includes/header.php';
                     Qualified middle schoolers can accelerate into high school Algebra 1 and Geometry credits, giving them a decisive advantage heading into 9th grade.
                 </p>
                 <button type="button" class="btn btn-primary open-trial-modal">
-                    Book Free Grade 6–8 Trial <i class="fas fa-arrow-right"></i>
+                    Book Free Grade 6–8 Trial <i class="ri-arrow-right-line"></i>
                 </button>
             </div>
             <div>
@@ -53,10 +53,10 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- Curriculum Highlights (Cuemath Style Cards) -->
+<!-- Curriculum Highlights (Academic Core Pillars) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-award"></i> Curriculum Highlights</span>
+        <span class="section-tag"><i class="ri-award-line"></i> Curriculum Highlights</span>
         <h2 class="section-title">Core Pillars of <span class="highlight">Middle School</span></h2>
         <p class="section-subtitle">
             Cultivating rigorous mathematical logic, persuasive writing, and scientific experimentation.
@@ -64,35 +64,35 @@ include_once __DIR__ . '/includes/header.php';
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-square-root-alt"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-function-line"></i></div>
                 <h3 class="curriculum-card-title">Accelerated Math &amp; Algebra 1</h3>
                 <p class="curriculum-card-desc">Mastering pre-algebra, integers, multi-step linear equations, and coordinate plane geometry with visual tools.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> High school credit eligibility in 8th grade</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Graphing linear functions and systems</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> AMC 8 Math Olympiad problem solving</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> High school credit eligibility in 8th grade</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Graphing linear functions and systems</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> AMC 8 Math Olympiad problem solving</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-pen-nib"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-quill-pen-line"></i></div>
                 <h3 class="curriculum-card-title">Advanced Literature &amp; Essay Writing</h3>
                 <p class="curriculum-card-desc">Close textual analysis, thesis formulation, persuasive essay drafting, and speech debate presentations.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Classic &amp; contemporary literature analysis</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Formal research paper mechanics &amp; MLA citations</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Rhetorical devices &amp; public speaking</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Classic &amp; contemporary literature analysis</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Formal research paper mechanics &amp; MLA citations</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Rhetorical devices &amp; public speaking</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-atom"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-atom-line"></i></div>
                 <h3 class="curriculum-card-title">Integrated Laboratory Sciences</h3>
                 <p class="curriculum-card-desc">Rigorous exploration of earth systems, cellular biology, physical forces, chemistry, and environmental labs.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Full lab reports with hypotheses and data tables</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Newton's laws &amp; energy transformations</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Genetics, cellular mitosis &amp; ecosystems</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Full lab reports with hypotheses and data tables</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Newton's laws &amp; energy transformations</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Genetics, cellular mitosis &amp; ecosystems</div>
                 </div>
             </div>
         </div>

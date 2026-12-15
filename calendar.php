@@ -1,87 +1,80 @@
 <?php
-$page_title = "Academic School Calendar 2026-2027 | Mid Florida Scholars";
-$page_description = "Official 2026-2027 academic calendar, holidays, marking periods, and key dates for Mid Florida Scholars Academy.";
+$page_title = "School Calendar | Mid Florida Scholars Academy (Grades 9–12)";
+$page_description = "Official academic calendar details for Mid Florida Scholars Academy (Academic year 2027).";
 $current_page = "calendar";
 include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-calendar-alt"></i> 2026–2027 Academic Year
+            <i class="ri-calendar-line"></i> School Information • School Calendar
         </div>
-        <h1>School Calendar &amp; Important Dates</h1>
+        <h1>School Calendar</h1>
         <p>
-            Stay synchronized with key semester dates, marking periods, holidays, and student milestones throughout the academic year.
+            Academic year dates, holidays, school closures, grading periods, examination periods, and parent conferences.
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <a href="about.php">Our School</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Calendar</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <a href="school-information.php">School Information</a>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Calendar</strong>
         </div>
     </div>
 </section>
 
-<!-- Calendar Events List Section (Cuemath Style) -->
-<section style="padding: 70px 0 90px; background: var(--bg-gray);">
-    <div class="container" style="max-width: 900px;">
-        <div style="text-align: center; margin-bottom: 40px;">
-            <span class="section-tag"><i class="fas fa-clock"></i> Upcoming Events</span>
-            <h2 class="section-title">Academic Milestones &amp; <span class="highlight">Holidays</span></h2>
-            <div style="margin-top: 16px;">
-                <button type="button" onclick="alert('Downloading 2026-2027 Academic Calendar PDF...');" class="btn btn-primary btn-sm">
-                    <i class="fas fa-file-pdf"></i> Download Official Calendar (PDF)
-                </button>
-            </div>
-        </div>
-
-        <div style="display: flex; flex-direction: column; gap: 16px;">
-            <!-- Event 1 -->
-            <div style="background: #FFFFFF; border-radius: var(--radius-md); border: 1px solid var(--border); padding: 20px 24px; display: flex; align-items: center; gap: 24px; box-shadow: var(--shadow-xs);">
-                <div style="width: 68px; height: 68px; background: var(--cuemath-yellow-light); border: 1px solid var(--cuemath-yellow); border-radius: var(--radius-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <span style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 900; color: var(--ink); line-height: 1;">30</span>
-                    <span style="font-size: 0.75rem; font-weight: 800; color: #B38100; text-transform: uppercase;">OCT</span>
-                </div>
-                <div style="flex: 1;">
-                    <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent-blue); text-transform: uppercase; margin-bottom: 2px;">School Schedule</div>
-                    <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--ink); margin-bottom: 4px;">Half Day - Fall Festivities</h3>
-                    <p style="font-size: 0.9rem; color: var(--ink-muted); margin: 0;">Dismissal at 12:00 PM for all divisions. Afternoon 1:1 online sessions continue as normal.</p>
-                </div>
+<!-- School Calendar Editorial Ledger -->
+<section class="mfsa-values-section">
+    <div class="container">
+        <div class="mfsa-values-layout gsap-reveal">
+            <div class="mfsa-values-intro">
+                <span class="mfsa-eyebrow"><i class="ri-calendar-line"></i> Academic Schedule</span>
+                <h2 class="mfsa-values-heading">School calendar</h2>
+                <p class="mfsa-values-lead">
+                    The official academic calendar will be posted here after approval. It will include the first and last days of instruction, holidays, school closures, grading periods, examination periods, parent conferences, and other important dates.
+                </p>
             </div>
 
-            <!-- Event 2 -->
-            <div style="background: #FFFFFF; border-radius: var(--radius-md); border: 1px solid var(--border); padding: 20px 24px; display: flex; align-items: center; gap: 24px; box-shadow: var(--shadow-xs);">
-                <div style="width: 68px; height: 68px; background: var(--accent-blue-light); border: 1px solid var(--accent-blue); border-radius: var(--radius-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <span style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 900; color: var(--accent-blue); line-height: 1;">23</span>
-                    <span style="font-size: 0.75rem; font-weight: 800; color: var(--accent-blue); text-transform: uppercase;">NOV</span>
+            <div class="mfsa-values-list gsap-stagger-group">
+                <div class="mfsa-value-row gsap-stagger-item">
+                    <div class="mfsa-value-num">01</div>
+                    <div class="mfsa-value-body">
+                        <h3><i class="ri-calendar-2-line"></i> Academic year</h3>
+                        <p><strong>2027</strong></p>
+                    </div>
                 </div>
-                <div style="flex: 1;">
-                    <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent-emerald); text-transform: uppercase; margin-bottom: 2px;">Holiday Break</div>
-                    <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--ink); margin-bottom: 4px;">Thanksgiving Recess</h3>
-                    <p style="font-size: 0.9rem; color: var(--ink-muted); margin: 0;">Campus and administrative offices closed through Friday, November 27. Classes resume Monday, Nov 30.</p>
-                </div>
-            </div>
 
-            <!-- Event 3 -->
-            <div style="background: #FFFFFF; border-radius: var(--radius-md); border: 1px solid var(--border); padding: 20px 24px; display: flex; align-items: center; gap: 24px; box-shadow: var(--shadow-xs);">
-                <div style="width: 68px; height: 68px; background: var(--accent-emerald-light); border: 1px solid var(--accent-emerald); border-radius: var(--radius-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <span style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 900; color: var(--accent-emerald); line-height: 1;">18</span>
-                    <span style="font-size: 0.75rem; font-weight: 800; color: var(--accent-emerald); text-transform: uppercase;">DEC</span>
+                <div class="mfsa-value-row gsap-stagger-item">
+                    <div class="mfsa-value-num">02</div>
+                    <div class="mfsa-value-body">
+                        <h3><i class="ri-calendar-check-line"></i> First day of school</h3>
+                        <p><strong>8/10/2027</strong></p>
+                    </div>
                 </div>
-                <div style="flex: 1;">
-                    <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent-blue); text-transform: uppercase; margin-bottom: 2px;">Semester Milestone</div>
-                    <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--ink); margin-bottom: 4px;">End of Semester 1 &bull; Winter Break Begins</h3>
-                    <p style="font-size: 0.9rem; color: var(--ink-muted); margin: 0;">Final examinations completed. Winter recess continues through January 4, 2027.</p>
+
+                <div class="mfsa-value-row gsap-stagger-item">
+                    <div class="mfsa-value-num">03</div>
+                    <div class="mfsa-value-body">
+                        <h3><i class="ri-flag-line"></i> Last day of school</h3>
+                        <p><strong>5/26/2027</strong></p>
+                    </div>
+                </div>
+
+                <div class="mfsa-value-row gsap-stagger-item">
+                    <div class="mfsa-value-num">04</div>
+                    <div class="mfsa-value-body">
+                        <h3><i class="ri-download-2-line"></i> Download the official calendar</h3>
+                        <p><strong>TBD</strong></p>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Bottom CTA Banner -->
+<!-- Bottom Admissions CTA -->
 <?php include_once __DIR__ . '/includes/cta-tour.php'; ?>
 
 <?php include_once __DIR__ . '/includes/footer.php'; ?>

@@ -46,7 +46,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
     
-    <!-- FontAwesome 6 -->
+    <!-- Remix Icon CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- FontAwesome 6 (Fallback) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Admin Master Styles -->
@@ -64,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <?php if ($error): ?>
             <div style="background: #fee2e2; border-left: 4px solid #ef4444; color: #991b1b; padding: 12px 16px; border-radius: 6px; font-size: 0.85rem; margin-bottom: 20px; display: flex; align-items: center; gap: 8px;">
-                <i class="fas fa-exclamation-circle"></i>
+                <i class="ri-error-warning-line"></i>
                 <span><?php echo htmlspecialchars($error); ?></span>
             </div>
         <?php endif; ?>
@@ -73,8 +79,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <div class="adm-form-group">
                 <label class="adm-label" for="loginUsername">Username or Email</label>
                 <div style="position: relative;">
-                    <i class="fas fa-user" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--adm-text-light);"></i>
-                    <input type="text" id="loginUsername" name="username" class="adm-input" style="padding-left: 40px;" placeholder="admin or email" value="<?php echo htmlspecialchars($_POST['username'] ?? 'admin'); ?>" required autofocus>
+                    <i class="ri-user-line" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--adm-text-light);"></i>
+                    <input type="text" id="loginUsername" name="username" class="adm-input" style="padding-left: 40px;" placeholder="Username or email" value="<?php echo htmlspecialchars($_POST['username'] ?? ''); ?>" required autofocus>
                 </div>
             </div>
 
@@ -82,12 +88,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
                     <label class="adm-label" for="loginPassword" style="margin-bottom: 0;">Password</label>
                     <span style="font-size: 0.78rem; color: var(--adm-primary); cursor: pointer;" onclick="const p = document.getElementById('loginPassword'); p.type = p.type === 'password' ? 'text' : 'password';">
-                        <i class="fas fa-eye"></i> Show
+                        <i class="ri-eye-line"></i> Show
                     </span>
                 </div>
                 <div style="position: relative;">
-                    <i class="fas fa-lock" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--adm-text-light);"></i>
-                    <input type="password" id="loginPassword" name="password" class="adm-input" style="padding-left: 40px;" placeholder="••••••••" value="admin123" required>
+                    <i class="ri-lock-line" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--adm-text-light);"></i>
+                    <input type="password" id="loginPassword" name="password" class="adm-input" style="padding-left: 40px;" placeholder="••••••••" value="" required>
                 </div>
             </div>
 
@@ -99,26 +105,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
 
             <button type="submit" class="btn-adm btn-adm-primary" style="width: 100%; padding: 12px; font-size: 0.95rem; justify-content: center;">
-                <i class="fas fa-sign-in-alt"></i> Sign In to Dashboard
+                <i class="ri-login-box-line"></i> Sign In to Dashboard
             </button>
         </form>
 
-        <div class="login-preset-box">
-            <div style="font-weight: 600; color: var(--adm-navy); margin-bottom: 4px;">Quick Demo Access:</div>
-            <div>Username: <strong style="color: var(--adm-primary);">admin</strong> | Password: <strong style="color: var(--adm-primary);">admin123</strong></div>
-            <button type="button" id="fillDemoCredsBtn" class="btn-adm btn-adm-sm btn-adm-outline" style="margin-top: 8px; width: 100%;">
-                <i class="fas fa-magic"></i> Auto-fill Demo Credentials
-            </button>
-        </div>
-
         <div style="text-align: center; margin-top: 24px;">
             <a href="../index.php" style="color: var(--adm-text-muted); text-decoration: none; font-size: 0.84rem; display: inline-flex; align-items: center; gap: 6px;">
-                <i class="fas fa-arrow-left"></i> Return to Public Academy Website
+                <i class="ri-arrow-left-line"></i> Return to Public Academy Website
             </a>
         </div>
     </div>
 </div>
 
 <script src="assets/js/admin.js"></script>
+<script>
+    if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+    }
+</script>
 </body>
 </html>

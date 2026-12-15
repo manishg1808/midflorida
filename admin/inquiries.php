@@ -63,10 +63,10 @@ $inquiries = JsonDb::all('inquiries');
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="exportTableToCSV('inquiriesTable', 'leads-inquiries-midflorida')">
-            <i class="fas fa-file-export"></i> Export CSV
+            <i class="ri-download-2-line"></i> Export CSV
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addInquiryModal')">
-            <i class="fas fa-plus"></i> Record Inquiry
+            <i class="ri-add-line"></i> Record Inquiry
         </button>
     </div>
 </div>
@@ -74,7 +74,7 @@ $inquiries = JsonDb::all('inquiries');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search sender, subject, grade, email..." data-table-search="inquiriesTable">
         </div>
         <div class="filter-selects">
@@ -114,11 +114,11 @@ $inquiries = JsonDb::all('inquiries');
                             <td>
                                 <strong style="color: var(--adm-navy); font-size: 0.92rem;"><?php echo htmlspecialchars($inq['name']); ?></strong><br>
                                 <a href="mailto:<?php echo htmlspecialchars($inq['email']); ?>" style="color: var(--adm-primary); font-size: 0.8rem; text-decoration: none;">
-                                    <i class="fas fa-envelope"></i> <?php echo htmlspecialchars($inq['email']); ?>
+                                    <i class="ri-mail-line"></i> <?php echo htmlspecialchars($inq['email']); ?>
                                 </a>
                                 <?php if (!empty($inq['phone'])): ?>
                                     <span style="font-size: 0.76rem; color: var(--adm-text-muted); display: block;">
-                                        <i class="fas fa-phone"></i> <?php echo htmlspecialchars($inq['phone']); ?>
+                                        <i class="ri-phone-line"></i> <?php echo htmlspecialchars($inq['phone']); ?>
                                     </span>
                                 <?php endif; ?>
                             </td>
@@ -155,13 +155,13 @@ $inquiries = JsonDb::all('inquiries');
                             </td>
                             <td class="no-export" style="text-align: right; white-space: nowrap;">
                                 <button type="button" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-primary); margin-right: 4px;" title="View Message" onclick="openViewModal('<?php echo htmlspecialchars(addslashes($inq['name'])); ?>', '<?php echo htmlspecialchars(addslashes($inq['email'])); ?>', '<?php echo htmlspecialchars(addslashes($inq['phone'] ?? '')); ?>', '<?php echo htmlspecialchars(addslashes($inq['subject'])); ?>', '<?php echo htmlspecialchars(addslashes($inq['message'])); ?>', '<?php echo date('M j, Y g:ia', strtotime($inq['created_at'])); ?>')">
-                                    <i class="fas fa-eye"></i>
+                                    <i class="ri-eye-line"></i>
                                 </button>
                                 <form method="POST" action="inquiries.php" style="display: inline;" onsubmit="return confirm('Delete this inquiry?');">
                                     <input type="hidden" name="action" value="delete_inquiry">
                                     <input type="hidden" name="inquiry_id" value="<?php echo htmlspecialchars($inq['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Inquiry">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -177,7 +177,7 @@ $inquiries = JsonDb::all('inquiries');
 <div class="adm-modal-backdrop" id="viewInquiryModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-envelope-open" style="color: var(--adm-primary);"></i> Parent Inquiry Details</h3>
+            <h3 class="adm-modal-title"><i class="ri-mail-open-line" style="color: var(--adm-primary);"></i> Parent Inquiry Details</h3>
             <button type="button" class="adm-modal-close" data-close-modal="viewInquiryModal">&times;</button>
         </div>
         <div class="adm-modal-body">
@@ -203,7 +203,7 @@ $inquiries = JsonDb::all('inquiries');
             </div>
         </div>
         <div class="adm-modal-footer">
-            <a id="modalReplyBtn" href="#" class="btn-adm btn-adm-primary"><i class="fas fa-reply"></i> Reply via Email</a>
+            <a id="modalReplyBtn" href="#" class="btn-adm btn-adm-primary"><i class="ri-reply-line"></i> Reply via Email</a>
             <button type="button" class="btn-adm btn-adm-outline" data-close-modal="viewInquiryModal">Close</button>
         </div>
     </div>
@@ -213,7 +213,7 @@ $inquiries = JsonDb::all('inquiries');
 <div class="adm-modal-backdrop" id="addInquiryModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-plus-circle" style="color: var(--adm-primary);"></i> Record New Inquiry</h3>
+            <h3 class="adm-modal-title"><i class="ri-add-circle-line" style="color: var(--adm-primary);"></i> Record New Inquiry</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addInquiryModal">&times;</button>
         </div>
         <form method="POST" action="inquiries.php">

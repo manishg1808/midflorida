@@ -38,7 +38,13 @@ try {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
     
-    <!-- FontAwesome 6 -->
+    <!-- Remix Icon CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- FontAwesome 6 (Fallback) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Chart.js CDN for Visual Analytics -->
@@ -59,10 +65,10 @@ try {
         <header class="admin-topbar">
             <div class="topbar-left">
                 <button type="button" class="sidebar-toggle-btn" id="sidebarToggleBtn" aria-label="Toggle Sidebar">
-                    <i class="fas fa-bars"></i>
+                    <i class="ri-menu-line"></i>
                 </button>
                 <div class="breadcrumb-area">
-                    <a href="index.php" class="breadcrumb-item"><i class="fas fa-home"></i> Admin</a>
+                    <a href="index.php" class="breadcrumb-item"><i class="ri-home-4-line"></i> Admin</a>
                     <span style="color: #cbd5e1;">/</span>
                     <span class="breadcrumb-item active"><?php echo htmlspecialchars($pageTitle); ?></span>
                 </div>
@@ -70,12 +76,12 @@ try {
 
             <div class="topbar-right">
                 <div class="topbar-search">
-                    <i class="fas fa-search"></i>
+                    <i class="ri-search-line"></i>
                     <input type="text" placeholder="Global search... (Ctrl+K)" id="globalAdminSearch">
                 </div>
                 
                 <a href="../index.php" target="_blank" class="live-site-btn" title="Open Public Website">
-                    <i class="fas fa-external-link-alt"></i> Live Site
+                    <i class="ri-external-link-line"></i> Live Site
                 </a>
 
                 <div class="user-snippet">
@@ -98,7 +104,7 @@ try {
             ?>
                 <div class="adm-card" style="padding: 14px 20px; margin-bottom: 24px; border-left: 4px solid var(--adm-<?php echo $flash['type']; ?>); display: flex; align-items: center; justify-content: space-between;">
                     <div style="display: flex; align-items: center; gap: 12px;">
-                        <i class="fas fa-info-circle" style="color: var(--adm-<?php echo $flash['type']; ?>); font-size: 1.1rem;"></i>
+                        <i class="ri-information-line" style="color: var(--adm-<?php echo $flash['type']; ?>); font-size: 1.1rem;"></i>
                         <span><?php echo htmlspecialchars($flash['message']); ?></span>
                     </div>
                     <button style="background: none; border: none; cursor: pointer; color: #94a3b8;" onclick="this.parentElement.remove()">&times;</button>

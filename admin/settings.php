@@ -80,7 +80,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
     <!-- General School Configuration Card -->
     <div class="admin-card">
         <div class="admin-card-header">
-            <h2 class="card-title"><i class="fas fa-university" style="color: var(--adm-primary);"></i> School Information</h2>
+            <h2 class="card-title"><i class="ri-government-line" style="color: var(--adm-primary);"></i> School Information</h2>
         </div>
         <div class="admin-card-body">
             <form method="POST" action="settings.php">
@@ -140,7 +140,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
                 </div>
 
                 <button type="submit" class="btn-adm btn-adm-primary">
-                    <i class="fas fa-save"></i> Save School Settings
+                    <i class="ri-save-line"></i> Save School Settings
                 </button>
             </form>
         </div>
@@ -150,7 +150,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
     <div>
         <div class="admin-card">
             <div class="admin-card-header">
-                <h2 class="card-title"><i class="fas fa-lock" style="color: var(--adm-gold);"></i> Admin Security</h2>
+                <h2 class="card-title"><i class="ri-lock-password-line" style="color: var(--adm-gold);"></i> Admin Security</h2>
             </div>
             <div class="admin-card-body">
                 <form method="POST" action="settings.php">
@@ -172,7 +172,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
                     </div>
 
                     <button type="submit" class="btn-adm btn-adm-gold" style="width: 100%;">
-                        <i class="fas fa-key"></i> Update Password
+                        <i class="ri-key-line"></i> Update Password
                     </button>
                 </form>
             </div>
@@ -181,12 +181,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
         <!-- Quick System Status Box -->
         <div class="admin-card">
             <div class="admin-card-header">
-                <h2 class="card-title"><i class="fas fa-server" style="color: var(--adm-info);"></i> System Status</h2>
+                <h2 class="card-title"><i class="ri-server-line" style="color: var(--adm-info);"></i> System Status</h2>
             </div>
             <div class="admin-card-body" style="font-size: 0.84rem;">
                 <div style="display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--adm-border);">
                     <span style="color: var(--adm-text-muted);">Database</span>
-                    <strong style="color: var(--adm-success);"><i class="fas fa-check-circle"></i> JSON Repositories Active</strong>
+                    <strong style="color: var(--adm-success);"><i class="ri-checkbox-circle-line"></i> JSON Repositories Active</strong>
                 </div>
                 <div style="display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--adm-border);">
                     <span style="color: var(--adm-text-muted);">Web Server</span>

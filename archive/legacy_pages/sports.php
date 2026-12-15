@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-running"></i> Wellness &amp; Athletics
+            <i class="ri-run-line"></i> Wellness &amp; Athletics
         </div>
         <h1>Sports, Fitness &amp; Student-Athlete Development</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="about.php">Student Life</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Sports &amp; PE</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Sports &amp; PE</strong>
         </div>
     </div>
 </section>
@@ -41,7 +41,7 @@ include_once __DIR__ . '/includes/header.php';
                     From elementary sports fundamentals to supporting nationally ranked junior athletes, our athletic department instills character, sportsmanship, and mental fortitude.
                 </p>
                 <button type="button" class="btn btn-primary open-trial-modal">
-                    Schedule a Campus Tour <i class="fas fa-arrow-right"></i>
+                    Schedule a Campus Tour <i class="ri-arrow-right-line"></i>
                 </button>
             </div>
             <div>
@@ -53,40 +53,40 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- 3 Athletic Pillars (Cuemath Style) -->
+<!-- 3 Athletic Pillars (Athletic Curriculum Pillars) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-basketball-ball"></i> Athletic Program</span>
+        <span class="section-tag"><i class="ri-basketball-line"></i> Athletic Program</span>
         <h2 class="section-title">The Three Pillars of <span class="highlight">Athletics</span></h2>
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-heartbeat"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-heart-pulse-line"></i></div>
                 <h3 class="curriculum-card-title">Daily Physical Fitness</h3>
                 <p class="curriculum-card-desc">Structured PE classes that develop motor agility, stamina, spatial coordination, and lifelong health habits from Kindergarten up.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Cardiovascular conditioning</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Agility and coordination drills</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Cardiovascular conditioning</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Agility and coordination drills</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-trophy"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-trophy-line"></i></div>
                 <h3 class="curriculum-card-title">Intramural Sports Teams</h3>
                 <p class="curriculum-card-desc">Inclusive seasonal sports leagues in basketball, soccer, cross-country, and volleyball emphasizing sportsmanship and effort.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Basketball &amp; Volleyball leagues</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Track, cross-country &amp; soccer</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Basketball &amp; Volleyball leagues</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Track, cross-country &amp; soccer</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-medal"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-medal-line"></i></div>
                 <h3 class="curriculum-card-title">Elite Student-Athlete Support</h3>
                 <p class="curriculum-card-desc">Specialized academic flexibility, NCAA eligibility tracking, and tournament travel accommodations for competitive athletes.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> NCAA Division I/II pathway clearing</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Pro tournament travel coordination</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> NCAA Division I/II pathway clearing</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Pro tournament travel coordination</div>
                 </div>
             </div>
         </div>

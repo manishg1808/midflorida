@@ -56,10 +56,10 @@ $events = JsonDb::all('events');
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="exportTableToCSV('eventsTable', 'school-events-midflorida')">
-            <i class="fas fa-file-export"></i> Export CSV
+            <i class="ri-download-2-line"></i> Export CSV
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addEventModal')">
-            <i class="fas fa-calendar-plus"></i> Add Event
+            <i class="ri-calendar-event-line"></i> Add Event
         </button>
     </div>
 </div>
@@ -67,7 +67,7 @@ $events = JsonDb::all('events');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search event title, category, location..." data-table-search="eventsTable">
         </div>
         <div class="filter-selects">
@@ -125,10 +125,10 @@ $events = JsonDb::all('events');
                                 <?php endif; ?>
                             </td>
                             <td>
-                                <span style="font-size: 0.82rem; color: var(--adm-text);"><i class="fas fa-clock" style="color: var(--adm-gold);"></i> <?php echo htmlspecialchars($evt['time']); ?></span>
+                                <span style="font-size: 0.82rem; color: var(--adm-text);"><i class="ri-time-line" style="color: var(--adm-gold);"></i> <?php echo htmlspecialchars($evt['time']); ?></span>
                             </td>
                             <td>
-                                <span style="font-size: 0.82rem; color: var(--adm-text);"><i class="fas fa-map-marker-alt" style="color: var(--adm-text-muted);"></i> <?php echo htmlspecialchars($evt['location']); ?></span>
+                                <span style="font-size: 0.82rem; color: var(--adm-text);"><i class="ri-map-pin-2-line" style="color: var(--adm-text-muted);"></i> <?php echo htmlspecialchars($evt['location']); ?></span>
                             </td>
                             <td>
                                 <?php if (!empty($evt['is_public'])): ?>
@@ -142,7 +142,7 @@ $events = JsonDb::all('events');
                                     <input type="hidden" name="action" value="delete_event">
                                     <input type="hidden" name="event_id" value="<?php echo htmlspecialchars($evt['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Event">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -158,7 +158,7 @@ $events = JsonDb::all('events');
 <div class="adm-modal-backdrop" id="addEventModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-calendar-plus" style="color: var(--adm-primary);"></i> Add Calendar Event</h3>
+            <h3 class="adm-modal-title"><i class="ri-calendar-event-line" style="color: var(--adm-primary);"></i> Add Calendar Event</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addEventModal">&times;</button>
         </div>
         <form method="POST" action="events.php">

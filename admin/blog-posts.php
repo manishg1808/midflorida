@@ -54,10 +54,10 @@ $posts = JsonDb::all('blog');
     </div>
     <div class="page-actions">
         <a href="../blog.php" target="_blank" class="btn-adm btn-adm-outline">
-            <i class="fas fa-eye"></i> View Public Blog
+            <i class="ri-eye-line"></i> View Public Blog
         </a>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addPostModal')">
-            <i class="fas fa-feather-alt"></i> New Article
+            <i class="ri-article-line"></i> New Article
         </button>
     </div>
 </div>
@@ -65,7 +65,7 @@ $posts = JsonDb::all('blog');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search title, author, category..." data-table-search="blogTable">
         </div>
         <div class="filter-selects">
@@ -135,7 +135,7 @@ $posts = JsonDb::all('blog');
                                     <input type="hidden" name="action" value="delete_post">
                                     <input type="hidden" name="post_id" value="<?php echo htmlspecialchars($p['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Article">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -151,7 +151,7 @@ $posts = JsonDb::all('blog');
 <div class="adm-modal-backdrop" id="addPostModal">
     <div class="adm-modal" style="max-width: 650px;">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-feather-alt" style="color: var(--adm-primary);"></i> Write New Article</h3>
+            <h3 class="adm-modal-title"><i class="ri-article-line" style="color: var(--adm-primary);"></i> Write New Article</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addPostModal">&times;</button>
         </div>
         <form method="POST" action="blog-posts.php">

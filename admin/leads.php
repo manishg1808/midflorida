@@ -106,10 +106,10 @@ try {
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="exportTableToCSV('leadsTable', 'leads-contacts-midflorida')">
-            <i class="fas fa-file-export"></i> Export CSV
+            <i class="ri-download-2-line"></i> Export CSV
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addLeadModal')">
-            <i class="fas fa-plus"></i> Record Lead
+            <i class="ri-add-line"></i> Record Lead
         </button>
     </div>
 </div>
@@ -117,7 +117,7 @@ try {
 <?php if ($dbError): ?>
     <div class="adm-card" style="padding: 20px; border-left: 4px solid #ef4444; background: #fff5f5; margin-bottom: 24px;">
         <div style="display: flex; align-items: flex-start; gap: 14px;">
-            <i class="fas fa-database" style="color: #ef4444; font-size: 1.5rem; margin-top: 2px;"></i>
+            <i class="ri-database-2-line" style="color: #ef4444; font-size: 1.5rem; margin-top: 2px;"></i>
             <div>
                 <strong style="color: #991b1b; font-size: 1.05rem;">Database Connection Notice</strong>
                 <p style="color: #7f1d1d; margin: 6px 0 0; font-size: 0.9rem;">
@@ -138,7 +138,7 @@ try {
             <div style="font-size: 1.8rem; font-weight: 800; color: var(--adm-navy);"><?php echo $stats['total']; ?></div>
         </div>
         <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(30, 58, 138, 0.1); color: var(--adm-primary); display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
-            <i class="fas fa-users"></i>
+            <i class="ri-group-line"></i>
         </div>
     </div>
 
@@ -148,7 +148,7 @@ try {
             <div style="font-size: 1.8rem; font-weight: 800; color: #2563eb;"><?php echo $stats['new']; ?></div>
         </div>
         <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(37, 99, 235, 0.1); color: #2563eb; display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
-            <i class="fas fa-bell"></i>
+            <i class="ri-notification-3-line"></i>
         </div>
     </div>
 
@@ -158,7 +158,7 @@ try {
             <div style="font-size: 1.8rem; font-weight: 800; color: #d97706;"><?php echo $stats['in_progress']; ?></div>
         </div>
         <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(217, 119, 6, 0.1); color: #d97706; display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
-            <i class="fas fa-clock"></i>
+            <i class="ri-time-line"></i>
         </div>
     </div>
 
@@ -168,7 +168,7 @@ try {
             <div style="font-size: 1.8rem; font-weight: 800; color: #059669;"><?php echo $stats['contacted']; ?></div>
         </div>
         <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(5, 150, 105, 0.1); color: #059669; display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
-            <i class="fas fa-check-circle"></i>
+            <i class="ri-checkbox-circle-line"></i>
         </div>
     </div>
 </div>
@@ -176,7 +176,7 @@ try {
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search by name, email, phone, subject..." data-table-search="leadsTable">
         </div>
         <div class="filter-selects">
@@ -208,7 +208,7 @@ try {
                 <?php if (empty($leads)): ?>
                     <tr>
                         <td colspan="6" style="text-align: center; padding: 36px 20px; color: var(--adm-text-muted);">
-                            <i class="fas fa-inbox" style="font-size: 2rem; display: block; margin-bottom: 10px; opacity: 0.5;"></i>
+                            <i class="ri-inbox-line" style="font-size: 2rem; display: block; margin-bottom: 10px; opacity: 0.5;"></i>
                             No leads recorded in the <code>contacts</code> table yet.<br>
                             Submissions made from the public <a href="../contact.php" target="_blank" style="color: var(--adm-primary); font-weight: 600;">Contact Us</a> page will automatically appear here.
                         </td>
@@ -219,12 +219,12 @@ try {
                             <td>
                                 <strong style="color: var(--adm-navy); font-size: 0.92rem;"><?php echo htmlspecialchars($lead['full_name']); ?></strong><br>
                                 <a href="mailto:<?php echo htmlspecialchars($lead['email']); ?>" style="color: var(--adm-primary); font-size: 0.8rem; text-decoration: none;">
-                                    <i class="fas fa-envelope"></i> <?php echo htmlspecialchars($lead['email']); ?>
+                                    <i class="ri-mail-line"></i> <?php echo htmlspecialchars($lead['email']); ?>
                                 </a>
                                 <?php if (!empty($lead['phone'])): ?>
                                     <span style="font-size: 0.76rem; color: var(--adm-text-muted); display: block; margin-top: 2px;">
                                         <a href="tel:<?php echo htmlspecialchars($lead['phone']); ?>" style="color: inherit; text-decoration: none;">
-                                            <i class="fas fa-phone"></i> <?php echo htmlspecialchars($lead['phone']); ?>
+                                            <i class="ri-phone-line"></i> <?php echo htmlspecialchars($lead['phone']); ?>
                                         </a>
                                     </span>
                                 <?php endif; ?>
@@ -262,13 +262,13 @@ try {
                             </td>
                             <td class="no-export" style="text-align: right; white-space: nowrap;">
                                 <button type="button" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-primary); margin-right: 4px;" title="View Details" onclick="openLeadModal('<?php echo htmlspecialchars(addslashes($lead['full_name'])); ?>', '<?php echo htmlspecialchars(addslashes($lead['email'])); ?>', '<?php echo htmlspecialchars(addslashes($lead['phone'] ?? '')); ?>', '<?php echo htmlspecialchars(addslashes($lead['subject'] ?? '')); ?>', '<?php echo htmlspecialchars(addslashes($lead['message'])); ?>', '<?php echo date('M j, Y g:ia', strtotime($lead['created_at'])); ?>')">
-                                    <i class="fas fa-eye"></i>
+                                    <i class="ri-eye-line"></i>
                                 </button>
                                 <form method="POST" action="leads.php" style="display: inline;" onsubmit="return confirm('Are you sure you want to delete this lead?');">
                                     <input type="hidden" name="action" value="delete_lead">
                                     <input type="hidden" name="lead_id" value="<?php echo htmlspecialchars($lead['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Lead">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -284,7 +284,7 @@ try {
 <div class="adm-modal-backdrop" id="viewLeadModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-user-tag" style="color: var(--adm-primary);"></i> Lead Details</h3>
+            <h3 class="adm-modal-title"><i class="ri-user-follow-line" style="color: var(--adm-primary);"></i> Lead Details</h3>
             <button type="button" class="adm-modal-close" data-close-modal="viewLeadModal">&times;</button>
         </div>
         <div class="adm-modal-body">
@@ -310,7 +310,7 @@ try {
             </div>
         </div>
         <div class="adm-modal-footer">
-            <a id="leadReplyBtn" href="#" class="btn-adm btn-adm-primary"><i class="fas fa-reply"></i> Reply via Email</a>
+            <a id="leadReplyBtn" href="#" class="btn-adm btn-adm-primary"><i class="ri-reply-line"></i> Reply via Email</a>
             <button type="button" class="btn-adm btn-adm-outline" data-close-modal="viewLeadModal">Close</button>
         </div>
     </div>
@@ -320,7 +320,7 @@ try {
 <div class="adm-modal-backdrop" id="addLeadModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-plus-circle" style="color: var(--adm-primary);"></i> Record New Lead</h3>
+            <h3 class="adm-modal-title"><i class="ri-add-circle-line" style="color: var(--adm-primary);"></i> Record New Lead</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addLeadModal">&times;</button>
         </div>
         <form method="POST" action="leads.php">

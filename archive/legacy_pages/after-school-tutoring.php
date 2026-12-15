@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-chalkboard-teacher"></i> 1:1 Faculty Mentorship
+            <i class="ri-presentation-line"></i> 1:1 Faculty Mentorship
         </div>
         <h1>Personalized 1:1 After School Tutoring</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="academics-overview.php">Academics</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Tutoring</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Tutoring</strong>
         </div>
     </div>
 </section>
@@ -41,7 +41,7 @@ include_once __DIR__ . '/includes/header.php';
                     Our tutoring is delivered directly by certified educators using interactive visual tools, ensuring seamless alignment with daily homework and upcoming exams.
                 </p>
                 <button type="button" class="btn btn-primary open-trial-modal">
-                    Schedule a Free 1:1 Trial <i class="fas fa-arrow-right"></i>
+                    Schedule a Free 1:1 Trial <i class="ri-arrow-right-line"></i>
                 </button>
             </div>
             <div>
@@ -53,43 +53,43 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- 3 Pillars Cards (Cuemath Style) -->
+<!-- 3 Pillars Cards (Academic Tutoring Pillars) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-tags"></i> Transparent Structure</span>
+        <span class="section-tag"><i class="ri-price-tag-3-line"></i> Transparent Structure</span>
         <h2 class="section-title">Schedule, Subjects &amp; <span class="highlight">Options</span></h2>
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-calendar-check"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-calendar-check-line"></i></div>
                 <h3 class="curriculum-card-title">Flexible Schedule</h3>
                 <p class="curriculum-card-desc">Held both in-person after dismissal until 4:30 PM and online 7 days a week on our interactive workspace.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> In-person Mon, Tue, Thu</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Online evenings &amp; weekends</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Flexible 2-hour notice rescheduling</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> In-person Mon, Tue, Thu</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Online evenings &amp; weekends</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Flexible 2-hour notice rescheduling</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-calculator"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-calculator-line"></i></div>
                 <h3 class="curriculum-card-title">STEM &amp; Core Subjects</h3>
                 <p class="curriculum-card-desc">Specialized support across foundational mathematics, algebra, calculus, physics, chemistry, and foreign languages.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Elementary through AP Calculus</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Honors Chemistry &amp; Physics</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> SAT / ACT Math &amp; Reading</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Elementary through AP Calculus</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Honors Chemistry &amp; Physics</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> SAT / ACT Math &amp; Reading</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-award"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-award-line"></i></div>
                 <h3 class="curriculum-card-title">Guaranteed Progress</h3>
                 <p class="curriculum-card-desc">Every session includes immediate parent portal logs and formative assessments so you see weekly gains.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Detailed post-class parent reports</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> School exam alignment</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> 100% refund on unused credits</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Detailed post-class parent reports</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> School exam alignment</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> 100% refund on unused credits</div>
                 </div>
             </div>
         </div>

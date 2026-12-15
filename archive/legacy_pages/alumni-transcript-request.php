@@ -38,10 +38,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-file-invoice"></i> Student Records Office
+            <i class="ri-file-list-3-line"></i> Student Records Office
         </div>
         <h1>Official Alumni Transcript Request</h1>
         <p>
@@ -49,19 +49,19 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="alumni-success.php">Alumni</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Transcript Request</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Transcript Request</strong>
         </div>
     </div>
 </section>
 
-<!-- Form Section (Cuemath Style) -->
+<!-- Form Section (Registrar Request Form) -->
 <section style="padding: 70px 0 90px; background: var(--bg-gray);">
     <div class="container" style="max-width: 820px;">
         <div style="background: #FFFFFF; border-radius: var(--radius-xl); border: 1px solid var(--border); box-shadow: var(--shadow-md); overflow: hidden;">
-            <div style="background: var(--cuemath-yellow); padding: 24px 30px;">
+            <div style="background: var(--mfs-gold); padding: 24px 30px;">
                 <h3 style="font-size: 1.5rem; font-weight: 900; color: var(--ink); margin-bottom: 4px;">Transcript Request Form</h3>
                 <p style="font-size: 0.9rem; color: var(--ink-secondary); margin: 0; font-weight: 600;">Processed within 3 to 5 business days</p>
             </div>
@@ -69,7 +69,7 @@ include_once __DIR__ . '/includes/header.php';
             <div style="padding: 36px;">
                 <?php if ($req_submitted): ?>
                     <div style="background: var(--accent-emerald-light); border: 1px solid var(--accent-emerald); color: #008760; padding: 24px; border-radius: var(--radius-md); text-align: center; margin-bottom: 24px;">
-                        <i class="fas fa-check-circle" style="font-size: 2.2rem; margin-bottom: 12px;"></i>
+                        <i class="ri-checkbox-circle-fill" style="font-size: 2.2rem; margin-bottom: 12px;"></i>
                         <h4 style="font-weight: 800; font-size: 1.3rem; margin-bottom: 6px;">Request Submitted Successfully!</h4>
                         <p style="margin: 0; font-size: 0.95rem;">Thank you, <?php echo htmlspecialchars($student_name); ?>. Your transcript order is now processing and will be sent to <?php echo htmlspecialchars($destination); ?>.</p>
                     </div>
@@ -124,11 +124,11 @@ include_once __DIR__ . '/includes/header.php';
                     </div>
 
                     <div style="background: var(--bg-gray); padding: 14px; border-radius: var(--radius-sm); font-size: 0.85rem; color: var(--ink-muted); margin-bottom: 20px;">
-                        <i class="fas fa-info-circle text-blue"></i> Official transcripts are released for accounts in good financial standing.
+                        <i class="ri-information-line text-blue"></i> Official transcripts are released for accounts in good financial standing.
                     </div>
 
                     <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
-                        Submit Transcript Order <i class="fas fa-paper-plane"></i>
+                        Submit Transcript Order <i class="ri-send-plane-fill"></i>
                     </button>
                 </form>
             </div>

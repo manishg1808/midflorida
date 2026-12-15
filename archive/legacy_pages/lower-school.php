@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-shapes"></i> Kindergarten through Grade 5
+            <i class="ri-shapes-line"></i> Kindergarten through Grade 5
         </div>
         <h1>Lower School: Joy in Discovery</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="academics-overview.php">Academics</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Lower School</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Lower School</strong>
         </div>
     </div>
 </section>
@@ -41,7 +41,7 @@ include_once __DIR__ . '/includes/header.php';
                     Students develop deep number sense, spatial geometry intuition, reading fluency, and hands-on scientific curiosity through visual models and story-based learning.
                 </p>
                 <button type="button" class="btn btn-primary open-trial-modal">
-                    Book Free K–5 Trial Class <i class="fas fa-arrow-right"></i>
+                    Book Free K–5 Trial Class <i class="ri-arrow-right-line"></i>
                 </button>
             </div>
             <div>
@@ -53,10 +53,10 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- Curriculum Highlights (Cuemath Style Cards) -->
+<!-- Curriculum Highlights (Elementary Core Pillars) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-book"></i> Elementary Roadmap</span>
+        <span class="section-tag"><i class="ri-book-open-line"></i> Elementary Roadmap</span>
         <h2 class="section-title">Core Pillars of <span class="highlight">Lower School</span></h2>
         <p class="section-subtitle">
             Systematic foundational skills designed to transition young learners from concrete understanding to creative problem solving.
@@ -64,35 +64,35 @@ include_once __DIR__ . '/includes/header.php';
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-book-reader"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-book-read-line"></i></div>
                 <h3 class="curriculum-card-title">Early Literacy &amp; Phonics</h3>
                 <p class="curriculum-card-desc">Multisensory phonics, guided reading, vocabulary acquisition, and creative storytelling that build passionate, independent readers.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Orton-Gillingham inspired phonics</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Vocabulary in rich story contexts</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Creative writing &amp; handwriting</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Orton-Gillingham inspired phonics</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Vocabulary in rich story contexts</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Creative writing &amp; handwriting</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-calculator"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-calculator-line"></i></div>
                 <h3 class="curriculum-card-title">Conceptual Mathematics</h3>
-                <p class="curriculum-card-desc">Cuemath visual math methods: ten-frames, array multiplication, fraction bars, and math games that remove fear and build joy.</p>
+                <p class="curriculum-card-desc">Concrete-Representational-Abstract (CRA) math methods: ten-frames, array multiplication, fraction bars, and structured visual problems that build intuitive mastery.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Visual problem solving &amp; number lines</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Fact families &amp; mental math strategies</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> 2D/3D geometry &amp; measurements</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Visual problem solving &amp; number lines</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Fact families &amp; mental math strategies</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> 2D/3D geometry &amp; measurements</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-flask"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-flask-line"></i></div>
                 <h3 class="curriculum-card-title">Inquiry-Based Science</h3>
                 <p class="curriculum-card-desc">Hands-on experimentation with plants, weather, simple machines, and basic ecosystem cycles to foster scientific observation.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Scientific method through simple labs</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Life cycles, earth &amp; physical science</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Environmental curiosity &amp; nature study</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Scientific method through simple labs</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Life cycles, earth &amp; physical science</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Environmental curiosity &amp; nature study</div>
                 </div>
             </div>
         </div>

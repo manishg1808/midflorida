@@ -77,10 +77,10 @@ $apps = JsonDb::all('applications');
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="exportTableToCSV('appsTable', 'student-applications-midflorida')">
-            <i class="fas fa-file-export"></i> Export CSV
+            <i class="ri-download-2-line"></i> Export CSV
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addAppModal')">
-            <i class="fas fa-user-plus"></i> New Application
+            <i class="ri-user-add-line"></i> New Application
         </button>
     </div>
 </div>
@@ -88,7 +88,7 @@ $apps = JsonDb::all('applications');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search student name, scholarship, grade..." data-table-search="appsTable">
         </div>
         <div class="filter-selects">
@@ -150,7 +150,7 @@ $apps = JsonDb::all('applications');
                             </td>
                             <td>
                                 <span class="badge-pill" style="background: #f1f5f9; border: 1px solid var(--adm-border); color: var(--adm-text); font-size: 0.76rem;">
-                                    <i class="fas fa-hand-holding-usd" style="color: var(--adm-gold);"></i> 
+                                    <i class="ri-hand-coin-line" style="color: var(--adm-gold);"></i> 
                                     <?php echo htmlspecialchars($a['scholarship_type']); ?>
                                 </span>
                             </td>
@@ -174,13 +174,13 @@ $apps = JsonDb::all('applications');
                             </td>
                             <td class="no-export" style="text-align: right; white-space: nowrap;">
                                 <button type="button" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-primary); margin-right: 4px;" title="View Full Dossier" onclick="viewAppModal(<?php echo htmlspecialchars(json_encode($a)); ?>)">
-                                    <i class="fas fa-eye"></i>
+                                    <i class="ri-eye-line"></i>
                                 </button>
                                 <form method="POST" action="applications.php" style="display: inline;" onsubmit="return confirm('Delete this application record?');">
                                     <input type="hidden" name="action" value="delete_application">
                                     <input type="hidden" name="app_id" value="<?php echo htmlspecialchars($a['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Application">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -196,7 +196,7 @@ $apps = JsonDb::all('applications');
 <div class="adm-modal-backdrop" id="viewAppModal">
     <div class="adm-modal" style="max-width: 650px;">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-user-graduate" style="color: var(--adm-primary);"></i> Candidate Dossier</h3>
+            <h3 class="adm-modal-title"><i class="ri-graduation-cap-line" style="color: var(--adm-primary);"></i> Candidate Dossier</h3>
             <button type="button" class="adm-modal-close" data-close-modal="viewAppModal">&times;</button>
         </div>
         <div class="adm-modal-body">
@@ -242,7 +242,7 @@ $apps = JsonDb::all('applications');
 <div class="adm-modal-backdrop" id="addAppModal">
     <div class="adm-modal" style="max-width: 650px;">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-user-plus" style="color: var(--adm-primary);"></i> New Student Application</h3>
+            <h3 class="adm-modal-title"><i class="ri-user-add-line" style="color: var(--adm-primary);"></i> New Student Application</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addAppModal">&times;</button>
         </div>
         <form method="POST" action="applications.php">

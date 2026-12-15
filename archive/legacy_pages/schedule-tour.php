@@ -1,15 +1,15 @@
 <?php
 $page_title = "Schedule a Tour | Mid Florida Scholars Academy";
-$page_description = "Experience Mid Florida Scholars Academy in person or through a 1:1 live virtual tour. Explore our K-12 classrooms, meet master faculty mentors, and discover our award-winning MathFit™ curriculum.";
+$page_description = "Experience Mid Florida Scholars Academy in person or through a 1:1 live virtual tour. Explore our K-12 classrooms, meet master faculty mentors, and discover our award-winning college-preparatory curriculum.";
 $current_page = "schedule-tour";
 include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- =========================================================================
-     CUEMATH BECOME-A-TUTOR INSPIRED TOUR PAGE STYLES
+     ACADEMY CAMPUS & VIRTUAL TOUR PAGE STYLES
      ========================================================================= -->
 <style>
-/* --- Design Tokens & Cuemath Tutor Palette --- */
+/* --- Design Tokens & Academy Admissions Palette --- */
 :root {
   --tutor-bg-warm: #FDF4EA;
   --tutor-dot-color: #E6CEB5;
@@ -21,7 +21,7 @@ include_once __DIR__ . '/includes/header.php';
 }
 
 /* --- Section 1: Hero with Warm Dot Matrix Pattern --- */
-.cuemath-tutor-hero {
+.academy-tour-hero {
   position: relative;
   background-color: var(--tutor-bg-warm);
   background-image: radial-gradient(var(--tutor-dot-color) 1.25px, transparent 1.25px);
@@ -32,7 +32,7 @@ include_once __DIR__ . '/includes/header.php';
   border-bottom: 1px solid rgba(220, 200, 180, 0.4);
 }
 
-.cuemath-tutor-hero .hero-inner-container {
+.academy-tour-hero .hero-inner-container {
   max-width: 1080px;
   margin: 0 auto;
 }
@@ -632,20 +632,20 @@ include_once __DIR__ . '/includes/header.php';
   margin-bottom: 22px;
 }
 
-.form-group-cuemath {
+.form-group-academy {
   display: flex;
   flex-direction: column;
   gap: 8px;
   text-align: left;
 }
 
-.form-group-cuemath label {
+.form-group-academy label {
   font-size: 0.9rem;
   font-weight: 700;
   color: #121024;
 }
 
-.form-control-cuemath {
+.form-control-academy {
   height: 48px;
   padding: 10px 16px;
   font-size: 0.95rem;
@@ -656,7 +656,7 @@ include_once __DIR__ . '/includes/header.php';
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.form-control-cuemath:focus {
+.form-control-academy:focus {
   outline: none;
   border-color: #121024;
   box-shadow: 0 0 0 3px rgba(234, 160, 75, 0.25);
@@ -1097,13 +1097,13 @@ include_once __DIR__ . '/includes/header.php';
 </style>
 
 <!-- =========================================================================
-     1. HERO SECTION (CUEMATH WARM MATHEMATICAL DOT PATTERN & HEADLINE)
+     1. HERO SECTION (WARM MATHEMATICAL DOT PATTERN & HEADLINE)
      ========================================================================= -->
-<section class="cuemath-tutor-hero">
+<section class="academy-tour-hero">
     <div class="hero-inner-container">
         <!-- Badge -->
         <div class="tutor-hero-badge">
-            <i class="fas fa-compass"></i> Admissions &amp; Campus Experience
+            <i class="ri-compass-3-line"></i> Admissions &amp; Campus Experience
         </div>
 
         <!-- Headline -->
@@ -1113,16 +1113,16 @@ include_once __DIR__ . '/includes/header.php';
 
         <!-- Subtitle -->
         <p class="tutor-hero-sub">
-            Whether you are exploring our private K-12 campus in Orlando, FL or scheduling a 1:1 diagnostic live session, discover how we build confident, lifelong MathFit™ scholars.
+            Whether you are exploring our private K-12 campus in Orlando, FL or scheduling a 1:1 diagnostic live session, discover how we build confident, lifelong independent thinkers and scholars.
         </p>
 
         <!-- CTA Buttons -->
         <div class="tutor-hero-actions">
             <a href="#bookingSection" class="btn-tutor-gold">
-                <i class="fas fa-calendar-check"></i> Schedule Your Tour Now
+                <i class="ri-calendar-check-line"></i> Schedule Your Tour Now
             </a>
-            <a href="tel:4078772727" class="btn-tutor-outline">
-                <i class="fas fa-phone-alt"></i> (407) 877-2727
+            <a href="tel:4077572241" class="btn-tutor-outline">
+                <i class="ri-phone-line"></i> (407) 757-2241
             </a>
         </div>
 
@@ -1136,10 +1136,10 @@ include_once __DIR__ . '/includes/header.php';
                 <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&auto=format&fit=crop&q=80" alt="Parent">
             </div>
             <div class="social-strip-text">
-                <span><strong>200,000+</strong> Happy parents across 80+ countries</span>
+                <span><strong>Est. 1997</strong> • Serving Central Florida Families &amp; Scholars</span>
                 <span class="divider">|</span>
                 <span class="trustpilot-badge-inline">
-                    Rated 4.9+ on <i class="fas fa-star"></i> Trustpilot
+                    Cognia &amp; SACS Accredited
                 </span>
             </div>
         </div>
@@ -1151,10 +1151,10 @@ include_once __DIR__ . '/includes/header.php';
                 Your browser does not support HTML5 video.
             </video>
             <button type="button" class="video-overlay-play-btn" id="tourVideoPlayBtn" aria-label="Play Campus Tour Video">
-                <i class="fas fa-play"></i>
+                <i class="ri-play-fill"></i>
             </button>
             <div class="video-tour-caption-pill">
-                <i class="fas fa-video"></i>
+                <i class="ri-video-line"></i>
                 <span>Take an exclusive inside peek at our classrooms &amp; faculty</span>
             </div>
         </div>
@@ -1184,10 +1184,10 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-stat-col">
                 <div class="stat-number-line">
                     <span class="stat-num-val orange">Top 1%</span>
-                    <span class="stat-badge-tag" style="color: #E66A23;">Tutors</span>
+                    <span class="stat-badge-tag" style="color: #E66A23;">Certified Faculty</span>
                 </div>
                 <p class="stat-col-desc">
-                    A dedicated community of certified educators and mentors making students MathFit™ worldwide.
+                    A dedicated community of certified career educators guiding scholars to lifelong academic mastery.
                 </p>
             </div>
 
@@ -1205,17 +1205,17 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Stat 4 -->
             <div class="tutor-stat-col">
                 <div class="stat-number-line">
-                    <span class="stat-num-val purple">200k+</span>
-                    <span class="stat-badge-tag" style="color: #7C3AED;">Students</span>
+                    <span class="stat-num-val purple">27+ Yrs</span>
+                    <span class="stat-badge-tag" style="color: #7C3AED;">Excellence</span>
                 </div>
                 <p class="stat-col-desc">
-                    A steady stream of motivated learners mastering math logic, visual reasoning, and critical thinking.
+                    Established in 1997 in Orlando, delivering continuous accredited academic leadership.
                 </p>
             </div>
         </div>
 
         <a href="#bookingSection" class="btn-tutor-gold">
-            <i class="fas fa-calendar-check"></i> Book Campus &amp; Virtual Tour Now
+            <i class="ri-calendar-check-line"></i> Book Campus &amp; Virtual Tour Now
         </a>
     </div>
 </section>
@@ -1235,7 +1235,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Card 1: Blue -->
             <div class="tutor-pillar-card card-blue">
                 <div class="pillar-icon-circle">
-                    <i class="fas fa-user-tie"></i>
+                    <i class="ri-user-star-line"></i>
                 </div>
                 <h3>1:1 Dedicated Campus Guide</h3>
                 <p>
@@ -1246,18 +1246,18 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Card 2: Green -->
             <div class="tutor-pillar-card card-green">
                 <div class="pillar-icon-circle">
-                    <i class="fas fa-shapes"></i>
+                    <i class="ri-shapes-line"></i>
                 </div>
-                <h3>Live MathFit™ Classroom Demo</h3>
+                <h3>Live Interactive Classroom Demo</h3>
                 <p>
-                    Experience our interactive multi-sensory math tools, hands-on visual reasoning, and adaptive curriculum live with master educators. See how concepts click without memorization.
+                    Experience our multi-sensory math tools, hands-on visual reasoning, and adaptive curriculum live with master educators. See how concepts click without memorization.
                 </p>
             </div>
 
             <!-- Card 3: Purple -->
             <div class="tutor-pillar-card card-purple">
                 <div class="pillar-icon-circle">
-                    <i class="fas fa-chart-line"></i>
+                    <i class="ri-line-chart-line"></i>
                 </div>
                 <h3>Free Diagnostic Roadmap</h3>
                 <p>
@@ -1282,7 +1282,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Benefit 1 -->
             <div class="tutor-benefit-card">
                 <div class="benefit-card-illus yellow-bg">
-                    <i class="fas fa-hand-holding-usd"></i>
+                    <i class="ri-hand-coin-line"></i>
                 </div>
                 <h4>Step Up Scholarship Support</h4>
                 <p>
@@ -1293,7 +1293,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Benefit 2 -->
             <div class="tutor-benefit-card">
                 <div class="benefit-card-illus pink-bg">
-                    <i class="fas fa-sliders-h"></i>
+                    <i class="ri-sound-module-line"></i>
                 </div>
                 <h4>Personalized Mastery Pace</h4>
                 <p>
@@ -1304,7 +1304,7 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Benefit 3 -->
             <div class="tutor-benefit-card">
                 <div class="benefit-card-illus purple-bg">
-                    <i class="fas fa-graduation-cap"></i>
+                    <i class="ri-graduation-cap-line"></i>
                 </div>
                 <h4>Dual Enrollment &amp; AP Honors</h4>
                 <p>
@@ -1315,17 +1315,17 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Benefit 4 -->
             <div class="tutor-benefit-card">
                 <div class="benefit-card-illus green-bg">
-                    <i class="fas fa-brain"></i>
+                    <i class="ri-brain-line"></i>
                 </div>
                 <h4>Lifelong Math Confidence</h4>
                 <p>
-                    Erasing math anxiety through Cuemath's multi-sensory whiteboard, fostering independent thinkers who love solving hard problems.
+                    Erasing math anxiety through our interactive multi-sensory whiteboard, fostering independent thinkers who love solving hard problems.
                 </p>
             </div>
         </div>
 
         <a href="#bookingSection" class="btn-tutor-gold">
-            <i class="fas fa-calendar-alt"></i> Reserve Your Tour Date
+            <i class="ri-calendar-line"></i> Reserve Your Tour Date
         </a>
     </div>
 </section>
@@ -1386,10 +1386,10 @@ include_once __DIR__ . '/includes/header.php';
                 <!-- Tour Mode Tabs -->
                 <div class="tour-mode-tabs">
                     <button type="button" class="tour-mode-tab-btn active" data-mode="campus" id="btnModeCampus">
-                        <i class="fas fa-school"></i> In-Person Campus Tour
+                        <i class="ri-government-line"></i> In-Person Campus Tour
                     </button>
                     <button type="button" class="tour-mode-tab-btn" data-mode="virtual" id="btnModeVirtual">
-                        <i class="fas fa-laptop"></i> 1:1 Virtual Live Tour
+                        <i class="ri-laptop-line"></i> 1:1 Virtual Live Tour
                     </button>
                 </div>
             </div>
@@ -1399,7 +1399,7 @@ include_once __DIR__ . '/includes/header.php';
                 <!-- Success State (Hidden by default) -->
                 <div class="tour-success-card" id="tourSuccessMessage">
                     <div class="success-check-icon">
-                        <i class="fas fa-check"></i>
+                        <i class="ri-check-line"></i>
                     </div>
                     <h3 style="font-size: 1.8rem; font-weight: 800; color: #121024; margin-bottom: 12px;">
                         Tour Reservation Confirmed!
@@ -1409,7 +1409,7 @@ include_once __DIR__ . '/includes/header.php';
                     </p>
                     <div style="background: #FFFFFF; border: 1px solid #D6CEBE; border-radius: 12px; padding: 18px 24px; display: inline-block; margin-bottom: 24px; text-align: left;">
                         <div style="font-size: 0.95rem; font-weight: 700; color: #121024; margin-bottom: 4px;">
-                            <i class="fas fa-map-marker-alt" style="color: #EAA04B; margin-right: 6px;"></i> Mid Florida Scholars Academy Campus
+                            <i class="ri-map-pin-line" style="color: #EAA04B; margin-right: 6px;"></i> Mid Florida Scholars Academy Campus
                         </div>
                         <div style="font-size: 0.88rem; color: #666;">2342 Hempel Avenue, Gotha / Orlando, FL 34734</div>
                         <div style="font-size: 0.88rem; color: #666; margin-top: 4px;">Direct Phone: (407) 877-2727</div>
@@ -1425,8 +1425,8 @@ include_once __DIR__ . '/includes/header.php';
                     <input type="hidden" name="tour_mode" id="inputTourMode" value="In-Person Campus Tour">
 
                     <!-- Step: Student Grade Selection -->
-                    <div class="form-group-cuemath" style="margin-bottom: 24px;">
-                        <label><i class="fas fa-graduation-cap" style="color: var(--tutor-gold);"></i> 1. Select Student's Current Grade Level:</label>
+                    <div class="form-group-academy" style="margin-bottom: 24px;">
+                        <label><i class="ri-graduation-cap-line" style="color: var(--tutor-gold);"></i> 1. Select Student's Current Grade Level:</label>
                         <div class="grade-chips-container">
                             <span class="grade-tour-chip active" data-grade="Kindergarten - Grade 2">K – Grade 2</span>
                             <span class="grade-tour-chip" data-grade="Grades 3 - 5">Grades 3 – 5</span>
@@ -1439,12 +1439,12 @@ include_once __DIR__ . '/includes/header.php';
 
                     <!-- Step: Preferred Date & Time -->
                     <div class="form-grid-row">
-                        <div class="form-group-cuemath">
-                            <label for="tourDate"><i class="fas fa-calendar-day" style="color: var(--tutor-gold);"></i> 2. Preferred Date:</label>
-                            <input type="date" class="form-control-cuemath" id="tourDate" name="tour_date" required min="<?php echo date('Y-m-d'); ?>">
+                        <div class="form-group-academy">
+                            <label for="tourDate"><i class="ri-calendar-event-line" style="color: var(--tutor-gold);"></i> 2. Preferred Date:</label>
+                            <input type="date" class="form-control-academy" id="tourDate" name="tour_date" required min="<?php echo date('Y-m-d'); ?>">
                         </div>
-                        <div class="form-group-cuemath">
-                            <label><i class="fas fa-clock" style="color: var(--tutor-gold);"></i> 3. Select Time Slot:</label>
+                        <div class="form-group-academy">
+                            <label><i class="ri-time-line" style="color: var(--tutor-gold);"></i> 3. Select Time Slot:</label>
                             <div class="time-slots-container">
                                 <span class="time-slot-pill active" data-time="09:30 AM">09:30 AM</span>
                                 <span class="time-slot-pill" data-time="11:00 AM">11:00 AM</span>
@@ -1457,24 +1457,24 @@ include_once __DIR__ . '/includes/header.php';
 
                     <!-- Step: Parent & Student Contact Info -->
                     <div class="form-grid-row">
-                        <div class="form-group-cuemath">
+                        <div class="form-group-academy">
                             <label for="parentName">Parent / Guardian Full Name *</label>
-                            <input type="text" class="form-control-cuemath" id="parentName" name="parent_name" placeholder="e.g. Jennifer Miller" required>
+                            <input type="text" class="form-control-academy" id="parentName" name="parent_name" placeholder="e.g. Jennifer Miller" required>
                         </div>
-                        <div class="form-group-cuemath">
+                        <div class="form-group-academy">
                             <label for="parentPhone">Phone Number *</label>
-                            <input type="tel" class="form-control-cuemath" id="parentPhone" name="parent_phone" placeholder="e.g. (407) 555-0199" required>
+                            <input type="tel" class="form-control-academy" id="parentPhone" name="parent_phone" placeholder="e.g. (407) 555-0199" required>
                         </div>
                     </div>
 
                     <div class="form-grid-row">
-                        <div class="form-group-cuemath">
+                        <div class="form-group-academy">
                             <label for="parentEmail">Email Address *</label>
-                            <input type="email" class="form-control-cuemath" id="parentEmail" name="parent_email" placeholder="e.g. jennifer@example.com" required>
+                            <input type="email" class="form-control-academy" id="parentEmail" name="parent_email" placeholder="e.g. jennifer@example.com" required>
                         </div>
-                        <div class="form-group-cuemath">
+                        <div class="form-group-academy">
                             <label for="studentName">Student's Name &amp; Learning Focus</label>
-                            <input type="text" class="form-control-cuemath" id="studentName" name="student_name" placeholder="e.g. Ethan - Needs confidence in algebra">
+                            <input type="text" class="form-control-academy" id="studentName" name="student_name" placeholder="e.g. Ethan - Needs confidence in algebra">
                         </div>
                     </div>
 
@@ -1488,10 +1488,10 @@ include_once __DIR__ . '/includes/header.php';
 
                     <!-- Submit Button -->
                     <button type="submit" class="btn-confirm-tour-booking">
-                        <i class="fas fa-check-circle"></i> Confirm Tour Reservation (Free)
+                        <i class="ri-checkbox-circle-fill"></i> Confirm Tour Reservation (Free)
                     </button>
                     <p style="text-align: center; font-size: 0.84rem; color: #777; margin-top: 12px; margin-bottom: 0;">
-                        <i class="fas fa-lock"></i> We respect your privacy. No spam. You will receive an instant email confirmation.
+                        <i class="ri-lock-line"></i> We respect your privacy. No spam. You will receive an instant email confirmation.
                     </p>
                 </form>
             </div>
@@ -1537,7 +1537,7 @@ include_once __DIR__ . '/includes/header.php';
                     <div class="step-num-bubble">3</div>
                     <div class="step-content-box">
                         <h4>Campus Walkthrough &amp; Live Demo</h4>
-                        <p>Meet our Academic Dean, tour classrooms and STEM labs, and experience the Cuemath visual whiteboard in action with a mentor.</p>
+                        <p>Meet our Academic Dean, tour classrooms and STEM labs, and experience our interactive visual whiteboard in action with a mentor.</p>
                     </div>
                 </div>
 
@@ -1554,19 +1554,19 @@ include_once __DIR__ . '/includes/header.php';
             <!-- Right Collage of Notes -->
             <div class="student-collage-container">
                 <div class="collage-doodle-card">
-                    <h5><i class="fas fa-heart" style="color: #E24B69;"></i> "I finally understand geometry!"</h5>
+                    <h5><i class="ri-heart-fill" style="color: #E24B69;"></i> "I finally understand geometry!"</h5>
                     <p>"Before coming to Mid Florida Scholars, math was my least favorite subject. Today I look forward to every single session with Ms. Jenkins."</p>
                     <div style="font-size: 0.78rem; font-weight: 700; color: #8C6A18; margin-top: 8px;">— Maya S., Grade 7 Scholar</div>
                 </div>
 
                 <div class="collage-doodle-card">
-                    <h5><i class="fas fa-star" style="color: #D98200;"></i> "From C's to straight A's in Calculus"</h5>
+                    <h5><i class="ri-star-fill" style="color: #D98200;"></i> "From C's to straight A's in Calculus"</h5>
                     <p>"The visual reasoning method completely changed how Lucas thinks about algebraic proofs. His SAT math score jumped by 140 points!"</p>
                     <div style="font-size: 0.78rem; font-weight: 700; color: #1E5AB3; margin-top: 8px;">— Robert &amp; Elena G., High School Parents</div>
                 </div>
 
                 <div class="collage-doodle-card">
-                    <h5><i class="fas fa-certificate" style="color: #10B981;"></i> "Warm, welcoming, and individualized"</h5>
+                    <h5><i class="ri-award-fill" style="color: #10B981;"></i> "Warm, welcoming, and individualized"</h5>
                     <p>"The campus tour was so reassuring. They didn't treat my daughter like a number—they built a personalized track just for her."</p>
                     <div style="font-size: 0.78rem; font-weight: 700; color: #9A2846; margin-top: 8px;">— Patricia K., Grade 4 Parent</div>
                 </div>
@@ -1575,7 +1575,7 @@ include_once __DIR__ . '/includes/header.php';
 
         <div class="text-center" style="margin-top: 48px;">
             <a href="#bookingSection" class="btn-tutor-gold">
-                <i class="fas fa-calendar-check"></i> Book Your Tour Now
+                <i class="ri-calendar-check-line"></i> Book Your Tour Now
             </a>
         </div>
     </div>
@@ -1636,7 +1636,7 @@ include_once __DIR__ . '/includes/header.php';
         </div>
 
         <a href="#bookingSection" class="btn-tutor-gold">
-            <i class="fas fa-calendar-alt"></i> Experience It Yourself
+            <i class="ri-calendar-line"></i> Experience It Yourself
         </a>
     </div>
 </section>
@@ -1658,7 +1658,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-faq-item active">
                 <div class="tutor-faq-header">
                     <span>Can my child attend the tour with me?</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <i class="ri-arrow-down-s-line"></i>
                 </div>
                 <div class="tutor-faq-body">
                     <strong>Yes, absolutely!</strong> In fact, we strongly encourage scholars to attend. During the tour, your child will have the chance to interact with teachers, explore learning manipulatives, and see firsthand how enjoyable learning can be.
@@ -1669,7 +1669,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-faq-item">
                 <div class="tutor-faq-header">
                     <span>What is the difference between an on-campus tour and a virtual tour?</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <i class="ri-arrow-down-s-line"></i>
                 </div>
                 <div class="tutor-faq-body">
                     An <strong>on-campus tour</strong> takes place at our Gotha/Orlando private school campus where you tour classrooms, science labs, and meet teachers face-to-face. A <strong>virtual tour</strong> is conducted 1:1 via Zoom with an admissions director, featuring a live screen demonstration of our interactive math platform. Both options include a free student diagnostic evaluation.
@@ -1680,7 +1680,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-faq-item">
                 <div class="tutor-faq-header">
                     <span>Do you accept Florida Step Up For Students scholarships?</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <i class="ri-arrow-down-s-line"></i>
                 </div>
                 <div class="tutor-faq-body">
                     <strong>Yes!</strong> Mid Florida Scholars Academy is an authorized direct-pay provider for all major Florida scholarships, including the Personalized Education Program (PEP), Florida Tax Credit (FTC), Family Empowerment Scholarship for Educational Options (FES-EO), and Unique Abilities (FES-UA). During your tour, our financial team will explain how to apply these funds seamlessly.
@@ -1691,7 +1691,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-faq-item">
                 <div class="tutor-faq-header">
                     <span>How long does the tour and consultation take?</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <i class="ri-arrow-down-s-line"></i>
                 </div>
                 <div class="tutor-faq-body">
                     Tours typically last between <strong>45 to 60 minutes</strong>. This allows plenty of time to view the facilities, discuss your child's specific academic goals, observe classroom materials, and answer all questions without feeling rushed.
@@ -1702,7 +1702,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-faq-item">
                 <div class="tutor-faq-header">
                     <span>Is there any cost, testing fee, or commitment?</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <i class="ri-arrow-down-s-line"></i>
                 </div>
                 <div class="tutor-faq-body">
                     No. The tour and initial diagnostic consultation are <strong>100% free of charge</strong> with zero commitment required. We want your family to feel completely confident that our academy is the ideal match for your student.
@@ -1713,7 +1713,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="tutor-faq-item">
                 <div class="tutor-faq-header">
                     <span>Where is the campus located and where do I park?</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <i class="ri-arrow-down-s-line"></i>
                 </div>
                 <div class="tutor-faq-body">
                     Our campus is located at <strong>2342 Hempel Avenue, Gotha / Orlando, FL 34734</strong>. Convenient visitor parking is available directly in front of the Main Administration Building, marked with "Visitor Parking" signs.
@@ -1730,14 +1730,14 @@ include_once __DIR__ . '/includes/header.php';
     <div class="container">
         <h2>Ready to Experience The Difference in Person?</h2>
         <p>
-            Join over 200,000 scholars who have built rock-solid math logic and academic confidence with us.
+            Join over 27 years of Florida graduates and honors scholars who have built rock-solid mathematical mastery and lifelong academic confidence with us.
         </p>
         <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
             <a href="#bookingSection" class="btn-tutor-gold">
-                <i class="fas fa-calendar-check"></i> Book Your Free Tour Today
+                <i class="ri-calendar-check-line"></i> Book Your Free Tour Today
             </a>
-            <a href="tel:4078772727" class="btn-tutor-outline" style="background: #FFFFFF;">
-                <i class="fas fa-phone-alt"></i> Call Admissions: (407) 877-2727
+            <a href="tel:4077572241" class="btn-tutor-outline" style="background: #FFFFFF;">
+                <i class="ri-phone-line"></i> Call Admissions: (407) 757-2241
             </a>
         </div>
     </div>

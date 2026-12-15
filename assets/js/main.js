@@ -1,6 +1,6 @@
 /**
- * Mid Florida Scholars Academy - Cuemath Interactive Engine
- * Handles Navigation, Grade Explorer Tabs, Free Trial Modal, Video Modals, FAQs, Reviews
+ * Mid Florida Scholars Academy - Institutional Client Engine
+ * Handles Navigation, Grade Explorer Tabs, Diagnostic Trial Modal, Video Modals, FAQs, Reviews
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -68,11 +68,11 @@ document.addEventListener('DOMContentLoaded', function () {
       const icon = mobileToggle.querySelector('i');
       if (icon) {
         if (navMenu.classList.contains('is-open')) {
-          icon.classList.remove('fa-bars');
-          icon.classList.add('fa-times');
+          icon.classList.remove('ri-menu-line');
+          icon.classList.add('ri-close-line');
         } else {
-          icon.classList.remove('fa-times');
-          icon.classList.add('fa-bars');
+          icon.classList.remove('ri-close-line');
+          icon.classList.add('ri-menu-line');
         }
       }
     });
@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', function () {
           }
         });
 
-        if (window.innerWidth <= 1040) {
+        if (window.innerWidth <= 1120) {
           parentItem.classList.toggle('open-mobile', !isOpen);
         } else {
           parentItem.classList.toggle('dropdown-open', !isOpen);
@@ -132,14 +132,14 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // --- Categorized FAQ Accordion ---
-  const faqQuestions = document.querySelectorAll('.faq-question, .faq-cuemath-header');
+  const faqQuestions = document.querySelectorAll('.faq-question, .faq-academy-header');
   faqQuestions.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      const parentItem = this.closest('.faq-item') || this.closest('.faq-cuemath-item');
+      const parentItem = this.closest('.faq-item') || this.closest('.faq-academy-item');
       if (parentItem) {
         const wasActive = parentItem.classList.contains('active');
         const container = parentItem.parentElement;
-        const siblings = container.querySelectorAll('.faq-item, .faq-cuemath-item');
+        const siblings = container.querySelectorAll('.faq-item, .faq-academy-item');
         siblings.forEach(function (sib) { sib.classList.remove('active'); });
 
         if (!wasActive) {
@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     // Step 1: Grade Selection Pills
-    let selectedGrade = 'Class 5';
+    let selectedGrade = 'Grade 5';
     const gradePills = trialModal.querySelectorAll('.grade-select-pill');
     gradePills.forEach(function (pill) {
       pill.addEventListener('click', function () {
@@ -250,7 +250,7 @@ document.addEventListener('DOMContentLoaded', function () {
           step1.classList.add('active');
           if (progressFill) progressFill.style.width = '33.33%';
         }
-        alert('🎉 Congratulations! Your 1:1 Live Trial Class has been scheduled. Our academic counselor will reach out via WhatsApp/SMS shortly.');
+        alert('Thank you! Your 1:1 Diagnostic Assessment request has been received. Our Admissions Office will reach out via phone and email to confirm your consultation.');
       });
     }
   }
@@ -298,14 +298,14 @@ document.addEventListener('DOMContentLoaded', function () {
       if (heroVideo.paused) {
         heroVideo.play();
         if (icon) {
-          icon.classList.remove('fa-play');
-          icon.classList.add('fa-pause');
+          icon.classList.remove('ri-play-fill');
+          icon.classList.add('ri-pause-fill');
         }
       } else {
         heroVideo.pause();
         if (icon) {
-          icon.classList.remove('fa-pause');
-          icon.classList.add('fa-play');
+          icon.classList.remove('ri-pause-fill');
+          icon.classList.add('ri-play-fill');
         }
       }
     });
@@ -564,7 +564,7 @@ document.addEventListener('DOMContentLoaded', function () {
       requestAnimationFrame(swingLoop);
     });
 
-    // 3. Cuemath Chevron Card 3D Mouse Swing
+    // 3. Academy Chevron Card 3D Mouse Swing
     const chevronCard = document.getElementById('chevron3DCard');
     if (chevronCard) {
       const heroSection = chevronCard.closest('.cm-grade-hero') || chevronCard.parentElement;
@@ -643,6 +643,349 @@ document.addEventListener('DOMContentLoaded', function () {
     // Auto-cycle every 2.8 seconds
     setInterval(cycleWord, 2800);
   })();
+
+  // ==========================================================================
+  // --- CINEMATIC HERO PARALLAX ENGINE (Scroll Parallax + Mouse Depth) ---
+  // ==========================================================================
+  (function initHeroParallax() {
+    const heroSection = document.getElementById('heroInteractiveSection');
+    if (!heroSection) return;
+
+    const videoWrapper = heroSection.querySelector('.hero-video-wrapper');
+    const heroContent = heroSection.querySelector('.hero-center-container');
+    if (!videoWrapper || !heroContent) return;
+
+    let targetScrollY = window.pageYOffset || document.documentElement.scrollTop;
+    let targetMouseX = 0, targetMouseY = 0;
+    let currentMouseX = 0, currentMouseY = 0;
+    let isTicking = false;
+
+    function applyTransforms() {
+      const heroHeight = heroSection.offsetHeight;
+      if (targetScrollY <= heroHeight + 120) {
+        // Interpolate mouse movements smoothly (lerp)
+        currentMouseX += (targetMouseX - currentMouseX) * 0.08;
+        currentMouseY += (targetMouseY - currentMouseY) * 0.08;
+
+        // Background video moves at 0.38x scroll speed for deep cinematic parallax
+        const bgY = targetScrollY * 0.38 + currentMouseY * 0.55;
+        const bgX = currentMouseX * 0.55;
+        videoWrapper.style.transform = `translate3d(${bgX.toFixed(2)}px, ${bgY.toFixed(2)}px, 0)`;
+
+        // Foreground content subtle glide and smooth fade-out as user scrolls down
+        const contentY = targetScrollY * 0.18 - currentMouseY * 0.35;
+        const contentX = -currentMouseX * 0.35;
+        const opacity = Math.max(0, 1 - (targetScrollY / (heroHeight * 0.85)));
+
+        heroContent.style.transform = `translate3d(${contentX.toFixed(2)}px, ${contentY.toFixed(2)}px, 0)`;
+        heroContent.style.opacity = opacity.toFixed(3);
+      }
+
+      // Keep animation loop alive only if mouse interpolation is still easing
+      if (Math.abs(targetMouseX - currentMouseX) > 0.05 || Math.abs(targetMouseY - currentMouseY) > 0.05) {
+        requestAnimationFrame(applyTransforms);
+      } else {
+        isTicking = false;
+      }
+    }
+
+    function requestTick() {
+      if (!isTicking) {
+        isTicking = true;
+        requestAnimationFrame(applyTransforms);
+      }
+    }
+
+    window.addEventListener('scroll', function () {
+      targetScrollY = window.pageYOffset || document.documentElement.scrollTop;
+      requestTick();
+    }, { passive: true });
+
+    heroSection.addEventListener('mousemove', function (e) {
+      if (window.innerWidth < 992) return;
+      const rect = heroSection.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      targetMouseX = x * 22;
+      targetMouseY = y * 22;
+      requestTick();
+    }, { passive: true });
+
+    heroSection.addEventListener('mouseleave', function () {
+      targetMouseX = 0;
+      targetMouseY = 0;
+      requestTick();
+    });
+
+    // Initial trigger
+    requestTick();
+  })();
+
+  // --- Sticky Footer with CTA Overlap Engine ---
+  (function initRevealFooter() {
+    const footer = document.querySelector('.academy-master-footer');
+    if (!footer) return;
+
+    function adjustFooterLayout() {
+      const footerHeight = footer.offsetHeight;
+      const overlapAmount = 70; // CTA curved bottom overlap onto sticky footer
+
+      if (window.innerWidth >= 992) {
+        const scrollDistance = Math.max(footerHeight - overlapAmount, 0);
+        document.body.style.marginBottom = scrollDistance + 'px';
+        footer.classList.add('is-sticky-reveal');
+      } else {
+        document.body.style.marginBottom = '0px';
+        footer.classList.remove('is-sticky-reveal');
+      }
+      if (typeof ScrollTrigger !== 'undefined') {
+        ScrollTrigger.refresh();
+      }
+    }
+
+    adjustFooterLayout();
+    window.addEventListener('resize', adjustFooterLayout, { passive: true });
+    window.addEventListener('load', adjustFooterLayout, { passive: true });
+  })();
 });
 
 
+
+// ==========================================================================
+// GSAP + ScrollTrigger Editorial Motion Engine
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Subtle upward reveal for editorial blocks
+  gsap.utils.toArray('.gsap-reveal').forEach(function (el) {
+    gsap.from(el, {
+      y: 24,
+      opacity: 0,
+      duration: 0.7,
+      ease: 'power3.out',
+      clearProps: 'transform,opacity',
+      scrollTrigger: {
+        trigger: el,
+        start: 'top 92%',
+        once: true
+      }
+    });
+  });
+
+  // Staggered rows/steps (e.g. Requirements, Tuition rows, Policies)
+  gsap.utils.toArray('.gsap-stagger-group').forEach(function (group) {
+    const items = group.querySelectorAll('.gsap-stagger-item');
+    if (!items.length) return;
+    gsap.from(items, {
+      y: 18,
+      opacity: 0,
+      duration: 0.6,
+      stagger: 0.06,
+      ease: 'power2.out',
+      clearProps: 'transform,opacity',
+      scrollTrigger: {
+        trigger: group,
+        start: 'top 92%',
+        once: true
+      }
+    });
+  });
+
+  window.addEventListener('load', function () {
+    ScrollTrigger.refresh();
+  });
+});
+
+// ==========================================================================
+// GSAP ScrollTrigger Scrub Timeline & Editorial Photo Reveal
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  // Vertical timeline progress scrub on Admissions
+  const timelineFill = document.getElementById('admissionsTimelineFill');
+  const timelineTrack = document.getElementById('admissionsTimelineTrack');
+  if (timelineFill && timelineTrack) {
+    gsap.to(timelineFill, {
+      scaleY: 1,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: timelineTrack,
+        start: 'top 65%',
+        end: 'bottom 70%',
+        scrub: 0.4
+      }
+    });
+  }
+
+  // Editorial image clip-path reveal
+  gsap.utils.toArray('.gsap-clip-media').forEach(function (media) {
+    gsap.from(media, {
+      clipPath: 'inset(0 0 18% 0)',
+      scale: 1.04,
+      opacity: 0,
+      duration: 0.9,
+      ease: 'power3.out',
+      clearProps: 'clipPath,transform,opacity',
+      scrollTrigger: {
+        trigger: media,
+        start: 'top 84%',
+        once: true
+      }
+    });
+  });
+});
+
+// ==========================================================================
+// GSAP Alternating Journey Milestone Reveals
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  gsap.utils.toArray('.gsap-journey-left').forEach(function (card) {
+    gsap.from(card, {
+      x: -28,
+      opacity: 0,
+      duration: 0.7,
+      ease: 'power3.out',
+      clearProps: 'transform,opacity',
+      scrollTrigger: {
+        trigger: card,
+        start: 'top 86%',
+        once: true
+      }
+    });
+  });
+
+  gsap.utils.toArray('.gsap-journey-right').forEach(function (card) {
+    gsap.from(card, {
+      x: 28,
+      opacity: 0,
+      duration: 0.7,
+      ease: 'power3.out',
+      clearProps: 'transform,opacity',
+      scrollTrigger: {
+        trigger: card,
+        start: 'top 86%',
+        once: true
+      }
+    });
+  });
+});
+
+// ==========================================================================
+// GSAP Pinned Vertical Scroll - How to Apply Steps 1-6
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const section = document.getElementById('how-to-apply');
+  const viewport = document.getElementById('admissionsVScrollViewport');
+  const track = document.getElementById('admissionsVScrollTrack');
+  const progressBar = document.getElementById('admissionsVScrollBar');
+  const treeFill = document.getElementById('admissionsVTreeFill');
+  const counterEl = document.getElementById('admissionsStepCounter');
+
+  if (!section || !viewport || !track) return;
+
+  const cards = track.querySelectorAll('.mfsa-vscroll-card');
+  const mm = gsap.matchMedia();
+
+  mm.add('(min-width: 901px)', function () {
+    const getDistance = function () {
+      return Math.max(0, track.scrollHeight - viewport.clientHeight);
+    };
+
+    if (getDistance() <= 0) return;
+
+    const tween = gsap.to(track, {
+      y: function () { return -getDistance(); },
+      ease: 'none',
+      scrollTrigger: {
+        trigger: section,
+        pin: true,
+        pinSpacing: true,
+        scrub: 0.6,
+        start: 'top 72px',
+        end: function () { return '+=' + (getDistance() + 260); },
+        invalidateOnRefresh: true,
+        onRefresh: function (self) {
+          if (self.spacer) {
+            self.spacer.style.backgroundColor = '#F8F9FB';
+            self.spacer.style.zIndex = '2';
+          }
+        },
+        onUpdate: function (self) {
+          if (progressBar) {
+            progressBar.style.transform = 'scaleX(' + self.progress.toFixed(4) + ')';
+          }
+          if (treeFill) {
+            treeFill.style.transform = 'scaleY(' + self.progress.toFixed(4) + ')';
+          }
+          const activeIdx = Math.min(cards.length - 1, Math.max(0, Math.round(self.progress * (cards.length - 1))));
+          if (counterEl) {
+            counterEl.textContent = '0' + (activeIdx + 1);
+          }
+          cards.forEach(function (card, idx) {
+            card.classList.toggle('is-active', idx === activeIdx);
+            card.classList.toggle('is-passed', idx < activeIdx);
+          });
+        }
+      }
+    });
+
+    return function () {
+      tween.kill();
+    };
+  });
+});
+
+// ==========================================================================
+// GSAP Motion - Policies and Notices Directory
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const policySection = document.getElementById('policies');
+  const policyGrid = document.getElementById('policiesDirectoryGrid');
+  const policyRailFill = document.getElementById('policiesRailFill');
+
+  if (!policySection || !policyGrid) return;
+
+  if (policyRailFill) {
+    gsap.to(policyRailFill, {
+      scaleX: 1,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: policySection,
+        start: 'top 75%',
+        end: 'bottom 60%',
+        scrub: 0.4
+      }
+    });
+  }
+
+  const cells = policyGrid.querySelectorAll('.mfsa-policy-row');
+  cells.forEach(function (row) {
+    const title = row.querySelector('.mfsa-policy-row-title');
+    const icon = row.querySelector('i');
+
+    row.addEventListener('mouseenter', function () {
+      if (title) gsap.to(title, { x: 8, color: '#9A6917', duration: 0.24, ease: 'power2.out' });
+      if (icon) gsap.to(icon, { x: 4, opacity: 1, duration: 0.24, ease: 'power2.out' });
+    });
+
+    row.addEventListener('mouseleave', function () {
+      if (title) gsap.to(title, { x: 0, color: '#1E1B38', duration: 0.24, ease: 'power2.out' });
+      if (icon) gsap.to(icon, { x: 0, opacity: 0.7, duration: 0.24, ease: 'power2.out' });
+    });
+  });
+});

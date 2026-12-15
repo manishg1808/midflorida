@@ -1,15 +1,15 @@
 <?php
 $page_title = "Parent Reviews & Student Success Stories | Mid Florida Scholars";
-$page_description = "Read 12,000+ verified parent reviews and student transformation stories. 4.9/5 Trustpilot rating for live 1:1 online classes.";
+$page_description = "Read verified parent reviews and student transformation stories. 4.9/5 satisfaction rating for accredited K-12 education and 1:1 honors mentorship.";
 $current_page = "our-reviews";
 include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-star" style="color: #00B67A;"></i> Trustpilot 4.9 / 5.0
+            <i class="ri-star-fill" style="color: #00B67A;"></i> Parent Satisfaction 4.9 / 5.0
         </div>
         <h1>Parent Reviews &amp; Success Stories</h1>
         <p>
@@ -17,8 +17,8 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Our Reviews</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Our Reviews</strong>
         </div>
     </div>
 </section>
@@ -26,13 +26,13 @@ include_once __DIR__ . '/includes/header.php';
 <!-- Trust Rating Header Section -->
 <section style="padding: 60px 0 20px; background: #FFFFFF;">
     <div class="container">
-        <div style="background: var(--bg-warm); border: 1px solid rgba(255, 186, 7, 0.4); border-radius: var(--radius-xl); padding: 40px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 30px; text-align: center;">
+        <div style="background: var(--bg-warm); border: 1px solid rgba(197, 160, 89, 0.4); border-radius: var(--radius-xl); padding: 40px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 30px; text-align: center;">
             <div>
                 <div style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 900; color: var(--ink); line-height: 1;">
-                    4.9<span style="color: var(--cuemath-yellow); font-size: 2.5rem;">★</span>
+                    4.9<span style="color: var(--mfs-gold); font-size: 2.5rem;">★</span>
                 </div>
                 <div style="color: #00B67A; font-size: 1.2rem; margin: 8px 0;">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                 </div>
                 <div style="font-weight: 700; color: var(--ink);">Overall Parent Trust Score</div>
             </div>
@@ -42,15 +42,15 @@ include_once __DIR__ . '/includes/header.php';
                     96<span style="color: var(--accent-emerald); font-size: 2.5rem;">%</span>
                 </div>
                 <div style="margin: 8px 0; font-weight: 800; color: var(--accent-emerald);">Measured Improvement</div>
-                <div style="font-size: 0.9rem; color: var(--ink-muted);">Show higher test scores within 90 days of enrollment</div>
+                <div style="font-size: 0.9rem; color: var(--ink-muted);">Demonstrate higher test scores within 90 days of enrollment</div>
             </div>
 
             <div>
                 <div style="font-family: var(--font-heading); font-size: 3.5rem; font-weight: 900; color: var(--ink); line-height: 1;">
-                    12K<span style="color: var(--accent-blue); font-size: 2.5rem;">+</span>
+                    27<span style="color: var(--accent-blue); font-size: 2.5rem;">+</span>
                 </div>
-                <div style="margin: 8px 0; font-weight: 800; color: var(--accent-blue);">Verified Reviews</div>
-                <div style="font-size: 0.9rem; color: var(--ink-muted);">Across USA, Canada, UK, India &amp; Australia</div>
+                <div style="margin: 8px 0; font-weight: 800; color: var(--accent-blue);">Years of Academic Distinction</div>
+                <div style="font-size: 0.9rem; color: var(--ink-muted);">Serving Central Florida families and honors scholars since 1997</div>
             </div>
         </div>
     </div>
@@ -65,9 +65,9 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div class="review-card-header">
                         <div class="review-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                         </div>
-                        <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified Parent</span>
+                        <span class="verified-tag"><i class="ri-checkbox-circle-fill"></i> Verified Parent</span>
                     </div>
                     <p class="review-quote">
                         "My daughter used to cry before every math test in Grade 4. After 4 months with Mid Florida Scholars and her tutor Priya, she got 98% in her finals and now teaches her classmates! The visual platform makes all the difference."
@@ -87,9 +87,9 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div class="review-card-header">
                         <div class="review-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                         </div>
-                        <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified Parent</span>
+                        <span class="verified-tag"><i class="ri-checkbox-circle-fill"></i> Verified Parent</span>
                     </div>
                     <p class="review-quote">
                         "The 1:1 attention is genuinely unmatched. My son scored 780 on the SAT Math after preparing here for 6 months. Dr. Vance pinpointed his exact conceptual gaps in 2 diagnostic sessions."
@@ -109,9 +109,9 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div class="review-card-header">
                         <div class="review-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                         </div>
-                        <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified Parent</span>
+                        <span class="verified-tag"><i class="ri-checkbox-circle-fill"></i> Verified Parent</span>
                     </div>
                     <p class="review-quote">
                         "Unlike standard school Zoom classes where kids zone out, here my son is constantly engaged, solving interactive puzzles on the screen. He looks forward to every single session."
@@ -131,9 +131,9 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div class="review-card-header">
                         <div class="review-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                         </div>
-                        <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified Parent</span>
+                        <span class="verified-tag"><i class="ri-checkbox-circle-fill"></i> Verified Parent</span>
                     </div>
                     <p class="review-quote">
                         "Marcus Sterling has been a true mentor for our 8th grader. In 3 months, his pre-algebra test grades moved from C+ to A+. The personalized pace allows him to ask questions without embarrassment."
@@ -153,9 +153,9 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div class="review-card-header">
                         <div class="review-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                         </div>
-                        <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified Parent</span>
+                        <span class="verified-tag"><i class="ri-checkbox-circle-fill"></i> Verified Parent</span>
                     </div>
                     <p class="review-quote">
                         "The parent portal app is a game changer. After every lesson, I see exactly which concepts my daughter mastered and what she needs to review. The accountability is 100%."
@@ -175,9 +175,9 @@ include_once __DIR__ . '/includes/header.php';
                 <div>
                     <div class="review-card-header">
                         <div class="review-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
                         </div>
-                        <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified Parent</span>
+                        <span class="verified-tag"><i class="ri-checkbox-circle-fill"></i> Verified Parent</span>
                     </div>
                     <p class="review-quote">
                         "We were skeptical about online learning for a 6-year-old, but the interactive blocks and games kept her completely riveted. She now knows addition and shapes better than most 2nd graders!"

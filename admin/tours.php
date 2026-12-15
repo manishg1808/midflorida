@@ -67,10 +67,10 @@ $tours = JsonDb::all('tours');
     </div>
     <div class="page-actions">
         <button type="button" class="btn-adm btn-adm-outline" onclick="exportTableToCSV('toursTable', 'campus-tours-midflorida')">
-            <i class="fas fa-file-export"></i> Export CSV
+            <i class="ri-download-2-line"></i> Export CSV
         </button>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addTourModal')">
-            <i class="fas fa-plus"></i> New Tour Booking
+            <i class="ri-add-line"></i> New Tour Booking
         </button>
     </div>
 </div>
@@ -78,7 +78,7 @@ $tours = JsonDb::all('tours');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search student, parent, email..." data-table-search="toursTable">
         </div>
         <div class="filter-selects">
@@ -127,16 +127,16 @@ $tours = JsonDb::all('tours');
                             </td>
                             <td>
                                 <a href="mailto:<?php echo htmlspecialchars($t['email']); ?>" style="color: var(--adm-primary); text-decoration: none; font-size: 0.84rem;">
-                                    <i class="fas fa-envelope"></i> <?php echo htmlspecialchars($t['email']); ?>
+                                    <i class="ri-mail-line"></i> <?php echo htmlspecialchars($t['email']); ?>
                                 </a><br>
                                 <span style="font-size: 0.78rem; color: var(--adm-text-muted);">
-                                    <i class="fas fa-phone"></i> <?php echo htmlspecialchars($t['phone']); ?>
+                                    <i class="ri-phone-line"></i> <?php echo htmlspecialchars($t['phone']); ?>
                                 </span>
                             </td>
                             <td>
                                 <strong style="color: var(--adm-navy);"><?php echo date('M j, Y', strtotime($t['tour_date'])); ?></strong><br>
                                 <span style="font-size: 0.78rem; color: var(--adm-gold); font-weight: 600;">
-                                    <i class="fas fa-clock"></i> <?php echo htmlspecialchars($t['tour_time']); ?>
+                                    <i class="ri-time-line"></i> <?php echo htmlspecialchars($t['tour_time']); ?>
                                 </span>
                             </td>
                             <td>
@@ -167,7 +167,7 @@ $tours = JsonDb::all('tours');
                                     <input type="hidden" name="action" value="delete_tour">
                                     <input type="hidden" name="tour_id" value="<?php echo htmlspecialchars($t['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Tour">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -183,7 +183,7 @@ $tours = JsonDb::all('tours');
 <div class="adm-modal-backdrop" id="addTourModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-calendar-plus" style="color: var(--adm-primary);"></i> New Tour Booking</h3>
+            <h3 class="adm-modal-title"><i class="ri-calendar-event-line" style="color: var(--adm-primary);"></i> New Tour Booking</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addTourModal">&times;</button>
         </div>
         <form method="POST" action="tours.php">

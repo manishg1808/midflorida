@@ -62,10 +62,10 @@ $testimonials = JsonDb::all('testimonials');
     </div>
     <div class="page-actions">
         <a href="../testimonials.php" target="_blank" class="btn-adm btn-adm-outline">
-            <i class="fas fa-eye"></i> View Public Showcase
+            <i class="ri-eye-line"></i> View Public Showcase
         </a>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addTestimonialModal')">
-            <i class="fas fa-quote-left"></i> Add Testimonial
+            <i class="ri-double-quotes-l"></i> Add Testimonial
         </button>
     </div>
 </div>
@@ -73,7 +73,7 @@ $testimonials = JsonDb::all('testimonials');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search author, role, quote text..." data-table-search="testimonialsTable">
         </div>
     </div>
@@ -108,7 +108,7 @@ $testimonials = JsonDb::all('testimonials');
                                 <div style="color: #f59e0b; font-size: 0.82rem;">
                                     <?php 
                                     $stars = intval($t['stars'] ?? 5);
-                                    for ($i = 0; $i < $stars; $i++) echo '<i class="fas fa-star"></i>';
+                                    for ($i = 0; $i < $stars; $i++) echo '<i class="ri-star-fill"></i>';
                                     ?>
                                 </div>
                             </td>
@@ -136,7 +136,7 @@ $testimonials = JsonDb::all('testimonials');
                                     <input type="hidden" name="action" value="delete_testimonial">
                                     <input type="hidden" name="test_id" value="<?php echo htmlspecialchars($t['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Review">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -152,7 +152,7 @@ $testimonials = JsonDb::all('testimonials');
 <div class="adm-modal-backdrop" id="addTestimonialModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-quote-left" style="color: var(--adm-primary);"></i> Add Testimonial</h3>
+            <h3 class="adm-modal-title"><i class="ri-double-quotes-l" style="color: var(--adm-primary);"></i> Add Testimonial</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addTestimonialModal">&times;</button>
         </div>
         <form method="POST" action="testimonials-manage.php">

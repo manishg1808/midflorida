@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-tags"></i> Transparent Investment
+            <i class="ri-price-tag-3-line"></i> Transparent Investment
         </div>
         <h1>Simple, Flexible &amp; Fair Pricing</h1>
         <p>
@@ -17,16 +17,16 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Pricing &amp; Plans</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Pricing &amp; Plans</strong>
         </div>
     </div>
 </section>
 
-<!-- Pricing Cards Section (Cuemath Style) -->
+<!-- Pricing Cards Section (Academic Tuition Plans) -->
 <section class="pricing-section">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-calendar-alt"></i> 1:1 Live Online Packages</span>
+        <span class="section-tag"><i class="ri-calendar-line"></i> 1:1 Live Online Packages</span>
         <h2 class="section-title">Select Your Child's <span class="highlight">Learning Pace</span></h2>
         <p class="section-subtitle">
             Every plan includes dedicated 1-on-1 live sessions with a certified top 1% mentor, proprietary interactive workspace, and real-time parent progress reports.
@@ -44,12 +44,12 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
 
                 <div class="plan-features-list">
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> 1:1 Live 55-Min Video Classes</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Dedicated Top 1% Certified Tutor</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> School Homework &amp; Quiz Help</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Interactive Digital Workspace</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Real-time Parent App Access</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Flexible Rescheduling Policy</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> 1:1 Live 55-Min Video Classes</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Dedicated Top 1% Certified Tutor</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> School Homework &amp; Quiz Help</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Interactive Digital Workspace</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Real-time Parent App Access</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Flexible Rescheduling Policy</div>
                 </div>
 
                 <button type="button" class="btn btn-outline open-trial-modal" style="width: 100%;">
@@ -59,7 +59,7 @@ include_once __DIR__ . '/includes/header.php';
 
             <!-- Tier 2: Accelerated (Featured) -->
             <div class="pricing-card featured">
-                <span class="pricing-popular-badge"><i class="fas fa-fire"></i> Most Popular</span>
+                <span class="pricing-popular-badge"><i class="ri-fire-fill"></i> Most Popular</span>
                 <h3 class="plan-tier-name">Accelerated Mastery</h3>
                 <p class="plan-tier-desc">The proven formula to fast-track math confidence, boost letter grades, and close foundational gaps.</p>
                 
@@ -69,12 +69,12 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
 
                 <div class="plan-features-list">
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Everything in Starter Foundation</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Customized Diagnostic Learning Roadmap</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Weekly Formative Assessment Reports</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Priority Mentor Matching &amp; Continuity</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Full Access to 5,000+ Practice Worksheets</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> 100% Unused Class Refund Guarantee</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Everything in Starter Foundation</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Customized Diagnostic Learning Roadmap</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Weekly Formative Assessment Reports</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Priority Mentor Matching &amp; Continuity</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Full Access to 5,000+ Practice Worksheets</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> 100% Unused Class Refund Guarantee</div>
                 </div>
 
                 <button type="button" class="btn btn-primary open-trial-modal" style="width: 100%;">
@@ -93,12 +93,12 @@ include_once __DIR__ . '/includes/header.php';
                 </div>
 
                 <div class="plan-features-list">
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Everything in Accelerated Mastery</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Senior Ivy League &amp; PhD Mentor Roster</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Full-length SAT / AP Mock Exams</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> 1-on-1 Error Log Review &amp; Strategy</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Direct WhatsApp Tutor Line for Doubt Clearance</div>
-                    <div class="plan-feature-row"><i class="fas fa-check-circle"></i> Guaranteed Score Improvement Warranty</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Everything in Accelerated Mastery</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Senior Ivy League &amp; PhD Mentor Roster</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Full-length SAT / AP Mock Exams</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> 1-on-1 Error Log Review &amp; Strategy</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Direct WhatsApp Tutor Line for Doubt Clearance</div>
+                    <div class="plan-feature-row"><i class="ri-checkbox-circle-fill"></i> Guaranteed Score Improvement Warranty</div>
                 </div>
 
                 <button type="button" class="btn btn-outline open-trial-modal" style="width: 100%;">
@@ -107,10 +107,10 @@ include_once __DIR__ . '/includes/header.php';
             </div>
         </div>
 
-        <!-- 100% Money-Back Guarantee Banner (Cuemath Style) -->
+        <!-- 100% Money-Back Guarantee Banner (Academic Guarantee Banner) -->
         <div class="money-back-banner text-left">
             <div class="seal-icon">
-                <i class="fas fa-shield-check"></i>
+                <i class="ri-shield-check-fill"></i>
             </div>
             <div>
                 <h4 style="font-size: 1.25rem; font-weight: 800; color: var(--ink); margin-bottom: 4px;">
@@ -127,14 +127,14 @@ include_once __DIR__ . '/includes/header.php';
 <!-- Pricing FAQ Section -->
 <section class="faq-section" style="background: #FFFFFF;">
     <div class="container text-center">
-        <span class="section-tag blue"><i class="fas fa-question-circle"></i> Pricing Details</span>
+        <span class="section-tag blue"><i class="ri-question-line"></i> Pricing Details</span>
         <h2 class="section-title">Pricing Frequently Asked <span class="highlight">Questions</span></h2>
         
         <div class="faq-container text-left">
             <div class="faq-item active">
                 <button type="button" class="faq-question">
                     <span>Are there any registration or software fees?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
                     No. The price per class is completely all-inclusive. You will never be charged for registration, diagnostic assessments, learning software, or parent portal access.
@@ -144,7 +144,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="faq-item">
                 <button type="button" class="faq-question">
                     <span>Can I change my class schedule or pause the subscription?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
                     Yes. We recognize student schedules fluctuate around holidays and school sports. You can pause your plan or adjust class days and times at any point with zero penalty.
@@ -154,7 +154,7 @@ include_once __DIR__ . '/includes/header.php';
             <div class="faq-item">
                 <button type="button" class="faq-question">
                     <span>What payment methods do you accept?</span>
-                    <span class="faq-toggle-icon"><i class="fas fa-plus"></i></span>
+                    <span class="faq-toggle-icon"><i class="ri-add-line"></i></span>
                 </button>
                 <div class="faq-answer">
                     We accept all major credit/debit cards (Visa, MasterCard, American Express, Discover), PayPal, UPI / Net Banking, and Florida Step Up For Students / Family Empowerment Scholarships.

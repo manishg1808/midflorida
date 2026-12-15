@@ -54,10 +54,10 @@ $faculty = JsonDb::all('faculty');
     </div>
     <div class="page-actions">
         <a href="../leadership.php" target="_blank" class="btn-adm btn-adm-outline">
-            <i class="fas fa-eye"></i> View Public Leadership
+            <i class="ri-eye-line"></i> View Public Leadership
         </a>
         <button type="button" class="btn-adm btn-adm-primary" onclick="openModal('addFacultyModal')">
-            <i class="fas fa-user-tie"></i> Add Faculty Member
+            <i class="ri-user-star-line"></i> Add Faculty Member
         </button>
     </div>
 </div>
@@ -65,7 +65,7 @@ $faculty = JsonDb::all('faculty');
 <div class="admin-card">
     <div class="table-filter-bar">
         <div class="filter-search-box">
-            <i class="fas fa-search"></i>
+            <i class="ri-search-line"></i>
             <input type="text" placeholder="Search name, role, department..." data-table-search="facultyTable">
         </div>
         <div class="filter-selects">
@@ -116,10 +116,10 @@ $faculty = JsonDb::all('faculty');
                             </td>
                             <td>
                                 <a href="mailto:<?php echo htmlspecialchars($f['email']); ?>" style="color: var(--adm-primary); font-size: 0.82rem; text-decoration: none;">
-                                    <i class="fas fa-envelope"></i> <?php echo htmlspecialchars($f['email']); ?>
+                                    <i class="ri-mail-line"></i> <?php echo htmlspecialchars($f['email']); ?>
                                 </a><br>
                                 <span style="font-size: 0.78rem; color: var(--adm-text-muted);">
-                                    <i class="fas fa-phone"></i> <?php echo htmlspecialchars($f['phone']); ?>
+                                    <i class="ri-phone-line"></i> <?php echo htmlspecialchars($f['phone']); ?>
                                 </span>
                             </td>
                             <td>
@@ -132,7 +132,7 @@ $faculty = JsonDb::all('faculty');
                                     <input type="hidden" name="action" value="delete_faculty">
                                     <input type="hidden" name="faculty_id" value="<?php echo htmlspecialchars($f['id']); ?>">
                                     <button type="submit" class="btn-adm btn-adm-outline btn-icon-only" style="color: var(--adm-danger);" title="Delete Profile">
-                                        <i class="fas fa-trash-alt"></i>
+                                        <i class="ri-delete-bin-line"></i>
                                     </button>
                                 </form>
                             </td>
@@ -148,7 +148,7 @@ $faculty = JsonDb::all('faculty');
 <div class="adm-modal-backdrop" id="addFacultyModal">
     <div class="adm-modal">
         <div class="adm-modal-header">
-            <h3 class="adm-modal-title"><i class="fas fa-user-plus" style="color: var(--adm-primary);"></i> Add Faculty Member</h3>
+            <h3 class="adm-modal-title"><i class="ri-user-add-line" style="color: var(--adm-primary);"></i> Add Faculty Member</h3>
             <button type="button" class="adm-modal-close" data-close-modal="addFacultyModal">&times;</button>
         </div>
         <form method="POST" action="faculty.php">

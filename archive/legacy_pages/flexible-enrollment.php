@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-clock"></i> The Professional Program
+            <i class="ri-time-line"></i> The Professional Program
         </div>
         <h1>Flexible Schedules for Ambitious Youth</h1>
         <p>
@@ -17,10 +17,10 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="academics-overview.php">Academics</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Flexible Enrollment</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Flexible Enrollment</strong>
         </div>
     </div>
 </section>
@@ -41,7 +41,7 @@ include_once __DIR__ . '/includes/header.php';
                     Our Professional Program combines asynchronous coursework with dedicated 1:1 live tutoring, allowing students to train during daylight hours while maintaining NCAA eligibility and college prep standing.
                 </p>
                 <button type="button" class="btn btn-primary open-trial-modal">
-                    Customize a Flexible Schedule <i class="fas fa-arrow-right"></i>
+                    Customize a Flexible Schedule <i class="ri-arrow-right-line"></i>
                 </button>
             </div>
             <div>
@@ -53,40 +53,40 @@ include_once __DIR__ . '/includes/header.php';
     </div>
 </section>
 
-<!-- Who We Serve Cards (Cuemath Style) -->
+<!-- Who We Serve Cards (Student Profiles Framework) -->
 <section style="padding: 80px 0; background: var(--bg-gray);">
     <div class="container text-center">
-        <span class="section-tag"><i class="fas fa-user-check"></i> Tailored Profiles</span>
+        <span class="section-tag"><i class="ri-user-follow-line"></i> Tailored Profiles</span>
         <h2 class="section-title">Built for Students Who <span class="highlight">Excel Beyond</span></h2>
 
         <div class="curriculum-card-grid text-left" style="margin-top: 48px;">
             <div class="curriculum-card">
-                <div class="curriculum-icon-wrap"><i class="fas fa-running"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-run-line"></i></div>
                 <h3 class="curriculum-card-title">Competitive Athletes</h3>
                 <p class="curriculum-card-desc">Golfers, tennis players, gymnasts, equestrians, and swimmers requiring dedicated daylight training blocks and tournament travel schedules.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> NCAA core-course compliance</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Remote exam proctoring</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> NCAA core-course compliance</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Remote exam proctoring</div>
                 </div>
             </div>
 
             <div class="curriculum-card blue-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-theater-masks"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-movie-2-line"></i></div>
                 <h3 class="curriculum-card-title">Performing Artists</h3>
                 <p class="curriculum-card-desc">Actors, vocalists, dancers, and musicians balancing casting calls, filming shoots, and multi-week theatre rehearsals.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Flexible class recording access</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> 1:1 mentor check-ins from set</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Flexible class recording access</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> 1:1 mentor check-ins from set</div>
                 </div>
             </div>
 
             <div class="curriculum-card emerald-theme">
-                <div class="curriculum-icon-wrap"><i class="fas fa-globe-americas"></i></div>
+                <div class="curriculum-icon-wrap"><i class="ri-earth-line"></i></div>
                 <h3 class="curriculum-card-title">Frequent Travelers</h3>
                 <p class="curriculum-card-desc">Families who relocate between international residences or travel extensively for business while requiring continuous accredited schooling.</p>
                 <div class="curriculum-topics-list">
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Worldwide timezone adaptation</div>
-                    <div class="curriculum-topic-item"><i class="fas fa-check"></i> Cloud-based interactive platform</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Worldwide timezone adaptation</div>
+                    <div class="curriculum-topic-item"><i class="ri-check-line"></i> Cloud-based interactive platform</div>
                 </div>
             </div>
         </div>

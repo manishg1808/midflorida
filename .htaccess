@@ -3,8 +3,8 @@ DirectoryIndex index.php
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    RewriteBase /totaltech/midflorida/
 
-    # Ensure /admin redirects properly to admin/
-    RewriteRule ^admin$ admin/ [R=301,L]
+    # Automatically redirect /admin to /admin/ for any live domain or local directory
+    RewriteCond %{REQUEST_URI} ^(.*)/admin$ [NC]
+    RewriteRule ^admin$ %1/admin/ [R=301,L]
 </IfModule>

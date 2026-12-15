@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-microscope"></i> Educational Research &amp; Pedagogy
+            <i class="ri-microscope-line"></i> Educational Research &amp; Pedagogy
         </div>
         <h1>Why 1:1 Visual Learning Outperforms Rote Memorization in Math</h1>
         <p>
@@ -17,21 +17,21 @@ include_once __DIR__ . '/includes/header.php';
         </p>
         <div class="breadcrumb-nav">
             <a href="index.php">Home</a>
-            <i class="fas fa-chevron-right"></i>
+            <i class="ri-arrow-right-s-line"></i>
             <a href="blog.php">Blog</a>
-            <i class="fas fa-chevron-right"></i>
-            <strong style="color: var(--cuemath-yellow);">Article</strong>
+            <i class="ri-arrow-right-s-line"></i>
+            <strong style="color: var(--mfs-gold);">Article</strong>
         </div>
     </div>
 </section>
 
-<!-- Article Reader Section (Cuemath Style) -->
+<!-- Article Reader Section (Academic Publication) -->
 <section style="padding: 70px 0 90px; background: #FFFFFF;">
     <div class="container" style="max-width: 860px;">
         <div style="font-size: 0.9rem; color: var(--ink-muted); margin-bottom: 24px; display: flex; align-items: center; gap: 20px; border-bottom: 1px solid var(--border); padding-bottom: 16px;">
-            <span><i class="far fa-calendar-alt"></i> October 2026</span>
-            <span><i class="far fa-user"></i> Academic Research Team</span>
-            <span><i class="far fa-clock"></i> 6 Min Read</span>
+            <span><i class="ri-calendar-line"></i> October 2026</span>
+            <span><i class="ri-user-line"></i> Academic Research Team</span>
+            <span><i class="ri-time-line"></i> 6 Min Read</span>
         </div>
 
         <p style="font-size: 1.25rem; line-height: 1.7; color: var(--ink); font-weight: 600; margin-bottom: 24px;">
@@ -52,8 +52,8 @@ include_once __DIR__ . '/includes/header.php';
             Research at Stanford and Harvard demonstrates that when children first manipulate visual models &mdash; such as ten-frames for addition, fraction bars for decimals, or geometric tiles for polynomials &mdash; multiple regions of the brain are activated simultaneously, creating robust neural connections.
         </p>
 
-        <!-- Cuemath Quote Card -->
-        <div style="background: var(--bg-warm); border-left: 5px solid var(--cuemath-yellow); padding: 24px 30px; border-radius: 0 var(--radius-md) var(--radius-md) 0; margin: 30px 0;">
+        <!-- Academy Scholar Insight Card -->
+        <div style="background: var(--bg-warm); border-left: 5px solid var(--mfs-gold); padding: 24px 30px; border-radius: 0 var(--radius-md) var(--radius-md) 0; margin: 30px 0;">
             <p style="font-size: 1.15rem; font-style: italic; color: var(--ink); margin-bottom: 10px; line-height: 1.6;">
                 "When students develop an intuitive, pictorial model of a mathematical concept, they are not relying on fragile memorization. They understand *why* it works from first principles, which makes them immune to math anxiety."
             </p>
@@ -69,7 +69,7 @@ include_once __DIR__ . '/includes/header.php';
 
         <!-- Author Box -->
         <div style="background: var(--bg-gray); padding: 24px; border-radius: var(--radius-md); border: 1px solid var(--border); display: flex; align-items: center; gap: 20px; margin-top: 48px;">
-            <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--cuemath-yellow); color: var(--ink); font-weight: 900; font-size: 1.4rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--mfs-gold); color: var(--ink); font-weight: 900; font-size: 1.4rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
                 M
             </div>
             <div>

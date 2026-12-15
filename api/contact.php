@@ -43,16 +43,20 @@ if (strpos($contentType, 'application/json') !== false) {
 }
 
 // Extract and sanitize fields
-$fullName = trim($input['full_name'] ?? '');
-$email    = trim($input['email'] ?? '');
-$phone    = trim($input['phone'] ?? '');
-$subject  = trim($input['subject'] ?? 'General Inquiry');
-$message  = trim($input['message'] ?? '');
+$fullName         = trim($input['full_name'] ?? '');
+$studentName      = trim($input['student_name'] ?? '');
+$email            = trim($input['email'] ?? '');
+$phone            = trim($input['phone'] ?? '');
+$gradeApplying    = trim($input['grade_applying'] ?? '');
+$preferredContact = trim($input['preferred_contact'] ?? '');
+$subject          = trim($input['subject'] ?? 'General Inquiry');
+$message          = trim($input['message'] ?? '');
+$consent          = !empty($input['consent']);
 
 // Validation
 $errors = [];
 if (empty($fullName)) {
-    $errors[] = 'Full name is required.';
+    $errors[] = 'Parent/Guardian name is required.';
 }
 if (empty($email)) {
     $errors[] = 'Email address is required.';
@@ -61,6 +65,9 @@ if (empty($email)) {
 }
 if (empty($message)) {
     $errors[] = 'Message is required.';
+}
+if (!$consent) {
+    $errors[] = 'Please confirm consent to be contacted.';
 }
 
 if (!empty($errors)) {
@@ -78,8 +85,11 @@ if (!empty($errors)) {
         $_SESSION['contact_error'] = implode(' ', $errors);
         $_SESSION['contact_old'] = [
             'full_name' => $fullName,
+            'student_name' => $studentName,
             'email' => $email,
             'phone' => $phone,
+            'grade_applying' => $gradeApplying,
+            'preferred_contact' => $preferredContact,
             'subject' => $subject,
             'message' => $message
         ];
@@ -96,28 +106,36 @@ try {
         VALUES (:full_name, :email, :phone, :subject, :message, 'New', NOW())
     ");
 
+    $metaLines = [];
+    if (!empty($studentName)) $metaLines[] = "Student Name: " . $studentName;
+    if (!empty($gradeApplying)) $metaLines[] = "Grade Applying For: " . $gradeApplying;
+    if (!empty($preferredContact)) $metaLines[] = "Preferred Contact Method: " . $preferredContact;
+    $metaLines[] = "Consent to be contacted: Yes";
+    $storedMessage = implode("\n", $metaLines) . "\n\n" . $message;
+
     $stmt->execute([
         ':full_name' => $fullName,
         ':email'     => $email,
         ':phone'     => $phone,
         ':subject'   => $subject ?: 'General Inquiry',
-        ':message'   => $message
+        ':message'   => $storedMessage
     ]);
 
     $insertId = (int)$pdo->lastInsertId();
+    $confirmationMsg = 'Thank you for contacting Mid Florida Scholars Academy. Your message has been received. A member of our team will respond using the contact information you provided.';
 
     if ($isJsonRequest) {
         header('Content-Type: application/json; charset=UTF-8');
         http_response_code(200);
         echo json_encode([
             'success' => true,
-            'message' => 'Thank you, ' . htmlspecialchars($fullName, ENT_QUOTES, 'UTF-8') . '! Your message has been sent successfully. Our admissions office will respond shortly.',
+            'message' => $confirmationMsg,
             'lead_id' => $insertId
         ]);
         exit;
     } else {
         session_start();
-        $_SESSION['contact_success'] = 'Thank you, ' . htmlspecialchars($fullName, ENT_QUOTES, 'UTF-8') . '! Your message has been sent successfully. Our office will respond shortly.';
+        $_SESSION['contact_success'] = $confirmationMsg;
         unset($_SESSION['contact_old']);
         header('Location: ../contact.php?status=success#mapSection');
         exit;

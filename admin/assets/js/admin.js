@@ -144,16 +144,16 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         const icons = {
-            success: 'fa-check-circle',
-            danger: 'fa-exclamation-circle',
-            warning: 'fa-exclamation-triangle',
-            info: 'fa-info-circle'
+            success: 'ri-checkbox-circle-line',
+            danger: 'ri-error-warning-line',
+            warning: 'ri-alert-line',
+            info: 'ri-information-line'
         };
 
         const toast = document.createElement('div');
         toast.className = `adm-toast ${type}`;
         toast.innerHTML = `
-            <i class="fas ${icons[type] || icons.info} adm-toast-icon"></i>
+            <i class="${icons[type] || icons.info} adm-toast-icon"></i>
             <div class="adm-toast-content">
                 <div class="adm-toast-title">${title}</div>
                 <div class="adm-toast-msg">${msg}</div>

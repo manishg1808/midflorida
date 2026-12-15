@@ -1,80 +1,95 @@
 /* ==========================================================================
-   Mid Florida Scholars Academy - CUEMATH DESIGN SYSTEM STYLESHEET
-   Inspired by https://www.cuemath.com/en-in/
-   Modern, Vibrant EdTech UI: Yellow Brand, Ink Typography, Clean White Cards
+   Mid Florida Scholars Academy - INSTITUTIONAL DESIGN SYSTEM
+   Accredited K-12 College Preparatory & 1:1 Honors Academic Institute
+   Aesthetic: Prestigious Ivy/Collegiate Navy, Heritage Gold, Warm Paper Surfaces
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Cinzel:wght@600;700;800&display=swap');
 
-/* --- Cuemath CSS Variables & Tokens --- */
+/* --- Mid Florida Scholars Institutional Tokens --- */
 :root {
-  /* Cuemath Signature Palette */
-  --cuemath-yellow: #FFBA07;
-  --cuemath-yellow-hover: #E5A600;
-  --cuemath-yellow-light: #FFF8E6;
-  --cuemath-yellow-subtle: #FFFDF5;
+  /* Institutional Palette */
+  --mfs-navy: #0B192C;
+  --mfs-navy-deep: #060E18;
+  --mfs-navy-light: #1E3E62;
+  --mfs-navy-subtle: #F0F4F8;
 
-  --ink: #0D0D0D;
-  --ink-secondary: #2D3748;
-  --ink-muted: #5F6C7B;
-  --ink-light: #8E9AAB;
+  --mfs-gold: #C5A059;
+  --mfs-gold-hover: #B38E46;
+  --mfs-gold-light: #FAF5E8;
+  --mfs-gold-subtle: #FDFBF7;
+  --mfs-gold-border: rgba(197, 160, 89, 0.35);
 
-  --accent-blue: #1F42FF;
-  --accent-blue-hover: #1632C7;
-  --accent-blue-light: #EEF2FF;
+  /* Backwards compatibility aliases for existing templates */
+  --cuemath-yellow: var(--mfs-gold);
+  --cuemath-yellow-hover: var(--mfs-gold-hover);
+  --cuemath-yellow-light: var(--mfs-gold-light);
+  --cuemath-yellow-subtle: var(--mfs-gold-subtle);
 
-  --accent-cyan: #00B4D8;
-  --accent-cyan-light: #E0F7FA;
+  /* Editorial & Text Typography */
+  --ink: #0B192C;
+  --ink-secondary: #2C3E50;
+  --ink-muted: #5A6B7C;
+  --ink-light: #8C9BAE;
 
-  --accent-emerald: #00C48C;
-  --accent-emerald-light: #E6FAF4;
+  /* Academic Accent Badges */
+  --accent-blue: #1A56DB;
+  --accent-blue-hover: #1442A8;
+  --accent-blue-light: #EEF4FF;
 
-  --accent-pink: #FF4D80;
-  --accent-pink-light: #FFEBF1;
+  --accent-cyan: #0E7490;
+  --accent-cyan-light: #ECFEFF;
 
-  --accent-purple: #7928CA;
-  --accent-purple-light: #F6EDFC;
+  --accent-emerald: #0F766E;
+  --accent-emerald-light: #F0FDF4;
+
+  --accent-crimson: #991B1B;
+  --accent-crimson-light: #FEF2F2;
+
+  --accent-purple: #5B21B6;
+  --accent-purple-light: #F5F3FF;
 
   /* Theme mappings for backwards compatibility */
-  --primary: #0D0D0D;
-  --primary-dark: #000000;
-  --primary-medium: #1F42FF;
-  --primary-light: #EEF2FF;
-  --accent: #FFBA07;
-  --accent-light: #FFF8E6;
-  --accent-gradient: linear-gradient(135deg, #FFD147 0%, #FFBA07 100%);
-  --trust-emerald: #00C48C;
-  --text-dark: #0D0D0D;
-  --text-body: #2D3748;
-  --text-muted: #5F6C7B;
+  --primary: #0B192C;
+  --primary-dark: #060E18;
+  --primary-medium: #1E3E62;
+  --primary-light: #F0F4F8;
+  --accent: var(--mfs-gold);
+  --accent-light: var(--mfs-gold-light);
+  --accent-gradient: linear-gradient(135deg, #D4AF67 0%, #B88E3E 100%);
+  --trust-emerald: #0F766E;
+  --text-dark: #0B192C;
+  --text-body: #2C3E50;
+  --text-muted: #5A6B7C;
   --text-light: #FFFFFF;
 
-  /* Backgrounds */
-  --bg-body: #FFFFFF;
-  --bg-gray: #F8FAFC;
-  --bg-gray-subtle: #F1F5F9;
-  --bg-warm: #FFFDF5;
-  --bg-dark: #0D0D0D;
+  /* Institutional Background Surfaces */
+  --bg-body: #FDFCF9;
+  --bg-gray: #F4F6F8;
+  --bg-gray-subtle: #ECEFF2;
+  --bg-warm: #FAF6ED;
+  --bg-dark: #0B192C;
   --bg-card: #FFFFFF;
 
-  /* Borders */
-  --border: rgba(13, 13, 13, 0.08);
-  --border-light: rgba(13, 13, 13, 0.04);
-  --border-yellow: rgba(255, 186, 7, 0.4);
+  /* Architectural Borders */
+  --border: rgba(11, 25, 44, 0.09);
+  --border-light: rgba(11, 25, 44, 0.05);
+  --border-yellow: rgba(197, 160, 89, 0.35);
+  --border-gold: rgba(197, 160, 89, 0.4);
 
-  /* Shadows */
-  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.05);
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
-  --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
-  --shadow-lg: 0 20px 40px -8px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.05);
-  --shadow-yellow: 0 8px 25px rgba(255, 186, 7, 0.35);
-  --shadow-blue: 0 8px 25px rgba(31, 66, 255, 0.25);
+  /* Shadows (Optical Depth) */
+  --shadow-xs: 0 1px 3px rgba(11, 25, 44, 0.04);
+  --shadow-sm: 0 2px 8px rgba(11, 25, 44, 0.06);
+  --shadow-md: 0 8px 24px -4px rgba(11, 25, 44, 0.08), 0 4px 12px rgba(11, 25, 44, 0.03);
+  --shadow-lg: 0 20px 40px -8px rgba(11, 25, 44, 0.12), 0 8px 16px rgba(11, 25, 44, 0.04);
+  --shadow-yellow: 0 8px 24px rgba(197, 160, 89, 0.25);
+  --shadow-blue: 0 8px 25px rgba(26, 86, 219, 0.2);
 
-  /* Border Radius (Cuemath rounded look) */
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 24px;
-  --radius-xl: 32px;
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
   --radius-pill: 9999px;
 
   /* Fonts */
@@ -471,10 +486,10 @@ h6 {
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.28) !important;
   border-radius: 6px !important; /* Crisp Modern Rectangle */
-  max-width: 1240px;
-  width: calc(100% - 40px);
+  max-width: 1320px;
+  width: calc(100% - 32px);
   margin: 20px auto 0;
-  padding: 4px 14px;
+  padding: 4px 10px;
   /* Pure White Glow Shadow */
   box-shadow:
     0 12px 35px rgba(255, 255, 255, 0.22),
@@ -482,14 +497,19 @@ h6 {
   transition: all 0.3s ease;
 }
 
+.crenshaw-header-wrapper.header-transparent-floating .crenshaw-container {
+  max-width: 100%;
+  padding: 0 10px;
+}
+
 .crenshaw-header-wrapper.header-transparent-floating .crenshaw-sticky-brand {
-  max-width: 260px !important;
+  max-width: 220px !important;
   opacity: 1 !important;
-  margin-right: 24px;
+  margin-right: 14px;
 }
 
 .crenshaw-header-wrapper.header-transparent-floating .crenshaw-sticky-brand img {
-  height: 44px;
+  height: 38px;
   width: auto;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
 }
@@ -667,6 +687,7 @@ h6 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
   min-height: 56px;
   position: relative;
 }
@@ -699,27 +720,30 @@ h6 {
 .crenshaw-menu-list {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 18px;
   list-style: none;
   margin: 0;
   padding: 0;
+  flex-wrap: nowrap;
 }
 
 .crenshaw-menu-item {
   position: relative;
+  flex-shrink: 0;
 }
 
 .crenshaw-nav-link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   padding: 16px 0;
   color: #FFFFFF;
   text-decoration: none;
   font-family: var(--font-heading);
-  font-size: 0.94rem;
+  font-size: 0.89rem;
   font-weight: 700;
   letter-spacing: 0.01em;
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
@@ -789,6 +813,7 @@ h6 {
   display: flex;
   align-items: center;
   gap: 14px;
+  flex-shrink: 0;
 }
 
 /* High-Contrast White Pill CTA */
@@ -830,7 +855,7 @@ h6 {
 }
 
 /* Mobile Responsiveness for Header */
-@media (max-width: 1040px) {
+@media (max-width: 1120px) {
   .crenshaw-top-inner {
     flex-wrap: wrap;
     justify-content: center;
@@ -1055,9 +1080,10 @@ h6 {
   flex-wrap: wrap;
 }
 
+.btn-academy-gold,
 .btn-cuemath-gold {
-  background-color: #FFBA07 !important;
-  color: #0D0D0D !important;
+  background-color: var(--mfs-gold, #C5A059) !important;
+  color: #0B192C !important;
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 700;
@@ -1066,20 +1092,22 @@ h6 {
   border: none;
   cursor: pointer;
   transition: var(--transition);
-  box-shadow: 0 4px 20px rgba(255, 186, 7, 0.35);
+  box-shadow: 0 4px 20px rgba(197, 160, 89, 0.35);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
 }
 
+.btn-academy-gold:hover,
 .btn-cuemath-gold:hover {
-  background-color: #E5A600 !important;
+  background-color: var(--mfs-gold-hover, #B38F48) !important;
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(255, 186, 7, 0.5);
-  color: #000000 !important;
+  box-shadow: 0 8px 25px rgba(197, 160, 89, 0.5);
+  color: #0B192C !important;
 }
 
+.btn-academy-glass,
 .btn-cuemath-glass {
   background: rgba(255, 255, 255, 0.12) !important;
   backdrop-filter: blur(8px);
@@ -1099,6 +1127,7 @@ h6 {
   text-decoration: none;
 }
 
+.btn-academy-glass:hover,
 .btn-cuemath-glass:hover {
   background: rgba(255, 255, 255, 0.22) !important;
   border-color: rgba(255, 255, 255, 0.6) !important;
@@ -1257,11 +1286,14 @@ h6 {
 
 .nutri-hero-structure .hero-video-wrapper {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  top: -12%;
+  left: -2%;
+  width: 104%;
+  height: 124%;
   overflow: hidden;
   z-index: 1;
+  pointer-events: none;
+  will-change: transform;
 }
 
 .nutri-hero-structure .hero-bg-video {
@@ -1272,6 +1304,7 @@ h6 {
   position: absolute;
   inset: 0;
   filter: brightness(0.65) contrast(1.08);
+  will-change: transform;
 }
 
 .nutri-hero-structure .hero-cinematic-overlay {
@@ -1301,6 +1334,8 @@ h6 {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
 }
 
 /* Badge with White Glow Shadow */
@@ -2614,7 +2649,8 @@ h6 {
   color: #FFFFFF;
 }
 
-/* --- Section 3: Community of 200,000+ MathFit Kids (Pastel Cards on Math Grid) --- */
+/* --- Section 3: Academy Community & Honors Achievements --- */
+.section-academy-community,
 .section-cuemath-community {
   padding: 80px 0 90px;
   position: relative;
@@ -2625,6 +2661,7 @@ h6 {
   margin-bottom: 48px;
 }
 
+.academy-heading,
 .cuemath-heading {
   font-family: var(--font-heading);
   font-size: clamp(2rem, 3.6vw, 2.9rem);
@@ -2634,6 +2671,7 @@ h6 {
   letter-spacing: -0.025em;
 }
 
+.academy-subheading,
 .cuemath-subheading {
   font-size: 1.12rem;
   color: #5F6C7B;
@@ -2743,7 +2781,7 @@ h6 {
   transform: scale(1.04);
 }
 
-/* --- Section 4: An Expert Tutor Who Shapes the MathFit Mind --- */
+/* --- Section 4: An Expert Tutor Who Shapes the Mathematical Mind --- */
 .section-tutor-expert {
   padding: 80px 0 90px;
 }
@@ -2843,7 +2881,7 @@ h6 {
   line-height: 1.45;
 }
 
-/* --- Section 5: Personalized MathFit Journey --- */
+/* --- Section 5: Individualized Diagnostic Learning Journey --- */
 .section-personalized-journey {
   padding: 80px 0 90px;
 }
@@ -3025,6 +3063,7 @@ h6 {
   padding: 80px 0 90px;
 }
 
+.bento-grid-academy,
 .bento-grid-cuemath {
   display: grid;
   grid-template-columns: 1fr 1.6fr 1fr;
@@ -3104,6 +3143,7 @@ h6 {
 }
 
 /* --- Community 2-column wide card & card layout --- */
+.community-cards-grid-academy,
 .community-cards-grid-cuemath {
   display: flex;
   gap: 20px;
@@ -3206,10 +3246,11 @@ h6 {
 }
 
 /* Standalone Between-Section Get Started Button */
+.academy-inter-cta-btn,
 .cuemath-inter-cta-btn {
-  background: #FFBA07;
-  color: #0D0D0D;
-  border: 1.5px solid #000000;
+  background: var(--mfs-gold, #C5A059);
+  color: #0B192C;
+  border: 1.5px solid #0B192C;
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 800;
@@ -3217,16 +3258,17 @@ h6 {
   border-radius: 8px;
   display: inline-block;
   cursor: pointer;
-  box-shadow: 0 4px 0 #000000;
+  box-shadow: 0 4px 0 #0B192C;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
   text-decoration: none;
 }
 
+.academy-inter-cta-btn:hover,
 .cuemath-inter-cta-btn:hover {
   transform: translateY(2px);
-  box-shadow: 0 2px 0 #000000;
-  background: #E5A600;
-  color: #000000;
+  box-shadow: 0 2px 0 #0B192C;
+  background: var(--mfs-gold-hover, #B38F48);
+  color: #0B192C;
 }
 
 /* 3D Badges on Tutor 3-pills bar */
@@ -3425,16 +3467,19 @@ h6 {
   background: #FFFFFF;
 }
 
+.faq-academy-list,
 .faq-cuemath-list {
   max-width: 860px;
   margin: 0 auto;
   border-top: 1px solid #E5E7EB;
 }
 
+.faq-academy-item,
 .faq-cuemath-item {
   border-bottom: 1px solid #E5E7EB;
 }
 
+.faq-academy-header,
 .faq-cuemath-header {
   padding: 24px 0;
   display: flex;
@@ -3444,6 +3489,7 @@ h6 {
   user-select: none;
 }
 
+.faq-academy-question,
 .faq-cuemath-question {
   font-family: var(--font-heading);
   font-size: 1.08rem;
@@ -3451,16 +3497,19 @@ h6 {
   color: #0D0D0D;
 }
 
+.faq-academy-icon,
 .faq-cuemath-icon {
   font-size: 1.3rem;
   color: #0D0D0D;
   transition: transform 0.25s ease;
 }
 
+.faq-academy-item.active .faq-academy-icon,
 .faq-cuemath-item.active .faq-cuemath-icon {
   transform: rotate(45deg);
 }
 
+.faq-academy-body,
 .faq-cuemath-body {
   padding: 0 0 24px;
   color: #4B5563;
@@ -3469,11 +3518,12 @@ h6 {
   display: none;
 }
 
+.faq-academy-item.active .faq-academy-body,
 .faq-cuemath-item.active .faq-cuemath-body {
   display: block;
 }
 
-/* --- Section 9: Join The Global MathFit Movement (Dark Section) --- */
+/* --- Section 9: Academic Leadership & Founders Vision (Dark Section) --- */
 .section-global-movement {
   background: #0A0A0A;
   color: #FFFFFF;
@@ -3584,7 +3634,19 @@ h6 {
 
 /* --- Section 10: Interested in Teaching Maths Online? --- */
 .section-teaching-online {
-  padding: 80px 0 90px;
+  padding: 80px 0 50px;
+  position: relative;
+}
+
+.section-teaching-online::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, #FFFFFF);
+  pointer-events: none;
 }
 
 .teaching-cards-row {
@@ -3772,13 +3834,14 @@ h6 {
 }
 
 /* ==========================================================================
-   Cuemath Split Sticky Scroll: "Pay only if you ❤️ us. No strings attached."
+   Academy Split Sticky Scroll: Transparent Learning & Flexible Enrollment
    ========================================================================== */
+.academy-sticky-features-section,
 .cuemath-sticky-pay-section {
   position: relative;
   width: 100%;
   display: flex;
-  background: #000000;
+  background: #0B192C;
   overflow: visible;
 }
 
@@ -3953,16 +4016,17 @@ h6 {
   height: 100%;
 }
 
+.btn-academy-pill-gold,
 .btn-cuemath-pill-black {
-  background: var(--cuemath-yellow, #FFBA07);
-  color: #000000;
+  background: var(--mfs-gold, #C5A059);
+  color: #0B192C;
   font-family: var(--font-heading, 'Outfit', sans-serif);
   font-size: 1.05rem;
   font-weight: 800;
   padding: 14px 38px;
   border-radius: 999px;
-  border: 2px solid #000000;
-  box-shadow: 0 4px 0 #000000;
+  border: 2px solid #0B192C;
+  box-shadow: 0 4px 0 #0B192C;
   cursor: pointer;
   text-decoration: none;
   display: inline-flex;
@@ -3972,11 +4036,12 @@ h6 {
   width: fit-content;
 }
 
+.btn-academy-pill-gold:hover,
 .btn-cuemath-pill-black:hover {
-  background: #EAA04B;
+  background: var(--mfs-gold-hover, #B38F48);
   transform: translateY(-2px);
-  box-shadow: 0 6px 0 #000000;
-  color: #000000;
+  box-shadow: 0 6px 0 #0B192C;
+  color: #0B192C;
 }
 
 @media (max-width: 900px) {
@@ -4434,6 +4499,49 @@ h6 {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+.mfs-grade-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: 44px 40px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+  margin-bottom: 40px;
+  position: relative;
+  transition: var(--transition);
+}
+
+.mfs-grade-card:hover {
+  border-color: var(--border-gold);
+}
+
+.mfs-grade-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.mfs-grade-card-header h2 {
+  font-size: clamp(1.8rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: var(--mfs-navy);
+  margin-top: 10px;
+  letter-spacing: -0.01em;
+}
+
+.mfs-grade-card-header p {
+  color: var(--ink-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 680px;
+  margin-top: 8px;
 }
 
 .curriculum-card-grid {
@@ -4976,298 +5084,214 @@ h6 {
   padding: 0 24px 22px;
 }
 
-/* --- High-Converting Bottom Banner (Cuemath Style) --- */
-/* --- Authentic & Genuine Academy Master CTA Section --- */
-.bottom-cta-banner.genuine-cta-section {
-  background: linear-gradient(135deg, #0A1325 0%, #0F172A 50%, #172554 100%);
-  color: #FFFFFF;
-  border-radius: 28px;
-  padding: 56px 44px 36px;
+/* ==========================================================================
+   NUTRIPLEX REFERENCE: WHITE CURVED CTA (Overlapping Dark Footer)
+   ========================================================================== */
+.nutri-cta-wrapper {
+  background: transparent;
   position: relative;
-  overflow: hidden;
-  margin: 70px 0 60px 0;
-  border: 1px solid rgba(212, 175, 55, 0.25);
-  box-shadow: 0 20px 50px -12px rgba(10, 19, 37, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  z-index: 10;
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  border-top: none;
 }
 
-.bottom-cta-banner.genuine-cta-section::before {
-  content: '';
-  position: absolute;
-  top: -100px;
-  right: -80px;
-  width: 360px;
-  height: 360px;
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.bottom-cta-banner.genuine-cta-section::after {
-  content: '';
-  position: absolute;
-  bottom: -120px;
-  left: -60px;
-  width: 340px;
-  height: 340px;
-  background: radial-gradient(circle, rgba(59, 130, 246, 0.12) 0%, transparent 70%);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.genuine-cta-inner {
+.nutri-cta-white-card {
+  background: #FFFFFF;
+  border-radius: 0 0 64px 64px;
+  padding: 46px 0 52px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
   position: relative;
-  z-index: 2;
-  max-width: 960px;
-  margin: 0 auto;
+  z-index: 10;
+  border-top: none;
 }
 
-.genuine-cta-tag {
+.nutri-cta-flex-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.nutri-cta-left {
+  flex: 1 1 65%;
+  max-width: 720px;
+}
+
+.nutri-cta-pill {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(212, 175, 55, 0.4);
-  padding: 7px 18px;
+  gap: 6px;
+  background: #FEF3C7;
+  color: #B45309;
+  border: 1px solid #FDE68A;
+  padding: 5px 14px;
   border-radius: 9999px;
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  color: #FBBF24;
-  margin-bottom: 20px;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
 }
 
-.genuine-cta-title {
+.nutri-cta-heading {
   font-family: var(--font-heading);
-  font-size: 2.6rem;
-  color: #FFFFFF;
+  font-size: clamp(1.9rem, 2.7vw, 2.5rem);
   font-weight: 800;
-  line-height: 1.2;
-  margin-bottom: 16px;
-  letter-spacing: -0.02em;
-}
-
-.genuine-cta-title .highlight {
-  color: #FFBA07;
-}
-
-.genuine-cta-desc {
-  font-size: 1.1rem;
-  color: #CBD5E1;
-  line-height: 1.65;
-  margin: 0 auto 28px;
-  max-width: 760px;
-}
-
-.genuine-trust-strip {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 32px;
-}
-
-.genuine-trust-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 8px 16px;
-  border-radius: 9999px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: #E2E8F0;
-}
-
-.genuine-trust-item i {
-  color: #FFBA07;
-  font-size: 0.88rem;
-}
-
-.genuine-actions-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 36px;
-}
-
-.btn-genuine-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 15px 32px;
-  background: #FFBA07;
   color: #0F172A;
-  font-family: var(--font-heading);
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.nutri-cta-heading .highlight-gold {
+  color: #D97706;
+}
+
+.nutri-cta-desc {
+  color: #475569;
   font-size: 1.05rem;
-  font-weight: 800;
-  border-radius: 9999px;
-  text-decoration: none;
-  box-shadow: 0 8px 24px rgba(255, 186, 7, 0.35);
-  transition: all 0.25s ease;
-  border: 1px solid #E5A600;
+  line-height: 1.6;
+  margin: 0;
 }
 
-.btn-genuine-primary:hover {
-  background: #F59E0B;
-  color: #000;
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(255, 186, 7, 0.5);
+.nutri-cta-right {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 250px;
 }
 
-.btn-genuine-secondary {
+.btn-nutri-dark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   padding: 14px 28px;
-  background: rgba(255, 255, 255, 0.08);
-  color: #FFFFFF;
+  background: #0F172A;
+  color: #FFFFFF !important;
   font-family: var(--font-heading);
   font-size: 1rem;
   font-weight: 700;
-  border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
   text-decoration: none;
-  transition: all 0.25s ease;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.25);
+  width: 100%;
 }
 
-.btn-genuine-secondary:hover {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.45);
-  color: #FFFFFF;
+.btn-nutri-dark:hover {
+  background: #1E293B;
   transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.35);
+  color: #FFFFFF !important;
 }
 
-.btn-genuine-phone {
+.btn-nutri-gold {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 14px 24px;
-  background: transparent;
-  color: #CBD5E1;
+  padding: 14px 28px;
+  background: #FFBA07;
+  color: #0F172A !important;
   font-family: var(--font-heading);
-  font-size: 0.95rem;
-  font-weight: 600;
-  border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 1rem;
+  font-weight: 800;
+  border-radius: 8px;
   text-decoration: none;
-  transition: all 0.25s ease;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(255, 186, 7, 0.3);
+  width: 100%;
 }
 
-.btn-genuine-phone:hover {
-  color: #FFFFFF;
-  border-color: rgba(255, 255, 255, 0.4);
-}
-
-.genuine-contact-bar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  font-size: 0.88rem;
-  color: #94A3B8;
-}
-
-.contact-bar-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.contact-bar-item strong {
-  color: #E2E8F0;
-}
-
-.contact-bar-item a {
-  color: #FFBA07;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.contact-bar-item a:hover {
-  color: #FCD34D;
-  text-decoration: underline;
-}
-
-.contact-bar-divider {
-  width: 1px;
-  height: 16px;
-  background: rgba(255, 255, 255, 0.18);
+.btn-nutri-gold:hover {
+  background: #E5A600;
+  color: #000000 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 186, 7, 0.45);
 }
 
 @media (max-width: 768px) {
-  .bottom-cta-banner.genuine-cta-section {
-    padding: 40px 20px 28px;
-    border-radius: 20px;
+  .nutri-cta-wrapper {
+    margin-bottom: -35px;
   }
 
-  .genuine-cta-title {
-    font-size: 1.85rem;
+  .nutri-cta-white-card {
+    border-radius: 0 0 36px 36px;
+    padding: 40px 0 48px;
   }
 
-  .genuine-actions-row {
+  .nutri-cta-flex-row {
     flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .nutri-cta-right {
     width: 100%;
   }
 
-  .btn-genuine-primary,
-  .btn-genuine-secondary,
-  .btn-genuine-phone {
-    width: 100%;
-  }
-
-  .contact-bar-divider {
-    display: none;
-  }
-
-  .genuine-contact-bar {
-    flex-direction: column;
-    gap: 10px;
-    text-align: center;
+  .academy-master-footer,
+  .crenshaw-cuemath-footer {
+    padding-top: 65px !important;
   }
 }
 
-
 /* ==========================================================================
-   Hybrid Master Footer: Crenshaw Academy + Cuemath Synergy
-   1. Cuemath-style 4-column academic and directory grid
-   2. Crenshaw Academy 3-column signature crest layout with vertical dividers
-   3. Pitch black sub-footer with non-discrimination policy and copyright
+   Master Academic Footer: Mid Florida Scholars Academy
+   - Sticky Footer with CTA Scroll Overlap
    ========================================================================== */
 
+/* Ensure all page content sections sit above fixed sticky footer */
+header,
+main,
+section,
+.page-banner-academic,
+.page-banner-cuemath,
+.section-academy-community,
+.section-cuemath-community,
+.section-teaching-online,
+.nutri-cta-wrapper {
+  position: relative;
+  z-index: 5;
+}
+
+.academy-master-footer,
 .crenshaw-cuemath-footer {
-  background: #141128;
+  background: #0B192C;
   color: #CBD5E1;
-  padding: 70px 0 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 85px 0 0;
+  border-top: none;
+  position: relative;
+  z-index: 1;
+}
+
+.academy-master-footer.is-sticky-reveal,
+.crenshaw-cuemath-footer.is-sticky-reveal {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
 }
 
 /* 1. Cuemath-Inspired Academic & Directory Grid */
 .footer-directory-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 36px;
-  padding-bottom: 50px;
+  gap: 24px;
+  padding-bottom: 22px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .directory-title {
   font-family: var(--font-heading);
-  font-size: 1.05rem;
+  font-size: 0.94rem;
   font-weight: 800;
   color: #FFFFFF;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
   display: flex;
   align-items: center;
 }
@@ -5279,12 +5303,12 @@ h6 {
 }
 
 .directory-links li {
-  margin-bottom: 11px;
+  margin-bottom: 6px;
 }
 
 .directory-links a {
   color: rgba(255, 255, 255, 0.68);
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 500;
   text-decoration: none;
   transition: all 0.2s ease;
@@ -5300,7 +5324,7 @@ h6 {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-md);
-  padding: 16px;
+  padding: 12px;
 }
 
 .trust-stars-row {
@@ -5312,20 +5336,20 @@ h6 {
 .accreditation-pills {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin-top: 14px;
+  gap: 6px;
+  margin-top: 8px;
 }
 
 .pill-chip {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: rgba(255, 255, 255, 0.88);
   background: rgba(255, 255, 255, 0.07);
-  padding: 6px 12px;
+  padding: 4px 10px;
   border-radius: 6px;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -5338,12 +5362,12 @@ h6 {
   display: grid;
   grid-template-columns: 1fr 1.3fr 1fr;
   gap: 0;
-  padding: 60px 0;
+  padding: 22px 0;
   align-items: center;
 }
 
 .crenshaw-sig-col {
-  padding: 0 40px;
+  padding: 0 32px;
 }
 
 .crenshaw-sig-left {
@@ -5365,19 +5389,19 @@ h6 {
   color: #1E1B38 !important;
   font-family: var(--font-heading);
   font-weight: 800;
-  font-size: 0.92rem;
-  padding: 12px 24px;
+  font-size: 0.86rem;
+  padding: 9px 20px;
   border-radius: 8px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   text-decoration: none;
-  margin-bottom: 22px;
+  margin-bottom: 12px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
   transition: var(--transition);
   width: 100%;
-  max-width: 270px;
+  max-width: 250px;
 }
 
 .crenshaw-portal-box-btn:hover {
@@ -5394,17 +5418,17 @@ h6 {
 }
 
 .crenshaw-sub-links li {
-  margin-bottom: 11px;
+  margin-bottom: 5px;
 }
 
 .crenshaw-sub-links a {
   color: rgba(255, 255, 255, 0.78);
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   transition: all 0.2s ease;
 }
 
@@ -5415,8 +5439,8 @@ h6 {
 
 .crenshaw-sub-links i {
   color: #C99238;
-  font-size: 0.85rem;
-  width: 16px;
+  font-size: 0.82rem;
+  width: 14px;
   text-align: center;
 }
 
@@ -5428,34 +5452,34 @@ h6 {
 }
 
 .footer-gold-shield {
-  margin-bottom: 14px;
+  margin-bottom: 8px;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.25));
 }
 
 .footer-academy-title {
   font-family: var(--font-heading);
-  font-size: 1.65rem;
+  font-size: 1.25rem;
   font-weight: 900;
-  letter-spacing: 4px;
+  letter-spacing: 3px;
   color: #FFFFFF;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .footer-academy-motto {
   font-family: var(--font-body);
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 2.4px;
+  letter-spacing: 2px;
   color: #C99238;
-  margin-bottom: 14px;
+  margin-bottom: 8px;
   text-transform: uppercase;
 }
 
 .footer-academy-desc {
-  font-size: 0.88rem;
+  font-size: 0.8rem;
   color: rgba(255, 255, 255, 0.65);
-  line-height: 1.65;
-  max-width: 360px;
+  line-height: 1.5;
+  max-width: 330px;
   margin: 0 auto;
 }
 
@@ -5463,20 +5487,20 @@ h6 {
 .footer-social-row {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 22px;
+  gap: 10px;
+  margin-bottom: 12px;
 }
 
 .footer-social-btn {
-  width: 38px;
-  height: 38px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.08);
   color: #FFFFFF;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
+  font-size: 0.9rem;
   text-decoration: none;
   transition: var(--transition);
 }
@@ -5488,23 +5512,23 @@ h6 {
 }
 
 .footer-contact-block {
-  font-size: 0.92rem;
+  font-size: 0.84rem;
   color: rgba(255, 255, 255, 0.8);
 }
 
 .campus-address {
-  line-height: 1.55;
-  margin-bottom: 14px;
+  line-height: 1.4;
+  margin-bottom: 8px;
 }
 
 .campus-address strong {
   color: #FFFFFF;
-  font-size: 0.98rem;
+  font-size: 0.9rem;
 }
 
 .campus-phone,
 .campus-email {
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
 .phone-link,
@@ -5512,7 +5536,7 @@ h6 {
   color: #FFFFFF;
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.92rem;
+  font-size: 0.84rem;
   transition: color 0.2s ease;
   display: inline-flex;
   align-items: center;
@@ -5524,18 +5548,18 @@ h6 {
 }
 
 .campus-contact-btn-wrap {
-  margin-top: 16px;
+  margin-top: 10px;
 }
 
 .btn-footer-contact {
   display: inline-block;
-  padding: 8px 18px;
+  padding: 6px 14px;
   border-radius: var(--radius-pill);
   background: rgba(255, 255, 255, 0.08);
   color: #FFFFFF;
   text-decoration: none;
   font-family: var(--font-heading);
-  font-size: 0.84rem;
+  font-size: 0.78rem;
   font-weight: 700;
   border: 1px solid rgba(255, 255, 255, 0.2);
   transition: var(--transition);
@@ -5547,19 +5571,30 @@ h6 {
   border-color: #FFFFFF;
 }
 
-/* 3. Sub-Footer (Jet Black Bottom Bar) */
+/* 3. Sub-Footer (Clean & Genuine Bottom Bar) */
 .crenshaw-sub-footer {
   background: #0B0916;
-  padding: 26px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 16px 0 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sub-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .non-discrimination-notice {
   font-size: 0.74rem;
-  color: rgba(255, 255, 255, 0.45);
+  color: #7E869E;
   line-height: 1.55;
-  margin-bottom: 18px;
+  margin: 0 auto 10px;
   text-align: center;
+  max-width: 960px;
+}
+
+.non-discrimination-notice strong {
+  color: #A6AFC7;
+  font-weight: 600;
 }
 
 .sub-footer-bottom-row {
@@ -5567,12 +5602,12 @@ h6 {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 12px;
 }
 
 .copyright-text {
   font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: #8A92A6;
 }
 
 .sub-footer-links {
@@ -5583,7 +5618,7 @@ h6 {
 }
 
 .sub-footer-links a {
-  color: rgba(255, 255, 255, 0.5);
+  color: #8A92A6;
   text-decoration: none;
   transition: color 0.2s ease;
 }
@@ -5594,6 +5629,7 @@ h6 {
 
 .sub-footer-links .sep {
   color: rgba(255, 255, 255, 0.25);
+  font-size: 0.65rem;
 }
 
 /* Responsiveness for Hybrid Footer */
@@ -5646,6 +5682,8 @@ h6 {
     letter-spacing: 2px;
   }
 }
+
+
 
 /* --- Interactive Multi-Step Free Trial Modal --- */
 .trial-modal-backdrop {
@@ -5978,40 +6016,83 @@ h6 {
   cursor: pointer;
 }
 
-/* Page Banner (Internal Pages) */
+/* Page Banner (Internal Pages) - Institutional Academic Styling */
+.page-banner-academic,
 .page-banner-cuemath {
-  background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 100%);
-  padding: 60px 0 45px;
+  background: linear-gradient(180deg, #F9F7F1 0%, #FDFCF9 100%);
+  padding: 68px 0 50px;
   border-bottom: 1px solid var(--border);
   text-align: center;
+  position: relative;
 }
 
+.page-banner-academic::before,
+.page-banner-cuemath::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--mfs-gold) 0%, #D4AF67 50%, var(--mfs-navy) 100%);
+}
+
+.page-banner-academic .page-tag,
 .page-banner-cuemath .page-tag {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--cuemath-yellow-light);
-  color: var(--ink);
-  padding: 6px 16px;
+  background: var(--mfs-gold-light);
+  color: var(--mfs-navy);
+  padding: 6px 18px;
   border-radius: var(--radius-pill);
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 700;
   text-transform: uppercase;
-  margin-bottom: 12px;
+  letter-spacing: 0.05em;
+  margin-bottom: 14px;
+  border: 1px solid var(--mfs-gold-border);
 }
 
+.page-banner-academic h1,
 .page-banner-cuemath h1 {
-  font-size: 2.8rem;
-  font-weight: 900;
-  color: var(--ink);
-  margin-bottom: 12px;
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--mfs-navy);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 14px;
 }
 
+.page-banner-academic p,
 .page-banner-cuemath p {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   color: var(--ink-muted);
-  max-width: 650px;
+  max-width: 680px;
+  line-height: 1.6;
   margin: 0 auto;
+}
+
+.page-banner-academic .breadcrumb-nav,
+.page-banner-cuemath .breadcrumb-nav {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.page-banner-academic .breadcrumb-nav a,
+.page-banner-cuemath .breadcrumb-nav a {
+  color: var(--ink-secondary);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.page-banner-academic .breadcrumb-nav a:hover,
+.page-banner-cuemath .breadcrumb-nav a:hover {
+  color: var(--mfs-gold);
 }
 
 /* ==========================================================================
@@ -7392,5 +7473,1789 @@ h6 {
 
   .scroll-top-arrow-icon {
     font-size: 1rem;
+  }
+}
+
+/* ==========================================================================
+   OUR CORE VALUES - Editorial Institutional Layout
+   ========================================================================== */
+.mfsa-values-section {
+  padding: 88px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.mfsa-values-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.mfsa-values-intro {
+  position: sticky;
+  top: 110px;
+}
+
+.mfsa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9A6917;
+  margin-bottom: 12px;
+}
+
+.mfsa-values-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-weight: 900;
+  line-height: 1.15;
+  color: #1E1B38;
+  margin-bottom: 16px;
+}
+
+.mfsa-values-lead {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--ink-muted);
+  margin: 0;
+  max-width: 380px;
+}
+
+.mfsa-values-list {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.mfsa-value-row {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 18px;
+  padding: 24px 28px;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+  transition: background-color 0.2s ease;
+}
+
+.mfsa-value-row:last-child {
+  border-bottom: none;
+}
+
+.mfsa-value-row:hover {
+  background: #FCFBF8;
+}
+
+.mfsa-value-num {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #9A6917;
+  letter-spacing: 0.06em;
+  padding-top: 3px;
+}
+
+.mfsa-value-body h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 6px;
+}
+
+.mfsa-value-body h3 i {
+  font-size: 1.08rem;
+  color: #1E1B38;
+  opacity: 0.78;
+}
+
+.mfsa-value-body p {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .mfsa-values-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .mfsa-values-intro {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .mfsa-value-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 20px;
+  }
+}
+
+/* ==========================================================================
+   MISSION & VISION - Editorial Institutional Split
+   ========================================================================== */
+.mfsa-mv-section {
+  padding: 88px 0;
+  background: #FFFFFF;
+}
+
+.mfsa-mv-section.is-tinted {
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.mfsa-mv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  padding-bottom: 30px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.mfsa-mv-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3vw, 2.4rem);
+  font-weight: 900;
+  line-height: 1.15;
+  color: #1E1B38;
+  margin: 0;
+}
+
+.mfsa-mv-sub {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--ink-muted);
+  max-width: 460px;
+  margin: 0;
+}
+
+.mfsa-mv-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+.mfsa-mv-col {
+  padding: 8px 44px 8px 0;
+  border-right: 1px solid var(--border);
+}
+
+.mfsa-mv-col:last-child {
+  padding: 8px 0 8px 44px;
+  border-right: none;
+}
+
+.mfsa-mv-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9A6917;
+  margin-bottom: 14px;
+}
+
+.mfsa-mv-col h3 {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 14px;
+}
+
+.mfsa-mv-col p {
+  font-size: 1.03rem;
+  line-height: 1.78;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .mfsa-mv-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .mfsa-mv-col,
+  .mfsa-mv-col:last-child {
+    padding: 0 0 28px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mfsa-mv-col:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+
+/* ==========================================================================
+   STUDENT EXPERIENCE - Architectural 2x2 Editorial Grid
+   ========================================================================== */
+.mfsa-exp-section {
+  padding: 88px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.mfsa-exp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.mfsa-exp-cell {
+  padding: 38px 40px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.2s ease;
+}
+
+.mfsa-exp-cell:nth-child(2n) {
+  border-right: none;
+}
+
+.mfsa-exp-cell:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+.mfsa-exp-cell:hover {
+  background: #FCFBF8;
+}
+
+.mfsa-exp-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.mfsa-exp-num {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #9A6917;
+}
+
+.mfsa-exp-icon {
+  font-size: 1.25rem;
+  color: #1E1B38;
+  opacity: 0.78;
+}
+
+.mfsa-exp-cell h3 {
+  font-family: var(--font-heading);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 12px;
+}
+
+.mfsa-exp-cell p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .mfsa-exp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mfsa-exp-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 28px 24px;
+  }
+
+  .mfsa-exp-cell:nth-last-child(-n+2) {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mfsa-exp-cell:last-child {
+    border-bottom: none;
+  }
+}
+
+/* ==========================================================================
+   EDITORIAL PHOTO BANDS - Student Experience (Sticky Overlapping Scroll)
+   ========================================================================== */
+.mfsa-story-band {
+  padding: 84px 0 110px;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: visible;
+}
+
+.mfsa-story-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  position: relative;
+}
+
+.mfsa-story-row {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: center;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px;
+  box-shadow: 0 14px 36px rgba(30, 27, 56, 0.07);
+  position: sticky;
+  top: 88px;
+  z-index: 1;
+}
+
+.mfsa-story-row:nth-child(2) {
+  top: 112px;
+  z-index: 2;
+  box-shadow: 0 20px 48px rgba(30, 27, 56, 0.12);
+}
+
+.mfsa-story-row.is-reversed .mfsa-story-media {
+  order: 2;
+}
+
+.mfsa-story-row.is-reversed .mfsa-story-body {
+  order: 1;
+}
+
+.mfsa-story-media {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+  aspect-ratio: 16 / 10;
+}
+
+.mfsa-story-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mfsa-story-body h3 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 14px;
+  line-height: 1.2;
+}
+
+.mfsa-story-body p {
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.mfsa-photo-pair-section {
+  padding: 84px 0;
+  background: #FFFFFF;
+}
+
+.mfsa-photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.mfsa-photo-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+}
+
+.mfsa-photo-card-img {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.mfsa-photo-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mfsa-photo-card-body {
+  padding: 30px 32px;
+}
+
+.mfsa-photo-card-body h3 {
+  font-family: var(--font-heading);
+  font-size: 1.42rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 12px;
+}
+
+.mfsa-photo-card-body p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .mfsa-story-row,
+  .mfsa-photo-pair {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .mfsa-story-row,
+  .mfsa-story-row:nth-child(2) {
+    position: static;
+    padding: 24px;
+  }
+
+  .mfsa-story-row.is-reversed .mfsa-story-media,
+  .mfsa-story-row.is-reversed .mfsa-story-body {
+    order: initial;
+  }
+
+  .mfsa-photo-card-body {
+    padding: 24px;
+  }
+}
+
+/* ==========================================================================
+   ADMISSIONS 6-STEP ARCHITECTURAL GRID
+   ========================================================================== */
+.mfsa-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.mfsa-step-cell {
+  padding: 32px 30px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.2s ease;
+}
+
+.mfsa-step-cell:nth-child(3n) {
+  border-right: none;
+}
+
+.mfsa-step-cell:nth-last-child(-n+3) {
+  border-bottom: none;
+}
+
+.mfsa-step-cell:hover {
+  background: #FCFBF8;
+}
+
+.mfsa-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.mfsa-step-num {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #9A6917;
+}
+
+.mfsa-step-head i {
+  font-size: 1.2rem;
+  color: #1E1B38;
+  opacity: 0.78;
+}
+
+.mfsa-step-cell h4 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 8px;
+}
+
+.mfsa-step-cell p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .mfsa-steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mfsa-step-cell:nth-child(3n) {
+    border-right: 1px solid var(--border);
+  }
+
+  .mfsa-step-cell:nth-child(2n) {
+    border-right: none;
+  }
+
+  .mfsa-step-cell:nth-last-child(-n+3) {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mfsa-step-cell:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .mfsa-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mfsa-step-cell,
+  .mfsa-step-cell:nth-child(3n),
+  .mfsa-step-cell:nth-child(2n),
+  .mfsa-step-cell:nth-last-child(-n+3),
+  .mfsa-step-cell:nth-last-child(-n+2) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mfsa-step-cell:last-child {
+    border-bottom: none;
+  }
+}
+
+/* ==========================================================================
+   UNSLOPPED ADMISSIONS - GSAP Scrub Timeline & Architectural Ledger
+   ========================================================================== */
+.mfsa-timeline-section {
+  padding: 96px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: visible;
+}
+
+.mfsa-timeline-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.mfsa-timeline-sticky {
+  position: sticky;
+  top: 112px;
+}
+
+.mfsa-timeline-track {
+  position: relative;
+  padding-left: 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mfsa-timeline-rail {
+  position: absolute;
+  left: 11px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: rgba(30, 27, 56, 0.12);
+}
+
+.mfsa-timeline-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: #C99238;
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+
+.mfsa-timeline-item {
+  position: relative;
+  padding: 0 0 36px;
+  border-bottom: 1px solid rgba(30, 27, 56, 0.08);
+  margin-bottom: 32px;
+}
+
+.mfsa-timeline-item:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.mfsa-timeline-dot {
+  position: absolute;
+  left: -40px;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid #1E1B38;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.mfsa-timeline-item:hover .mfsa-timeline-dot {
+  border-color: #C99238;
+  transform: scale(1.15);
+}
+
+.mfsa-timeline-step {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #9A6917;
+  margin-bottom: 6px;
+}
+
+.mfsa-timeline-item h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 8px;
+}
+
+.mfsa-timeline-item p {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+/* Open Editorial Checklist (No Boxed Cards) */
+.mfsa-req-list {
+  border-top: 1px solid var(--border);
+  margin-bottom: 36px;
+}
+
+.mfsa-req-row {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.mfsa-req-row i {
+  color: #9A6917;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+/* Dark Navy Contrast Band for Tuition & Scholarships (Top & Bottom Waves) */
+.mfsa-dark-band {
+  position: relative;
+  padding: 140px 0;
+  background: #141229;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.mfsa-wave-top,
+.mfsa-wave-bottom {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.mfsa-wave-top {
+  top: -1px;
+}
+
+.mfsa-wave-bottom {
+  bottom: -1px;
+}
+
+.mfsa-wave-top svg,
+.mfsa-wave-bottom svg {
+  display: block;
+  width: 100%;
+  height: 68px;
+}
+
+.mfsa-dark-band .container {
+  position: relative;
+  z-index: 2;
+}
+
+.mfsa-dark-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.mfsa-dark-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #E5B25D;
+  margin-bottom: 12px;
+}
+
+.mfsa-dark-band h2,
+.mfsa-dark-band h3 {
+  font-family: var(--font-heading);
+  color: #FFFFFF;
+  font-weight: 800;
+  margin: 0 0 14px;
+}
+
+.mfsa-dark-band p {
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.75;
+  font-size: 0.99rem;
+}
+
+.mfsa-ledger {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  margin-top: 24px;
+}
+
+.mfsa-ledger-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.98rem;
+}
+
+.mfsa-ledger-row strong {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.mfsa-ledger-row span {
+  color: #E5B25D;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+/* 2-Column Sticky FAQ Split */
+.mfsa-faq-split {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.mfsa-faq-sticky {
+  position: sticky;
+  top: 112px;
+}
+
+@media (max-width: 960px) {
+  .mfsa-timeline-layout,
+  .mfsa-dark-grid,
+  .mfsa-faq-split {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .mfsa-timeline-sticky,
+  .mfsa-faq-sticky {
+    position: static;
+  }
+}
+
+/* ==========================================================================
+   SIX-STEP ADMISSIONS JOURNEY (Central Spine + Alternating Milestones)
+   ========================================================================== */
+.mfsa-journey-section {
+  padding: 96px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.mfsa-journey-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  margin-bottom: 64px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.mfsa-journey-wrap {
+  position: relative;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.mfsa-journey-spine {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(30, 27, 56, 0.12);
+  transform: translateX(-50%);
+}
+
+.mfsa-journey-spine-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #C99238 0%, #1E1B38 100%);
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+
+.mfsa-journey-row {
+  display: grid;
+  grid-template-columns: 1fr 76px 1fr;
+  align-items: center;
+  margin-bottom: 44px;
+  position: relative;
+}
+
+.mfsa-journey-row:last-child {
+  margin-bottom: 0;
+}
+
+.mfsa-journey-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px 32px;
+  position: relative;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.mfsa-journey-card:hover {
+  border-color: #C99238;
+  transform: translateY(-2px);
+}
+
+.mfsa-journey-node {
+  grid-column: 2;
+  justify-self: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #1E1B38;
+  color: #E5B25D;
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid #F8F9FB;
+  box-shadow: 0 0 0 1px rgba(30, 27, 56, 0.16);
+  z-index: 2;
+}
+
+.mfsa-journey-row.is-left .mfsa-journey-card {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: left;
+}
+
+.mfsa-journey-row.is-right .mfsa-journey-card {
+  grid-column: 3;
+  grid-row: 1;
+  text-align: left;
+}
+
+.mfsa-journey-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9A6917;
+  margin-bottom: 8px;
+}
+
+.mfsa-journey-meta i {
+  font-size: 1rem;
+  color: #1E1B38;
+}
+
+.mfsa-journey-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.24rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 8px;
+}
+
+.mfsa-journey-card p {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .mfsa-journey-spine {
+    left: 22px;
+    transform: none;
+  }
+
+  .mfsa-journey-row {
+    grid-template-columns: 44px 1fr;
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .mfsa-journey-node {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .mfsa-journey-row.is-left .mfsa-journey-card,
+  .mfsa-journey-row.is-right .mfsa-journey-card {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 22px 24px;
+  }
+}
+
+/* ==========================================================================
+   GSAP PINNED HORIZONTAL SCROLL - How to Apply (Steps 1-6)
+   ========================================================================== */
+.mfsa-hscroll-section {
+  padding: 88px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.mfsa-hscroll-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.mfsa-hscroll-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.mfsa-hscroll-counter {
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #1E1B38;
+}
+
+.mfsa-hscroll-counter span {
+  color: #9A6917;
+}
+
+.mfsa-hscroll-viewport {
+  overflow: hidden;
+  width: 100%;
+  padding: 8px 0 24px;
+}
+
+.mfsa-hscroll-track {
+  display: flex;
+  gap: 28px;
+  width: max-content;
+  will-change: transform;
+}
+
+.mfsa-hscroll-card {
+  width: 390px;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 270px;
+  transition: border-color 0.25s ease;
+}
+
+.mfsa-hscroll-card:hover {
+  border-color: #C99238;
+}
+
+.mfsa-hscroll-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.mfsa-hscroll-num {
+  font-family: var(--font-heading);
+  font-size: 2.1rem;
+  font-weight: 900;
+  line-height: 1;
+  color: #1E1B38;
+}
+
+.mfsa-hscroll-num span {
+  color: #C99238;
+}
+
+.mfsa-hscroll-card-top i {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #F8F9FB;
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #1E1B38;
+}
+
+.mfsa-hscroll-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 10px;
+}
+
+.mfsa-hscroll-card p {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.mfsa-hscroll-progress {
+  width: 100%;
+  height: 3px;
+  background: rgba(30, 27, 56, 0.1);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.mfsa-hscroll-progress-bar {
+  width: 100%;
+  height: 100%;
+  background: #C99238;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+@media (max-width: 860px) {
+  .mfsa-hscroll-track {
+    flex-direction: column;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .mfsa-hscroll-card {
+    width: 100%;
+    min-height: auto;
+    padding: 26px 24px;
+  }
+
+  .mfsa-hscroll-progress,
+  .mfsa-hscroll-counter {
+    display: none;
+  }
+}
+
+/* Ensure page sections and GSAP pin-spacers always sit above the fixed reveal footer */
+body > section,
+body > .pin-spacer {
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================================================================
+   GSAP PINNED VERTICAL SCROLL - How to Apply (Steps 1-6)
+   ========================================================================== */
+.mfsa-vscroll-section {
+  padding: 64px 0;
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  position: relative;
+  z-index: 3;
+}
+
+.mfsa-vscroll-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.mfsa-vscroll-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.mfsa-vscroll-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0 28px;
+  width: 100%;
+  max-width: 340px;
+}
+
+.mfsa-vscroll-counter {
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #1E1B38;
+  white-space: nowrap;
+}
+
+.mfsa-vscroll-counter span {
+  color: #9A6917;
+}
+
+.mfsa-vscroll-progress {
+  flex: 1;
+  height: 3px;
+  background: rgba(30, 27, 56, 0.12);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.mfsa-vscroll-progress-bar {
+  width: 100%;
+  height: 100%;
+  background: #C99238;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.mfsa-vscroll-viewport {
+  height: 430px;
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 90%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 90%, transparent 100%);
+}
+
+.mfsa-vscroll-track {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 0 40px 44px;
+  will-change: transform;
+}
+
+.mfsa-vtree-rail {
+  position: absolute;
+  left: 15px;
+  top: 44px;
+  bottom: 64px;
+  width: 2px;
+  background: rgba(30, 27, 56, 0.14);
+}
+
+.mfsa-vtree-fill {
+  width: 100%;
+  height: 100%;
+  background: #C99238;
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+
+.mfsa-vscroll-card {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 20px;
+  align-items: start;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mfsa-vtree-node {
+  position: absolute;
+  left: -36px;
+  top: 44px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid rgba(30, 27, 56, 0.35);
+  z-index: 2;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.mfsa-vtree-branch {
+  position: absolute;
+  left: -22px;
+  top: 50px;
+  width: 22px;
+  height: 2px;
+  background: rgba(30, 27, 56, 0.14);
+  transition: background-color 0.25s ease;
+}
+
+.mfsa-vscroll-card.is-passed .mfsa-vtree-node {
+  border-color: #C99238;
+  background: #C99238;
+}
+
+.mfsa-vscroll-card.is-active .mfsa-vtree-node {
+  border-color: #1E1B38;
+  background: #C99238;
+  transform: scale(1.25);
+}
+
+.mfsa-vscroll-card.is-passed .mfsa-vtree-branch,
+.mfsa-vscroll-card.is-active .mfsa-vtree-branch {
+  background: #C99238;
+}
+
+.mfsa-vscroll-card.is-active {
+  border-color: #C99238;
+  box-shadow: 0 12px 30px rgba(30, 27, 56, 0.07);
+}
+
+.mfsa-vscroll-num {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #1E1B38;
+  color: #E5B25D;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mfsa-vscroll-body h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 1.22rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 6px;
+}
+
+.mfsa-vscroll-body h3 i {
+  font-size: 1.1rem;
+  color: #9A6917;
+}
+
+.mfsa-vscroll-body p {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .mfsa-vscroll-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .mfsa-vscroll-viewport {
+    height: auto;
+    overflow: visible;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .mfsa-vscroll-track {
+    padding: 0;
+  }
+
+  .mfsa-vscroll-meta {
+    display: none;
+  }
+
+  .mfsa-vscroll-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px;
+  }
+}
+
+/* ==========================================================================
+   SCHOOL INFORMATION - 2-Column Policy Index & Clean Seam
+   ========================================================================== */
+.mfsa-values-section.no-bottom-border {
+  border-bottom: none;
+}
+
+.mfsa-policy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 28px;
+}
+
+.mfsa-policy-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.mfsa-policy-item:last-child,
+.mfsa-policy-item:nth-last-child(2):nth-child(odd) {
+  border-bottom: none;
+}
+
+.mfsa-policy-item i {
+  color: #9A6917;
+  font-size: 1.08rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  .mfsa-policy-grid {
+    grid-template-columns: 1fr;
+    padding: 18px 20px;
+  }
+
+  .mfsa-policy-item:nth-last-child(2):nth-child(odd) {
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+/* ==========================================================================
+   SCHOOL INFORMATION - Varied Architectural Bands (Unslopped)
+   ========================================================================== */
+.mfsa-cal-section {
+  padding: 88px 0;
+  background: #FFFFFF;
+}
+
+.mfsa-cal-head {
+  max-width: 720px;
+  margin-bottom: 44px;
+}
+
+.mfsa-cal-head h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 3vw, 2.45rem);
+  font-weight: 900;
+  color: #1E1B38;
+  margin: 0 0 14px;
+}
+
+.mfsa-cal-head p {
+  font-size: 1.03rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.mfsa-date-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #F8F9FB;
+  overflow: hidden;
+}
+
+.mfsa-date-tile {
+  padding: 32px 28px;
+  border-right: 1px solid var(--border);
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.mfsa-date-tile:last-child {
+  border-right: none;
+}
+
+.mfsa-date-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.mfsa-date-label i {
+  font-size: 1.15rem;
+  color: #9A6917;
+}
+
+.mfsa-date-val {
+  font-family: var(--font-heading);
+  font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+  font-weight: 900;
+  color: #1E1B38;
+  line-height: 1.1;
+}
+
+.mfsa-date-val.is-gold {
+  color: #9A6917;
+}
+
+/* Handbook Asymmetric Band */
+.mfsa-handbook-band {
+  padding: 88px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.mfsa-handbook-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.mfsa-handbook-media {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  aspect-ratio: 16 / 10;
+}
+
+.mfsa-handbook-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mfsa-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  font-family: var(--font-heading);
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin-top: 22px;
+}
+
+.mfsa-status-chip span {
+  color: #9A6917;
+}
+
+/* 3-Column Numbered Policy Directory */
+.mfsa-policy-section {
+  padding: 88px 0;
+  background: #FFFFFF;
+}
+
+.mfsa-policy-dir {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+  margin-top: 40px;
+}
+
+.mfsa-policy-cell {
+  padding: 24px 26px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #FFFFFF;
+  transition: background-color 0.2s ease;
+}
+
+.mfsa-policy-cell:hover {
+  background: #FCFBF8;
+}
+
+.mfsa-policy-num {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #9A6917;
+  margin-bottom: 10px;
+}
+
+.mfsa-policy-num i {
+  font-size: 1.05rem;
+  color: #1E1B38;
+  opacity: 0.75;
+}
+
+.mfsa-policy-cell p {
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #1E1B38;
+  margin: 0;
+}
+
+/* Editorial Focused Notice Band */
+.mfsa-notice-band {
+  padding: 88px 0;
+  background: #F8F9FB;
+  border-top: 1px solid var(--border);
+}
+
+.mfsa-notice-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-left: 4px solid #C99238;
+  border-radius: 12px;
+  padding: 40px 44px;
+}
+
+.mfsa-notice-inner h2 {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1E1B38;
+  margin: 0 0 16px;
+}
+
+.mfsa-notice-inner p {
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--ink-secondary);
+  margin: 0 0 14px;
+}
+
+.mfsa-notice-inner p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 960px) {
+  .mfsa-date-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mfsa-date-tile:nth-child(2n) {
+    border-right: none;
+  }
+
+  .mfsa-date-tile:nth-child(-n+2) {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mfsa-handbook-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .mfsa-policy-dir {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mfsa-date-strip,
+  .mfsa-policy-dir {
+    grid-template-columns: 1fr;
+  }
+
+  .mfsa-date-tile {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mfsa-date-tile:last-child {
+    border-bottom: none;
+  }
+
+  .mfsa-notice-inner {
+    padding: 28px 24px;
+  }
+}
+
+/* ==========================================================================
+   GSAP MOTION ENHANCEMENTS - Policies and Notices
+   ========================================================================== */
+.mfsa-policy-rail {
+  width: 100%;
+  height: 2px;
+  background: rgba(30, 27, 56, 0.1);
+  margin-top: 28px;
+  overflow: hidden;
+}
+
+.mfsa-policy-rail-fill {
+  width: 100%;
+  height: 100%;
+  background: #C99238;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.mfsa-policy-cell {
+  position: relative;
+  overflow: hidden;
+}
+
+.mfsa-policy-bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #C99238;
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   UNSLOPPED POLICIES LEDGER (Open Typographic Rows, Zero Box Grid)
+   ========================================================================== */
+.mfsa-policy-split {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.mfsa-policy-sticky {
+  position: sticky;
+  top: 112px;
+}
+
+.mfsa-policy-ledger {
+  border-top: 1px solid #1E1B38;
+}
+
+.mfsa-policy-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 4px;
+  border-bottom: 1px solid var(--border);
+  cursor: default;
+}
+
+.mfsa-policy-row-title {
+  font-family: var(--font-heading);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #1E1B38;
+  line-height: 1.45;
+}
+
+.mfsa-policy-row i {
+  font-size: 1.1rem;
+  color: #9A6917;
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .mfsa-policy-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .mfsa-policy-sticky {
+    position: static;
   }
 }

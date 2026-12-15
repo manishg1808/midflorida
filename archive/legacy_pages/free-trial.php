@@ -6,10 +6,10 @@ include_once __DIR__ . '/includes/header.php';
 ?>
 
 <!-- Page Banner -->
-<section class="page-banner-cuemath">
+<section class="page-banner-academic">
     <div class="container">
         <div class="page-tag">
-            <i class="fas fa-sparkles"></i> 100% Free • No Credit Card Required
+            <i class="ri-sparkling-fill"></i> 100% Free • No Credit Card Required
         </div>
         <h1>Book Your Free 1:1 Trial Class</h1>
         <p>
@@ -34,8 +34,8 @@ include_once __DIR__ . '/includes/header.php';
 
                 <div style="display: flex; flex-direction: column; gap: 20px;">
                     <div style="display: flex; gap: 16px; background: #FFFFFF; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border);">
-                        <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--cuemath-yellow-light); color: #B38100; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;">
-                            <i class="fas fa-search-plus"></i>
+                        <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--mfs-gold-light); color: #B38100; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;">
+                            <i class="ri-search-2-line"></i>
                         </div>
                         <div>
                             <h4 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 4px;">1. Diagnostic Skill Check</h4>
@@ -45,7 +45,7 @@ include_once __DIR__ . '/includes/header.php';
 
                     <div style="display: flex; gap: 16px; background: #FFFFFF; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border);">
                         <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--accent-blue-light); color: var(--accent-blue); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;">
-                            <i class="fas fa-laptop-code"></i>
+                            <i class="ri-laptop-line"></i>
                         </div>
                         <div>
                             <h4 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 4px;">2. Interactive Problem Solving</h4>
@@ -55,7 +55,7 @@ include_once __DIR__ . '/includes/header.php';
 
                     <div style="display: flex; gap: 16px; background: #FFFFFF; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border);">
                         <div style="width: 44px; height: 44px; border-radius: 12px; background: var(--accent-emerald-light); color: var(--accent-emerald); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0;">
-                            <i class="fas fa-file-invoice"></i>
+                            <i class="ri-file-list-3-line"></i>
                         </div>
                         <div>
                             <h4 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 4px;">3. Parent Feedback &amp; Report</h4>
@@ -67,7 +67,7 @@ include_once __DIR__ . '/includes/header.php';
 
             <!-- Right: Interactive Booking Form Card -->
             <div style="background: #FFFFFF; border-radius: var(--radius-xl); border: 1px solid var(--border); box-shadow: var(--shadow-lg); overflow: hidden;">
-                <div style="background: var(--cuemath-yellow); padding: 24px 30px;">
+                <div style="background: var(--mfs-gold); padding: 24px 30px;">
                     <h3 style="font-size: 1.45rem; font-weight: 900; color: var(--ink); margin-bottom: 4px;">Schedule Free 1:1 Class</h3>
                     <p style="font-size: 0.9rem; color: var(--ink-secondary); margin: 0; font-weight: 600;">Takes less than 60 seconds</p>
                 </div>
@@ -120,11 +120,11 @@ include_once __DIR__ . '/includes/header.php';
                         </div>
 
                         <div style="margin: 20px 0; font-size: 0.82rem; color: var(--ink-muted); display: flex; align-items: center; gap: 8px;">
-                            <i class="fas fa-lock text-emerald"></i> Your contact details are 100% private and protected.
+                            <i class="ri-lock-line text-emerald"></i> Your contact details are 100% private and protected.
                         </div>
 
                         <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
-                            Confirm &amp; Book Trial Class <i class="fas fa-arrow-right"></i>
+                            Confirm &amp; Book Trial Class <i class="ri-arrow-right-line"></i>
                         </button>
                     </form>
                 </div>
