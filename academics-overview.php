@@ -1,5 +1,5 @@
 <?php
-$page_title = "Academics | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "Academics | College Preparatory High School Grades 9–12";
 $page_description = "MFSA Academics: academic overview, core academic areas, STEM and technology education, business innovation, Grades 9–12, Early College and dual enrollment, and college and career readiness.";
 $current_page = "academics-overview";
 include_once __DIR__ . '/includes/header.php';

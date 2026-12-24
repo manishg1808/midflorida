@@ -1,5 +1,5 @@
 <?php
-$page_title = "Student Experience | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "Student Experience | Leadership and Activities";
 $page_description = "Student experience at Mid Florida Scholars Academy: learning beyond the classroom, leadership and character development, clubs and student activities, athletics and wellness, and student support.";
 $current_page = "student-experience";
 include_once __DIR__ . '/includes/header.php';
@@ -50,14 +50,13 @@ include_once __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="mfsa-story-stack">
             <!-- Row 1: Leadership and character development -->
-            <div class="mfsa-story-row" id="leadership">
-                <span id="character-development" style="display:none;"></span>
+            <div class="mfsa-story-row" id="leadership" style="scroll-margin-top: 90px;">
                 <div class="mfsa-story-media">
                     <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="Students collaborating on leadership and service projects">
                 </div>
                 <div class="mfsa-story-body">
                     <span class="mfsa-eyebrow"><i class="ri-scales-3-line"></i> 01 &mdash; Character &amp; Leadership</span>
-                    <h3>Leadership and character development</h3>
+                    <h3 id="character-development" style="scroll-margin-top: 90px;">Leadership and character development</h3>
                     <p>
                         Students will be encouraged to practice leadership through collaborative projects, classroom responsibilities, service-oriented activities, and opportunities to contribute ideas. MFSA emphasizes integrity, respect, accountability, perseverance, and responsible decision-making.
                     </p>

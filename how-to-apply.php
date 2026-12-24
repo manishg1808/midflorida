@@ -1,5 +1,5 @@
 <?php
-$page_title = "Admissions | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "Admissions | Apply to Mid Florida Scholars Academy";
 $page_description = "Mid Florida Scholars Academy Admissions: overview, how to apply, requirements, transfer students, tuition and fees, scholarships, and Admissions FAQ.";
 $current_page = "how-to-apply";
 

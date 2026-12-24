@@ -3,7 +3,7 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-$page_title = "Contact MFSA | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "Contact Mid Florida Scholars Academy";
 $page_description = "Contact Mid Florida Scholars Academy for admissions, academic programs, school policies, or enrollment opportunities. 4307 Vineland Road, Suite H-12, Orlando, FL 32811 | 407-533-9672.";
 $current_page = "contact";
 

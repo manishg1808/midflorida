@@ -26,10 +26,10 @@
                     </h5>
                     <ul class="directory-links">
                         <li><a href="academics-overview.php">Academic Overview</a></li>
-                        <li><a href="upper-school.php">Grades 9–12</a></li>
+                        <li><a href="academics-overview.php#grades-9-12">Grades 9–12</a></li>
                         <li><a href="academics-overview.php#curriculum">Core Academic Areas</a></li>
                         <li><a href="academics-overview.php#stem-technology">STEM &amp; Technology</a></li>
-                        <li><a href="dual-enrollment.php">Early College &amp; Dual Enrollment</a></li>
+                        <li><a href="academics-overview.php#early-college">Early College &amp; Dual Enrollment</a></li>
                     </ul>
                 </div>
 
@@ -41,9 +41,9 @@
                     <ul class="directory-links">
                         <li><a href="how-to-apply.php">How to Apply</a></li>
                         <li><a href="how-to-apply.php#requirements">Admissions Requirements</a></li>
-                        <li><a href="tuition-fees.php">Tuition &amp; Fees</a></li>
-                        <li><a href="scholarships.php">Scholarships &amp; Financial Assistance</a></li>
-                        <li><a href="admissions-faq.php">Admissions FAQ</a></li>
+                        <li><a href="how-to-apply.php#tuition-fees">Tuition &amp; Fees</a></li>
+                        <li><a href="how-to-apply.php#scholarships">Scholarships &amp; Financial Assistance</a></li>
+                        <li><a href="how-to-apply.php#admissions-faq">Admissions FAQ</a></li>
                     </ul>
                 </div>
 
@@ -54,31 +54,23 @@
                     </h5>
                     <ul class="directory-links">
                         <li><a href="privacy-policy.php">Privacy Policy</a></li>
-                        <li><a href="ethics-policy.php">Website Terms of Use</a></li>
+                        <li><a href="ethics-policy.php">Ethics, Student Safety &amp; Reporting</a></li>
+                        <li><a href="school-information.php#policies">Website Terms of Use</a></li>
                         <li><a href="school-information.php#policies">Non-Discrimination</a></li>
                         <li><a href="school-information.php#documents">Student and Parent Handbook</a></li>
-                        <li><a href="calendar.php">School Calendar</a></li>
+                        <li><a href="school-information.php#calendar">School Calendar</a></li>
                     </ul>
                 </div>
             </div>
 
             <!-- 2. Mid Florida Scholars Academy 3-Column Signature Section with Vertical Dividers -->
             <div class="crenshaw-signature-row">
-                <!-- Left Column: Admissions CTA & Quick Links -->
+                <!-- Left Column: Admissions CTA -->
                 <div class="crenshaw-sig-col crenshaw-sig-left">
                     <a href="how-to-apply.php#packet-form" class="crenshaw-portal-box-btn">
                         <i class="ri-file-edit-line"></i>
                         <span>Apply for Admission</span>
                     </a>
-
-                    <ul class="crenshaw-sub-links">
-                        <li><a href="about.php"><i class="ri-building-2-line"></i> About MFSA</a></li>
-                        <li><a href="academics-overview.php"><i class="ri-book-open-line"></i> Academics (Grades 9–12)</a></li>
-                        <li><a href="student-experience.php"><i class="ri-team-line"></i> Student Experience</a></li>
-                        <li><a href="calendar.php"><i class="ri-calendar-line"></i> School Calendar</a></li>
-                        <li><a href="school-information.php#policies"><i class="ri-shield-check-line"></i> Policies &amp; Notices</a></li>
-                        <li><a href="school-information.php#documents"><i class="ri-file-list-3-line"></i> Student and Parent Handbook</a></li>
-                    </ul>
                 </div>
 
                 <!-- Center Column: Prominent Crest & Academy Identity -->
@@ -137,9 +129,6 @@
         <div class="crenshaw-sub-footer">
             <div class="crenshaw-container">
                 <div class="sub-footer-inner">
-                    <p class="non-discrimination-notice">
-                        <strong>Non-Discrimination:</strong> Mid Florida Scholars Academy admits Grades 9–12 students of any race, color, national and ethnic origin to all the rights, privileges, programs, and activities generally accorded or made available to students at the school.
-                    </p>
                     <div class="sub-footer-bottom-row">
                         <div class="copyright-text">
                             Copyright &copy; <?php echo date('Y'); ?> Mid Florida Scholars Academy. All rights reserved.
@@ -147,9 +136,11 @@
                         <div class="sub-footer-links">
                             <a href="privacy-policy.php">Privacy Policy</a>
                             <span class="sep">&middot;</span>
-                            <a href="ethics-policy.php">Website Terms of Use</a>
+                            <a href="school-information.php#policies">Website Terms of Use</a>
                             <span class="sep">&middot;</span>
                             <a href="school-information.php#policies">Non-Discrimination</a>
+                            <span class="sep">&middot;</span>
+                            <a href="ethics-policy.php">Ethics, Student Safety &amp; Reporting</a>
                             <span class="sep">&middot;</span>
                             <a href="school-information.php#documents">Student and Parent Handbook</a>
                         </div>

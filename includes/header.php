@@ -3,7 +3,7 @@ if (!isset($page_title)) {
     $page_title = "Mid Florida Scholars Academy | Private Nonprofit Early College High School (Grades 9–12)";
 }
 if (!isset($page_description)) {
-    $page_description = "Mid Florida Scholars Academy is a private nonprofit Early College High School serving Grades 9–12 with college-preparatory academics, STEM, and dual enrollment.";
+    $page_description = "Mid Florida Scholars Academy is a private nonprofit Early College High School serving Grades 9–12. MFSA is committed to preparing students for higher education, careers, and life through college preparatory academics, STEM education, technology, leadership development, innovation, and character formation.";
 }
 if (!isset($current_page)) {
     $current_page = basename($_SERVER['PHP_SELF'], ".php");
@@ -105,7 +105,7 @@ if (!isset($current_page)) {
                                 <a href="academics-overview.php" class="crenshaw-drop-link <?php echo ($current_page == 'academics-overview') ? 'active' : ''; ?>">
                                     Academic Overview
                                 </a>
-                                <a href="upper-school.php" class="crenshaw-drop-link <?php echo ($current_page == 'upper-school') ? 'active' : ''; ?>">
+                                <a href="academics-overview.php#grades-9-12" class="crenshaw-drop-link">
                                     Grades 9–12
                                 </a>
                                 <a href="academics-overview.php#curriculum" class="crenshaw-drop-link">
@@ -114,7 +114,7 @@ if (!isset($current_page)) {
                                 <a href="academics-overview.php#stem-technology" class="crenshaw-drop-link">
                                     STEM &amp; Technology
                                 </a>
-                                <a href="dual-enrollment.php" class="crenshaw-drop-link <?php echo ($current_page == 'dual-enrollment') ? 'active' : ''; ?>">
+                                <a href="academics-overview.php#early-college" class="crenshaw-drop-link">
                                     Early College &amp; Dual Enrollment
                                 </a>
                             </div>
@@ -153,13 +153,13 @@ if (!isset($current_page)) {
                                 <a href="how-to-apply.php#requirements" class="crenshaw-drop-link">
                                     Requirements
                                 </a>
-                                <a href="tuition-fees.php" class="crenshaw-drop-link <?php echo ($current_page == 'tuition-fees') ? 'active' : ''; ?>">
+                                <a href="how-to-apply.php#tuition-fees" class="crenshaw-drop-link">
                                     Tuition &amp; Fees
                                 </a>
-                                <a href="scholarships.php" class="crenshaw-drop-link <?php echo ($current_page == 'scholarships') ? 'active' : ''; ?>">
+                                <a href="how-to-apply.php#scholarships" class="crenshaw-drop-link">
                                     Scholarships &amp; Financial Assistance
                                 </a>
-                                <a href="admissions-faq.php" class="crenshaw-drop-link <?php echo ($current_page == 'admissions-faq') ? 'active' : ''; ?>">
+                                <a href="how-to-apply.php#admissions-faq" class="crenshaw-drop-link">
                                     FAQs
                                 </a>
                             </div>
@@ -171,7 +171,7 @@ if (!isset($current_page)) {
                                 School Information <i class="ri-arrow-down-s-line nav-caret"></i>
                             </a>
                             <div class="crenshaw-dropdown">
-                                <a href="calendar.php" class="crenshaw-drop-link <?php echo ($current_page == 'calendar') ? 'active' : ''; ?>">
+                                <a href="school-information.php#calendar" class="crenshaw-drop-link">
                                     Calendar
                                 </a>
                                 <a href="school-information.php#policies" class="crenshaw-drop-link">

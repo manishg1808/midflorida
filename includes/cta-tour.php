@@ -12,13 +12,13 @@ if (!isset($cta_desc)) {
     $cta_desc = "Explore our private nonprofit Early College High School model, Grades 9–12 academic pathways, and dual enrollment opportunities.";
 }
 if (!isset($cta_primary_text)) {
-    $cta_primary_text = "How to Apply";
+    $cta_primary_text = "Request Admissions Information";
 }
 if (!isset($cta_primary_url)) {
     $cta_primary_url = "how-to-apply.php";
 }
 if (!isset($cta_secondary_text)) {
-    $cta_secondary_text = "Contact Admissions";
+    $cta_secondary_text = "Contact the Academy";
 }
 if (!isset($cta_secondary_url)) {
     $cta_secondary_url = "contact.php";

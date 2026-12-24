@@ -1,5 +1,5 @@
 <?php
-$page_title = "Scholarships & Financial Assistance | Mid Florida Scholars Academy";
+$page_title = "Tuition and Financial Assistance | MFSA";
 $page_description = "Scholarships and financial assistance information for Mid Florida Scholars Academy (Grades 9–12).";
 $current_page = "scholarships";
 include_once __DIR__ . '/includes/header.php';

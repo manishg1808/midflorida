@@ -1,5 +1,5 @@
 <?php
-$page_title = "School Information | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "School Calendar and Policies | MFSA";
 $page_description = "MFSA School Information: school calendar, student and parent handbook, policies and notices, accreditation and school status, leadership and faculty, and student achievements.";
 $current_page = "school-information";
 include_once __DIR__ . '/includes/header.php';
@@ -88,7 +88,7 @@ include_once __DIR__ . '/includes/header.php';
                 </p>
                 <div class="mfsa-status-chip">
                     <i class="ri-file-text-line" style="color: #9A6917;"></i>
-                    Handbook: <span>TBD</span>
+                    Download the Student and Parent Handbook: <span>TBD</span>
                 </div>
             </div>
         </div>
@@ -96,13 +96,12 @@ include_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- 3. Policies and Notices (Open Typographic Ledger) -->
-<section class="mfsa-policy-section" id="policies">
-    <span id="notices" style="display:none;"></span>
+<section class="mfsa-policy-section" id="policies" style="scroll-margin-top: 80px;">
     <div class="container">
         <div class="mfsa-policy-split">
             <div class="mfsa-policy-sticky gsap-reveal">
                 <span class="mfsa-eyebrow"><i class="ri-shield-check-line"></i> Governance &amp; Standards</span>
-                <h2 class="mfsa-values-heading">Policies and notices</h2>
+                <h2 class="mfsa-values-heading" id="notices" style="scroll-margin-top: 90px;">Policies and notices</h2>
                 <p class="mfsa-values-lead">
                     The website should provide access to current, approved institutional policies and notices. The following pages should be created or linked once the documents have been adopted:
                 </p>
@@ -121,10 +120,10 @@ include_once __DIR__ . '/includes/header.php';
                     <span class="mfsa-policy-row-title">Attendance and tardiness policy</span>
                     <i class="ri-arrow-right-line"></i>
                 </div>
-                <div class="mfsa-policy-row gsap-stagger-item">
+                <a href="ethics-policy.php" class="mfsa-policy-row gsap-stagger-item" style="text-decoration: none;">
                     <span class="mfsa-policy-row-title">Academic integrity and student conduct policy</span>
                     <i class="ri-arrow-right-line"></i>
-                </div>
+                </a>
                 <div class="mfsa-policy-row gsap-stagger-item">
                     <span class="mfsa-policy-row-title">Grading, credits, and graduation requirements</span>
                     <i class="ri-arrow-right-line"></i>
@@ -133,14 +132,14 @@ include_once __DIR__ . '/includes/header.php';
                     <span class="mfsa-policy-row-title">Bullying, harassment, discrimination, and complaint procedures</span>
                     <i class="ri-arrow-right-line"></i>
                 </div>
-                <div class="mfsa-policy-row gsap-stagger-item">
+                <a href="ethics-policy.php" class="mfsa-policy-row gsap-stagger-item" style="text-decoration: none;">
                     <span class="mfsa-policy-row-title">Child safety and mandatory reporting procedures</span>
                     <i class="ri-arrow-right-line"></i>
-                </div>
-                <div class="mfsa-policy-row gsap-stagger-item">
+                </a>
+                <a href="privacy-policy.php" class="mfsa-policy-row gsap-stagger-item" style="text-decoration: none;">
                     <span class="mfsa-policy-row-title">Student records and privacy policy</span>
                     <i class="ri-arrow-right-line"></i>
-                </div>
+                </a>
                 <div class="mfsa-policy-row gsap-stagger-item">
                     <span class="mfsa-policy-row-title">Technology and acceptable use policy</span>
                     <i class="ri-arrow-right-line"></i>

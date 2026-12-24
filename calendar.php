@@ -1,5 +1,5 @@
 <?php
-$page_title = "School Calendar | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "School Calendar and Policies | MFSA";
 $page_description = "Official academic calendar details for Mid Florida Scholars Academy (Academic year 2027).";
 $current_page = "calendar";
 include_once __DIR__ . '/includes/header.php';

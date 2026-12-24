@@ -1,5 +1,5 @@
 <?php
-$page_title = "Early College & Dual Enrollment | Mid Florida Scholars Academy";
+$page_title = "Early College and Dual Enrollment | MFSA";
 $page_description = "Learn about MFSA's Early College vision and dual enrollment opportunities for eligible Grades 9–12 students.";
 $current_page = "dual-enrollment";
 include_once __DIR__ . '/includes/header.php';

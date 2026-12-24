@@ -1,5 +1,5 @@
 <?php
-$page_title = "About MFSA | Mid Florida Scholars Academy (Grades 9–12)";
+$page_title = "About MFSA | Mission, Vision and Educational Philosophy";
 $page_description = "About Mid Florida Scholars Academy: our mission, vision, educational philosophy, core values, and 501(c)(3) nonprofit commitment.";
 $current_page = "about";
 include_once __DIR__ . '/includes/header.php';
